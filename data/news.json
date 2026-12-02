@@ -1,19 +1,8 @@
 {
-  "lastUpdated": "2026-12-01T01:35:45.137Z",
+  "lastUpdated": "2026-12-02T01:50:19.630Z",
   "source": "AETHER + Public RSS (arXiv, Hugging Face, MarkTechPost, Ben's Bites)",
   "count": 16,
   "articles": [
-    {
-      "id": "hugging-face-1796076902000-0",
-      "type": "live",
-      "category": "research",
-      "title": "State of Open Source on Hugging Face: Fall 2026",
-      "excerpt": "New development from the frontier.",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-      "publishedAt": "2026-11-30T22:15:02.000Z",
-      "impact": 75
-    },
     {
       "id": "aether-grok43",
       "type": "premium",
@@ -22,7 +11,7 @@
       "excerpt": "New model demonstrates 4.2× improvement on multi-step software engineering benchmarks and sustains coherent agent trajectories beyond 110k tokens.",
       "source": "xAI",
       "url": "https://x.ai/blog/grok-4.3",
-      "publishedAt": "2026-11-30T20:35:44.740Z",
+      "publishedAt": "2026-12-01T20:50:19.283Z",
       "impact": 96
     },
     {
@@ -33,29 +22,40 @@
       "excerpt": "Humanoid achieves new milestone in unsupervised operation, performing 1,240 unique tasks across three assembly lines at the BMW South Carolina plant.",
       "source": "Figure AI",
       "url": "https://figure.ai/news/03-milestone",
-      "publishedAt": "2026-11-30T16:35:44.740Z",
+      "publishedAt": "2026-12-01T16:50:19.283Z",
       "impact": 89
     },
     {
-      "id": "hugging-face-1796055459000-1",
-      "type": "live",
-      "category": "llm",
-      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-      "excerpt": "New development from the frontier.",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/blog/allenai/olmicro",
-      "publishedAt": "2026-11-30T16:17:39.000Z",
-      "impact": 75
-    },
-    {
-      "id": "hugging-face-1796051401000-2",
+      "id": "marktechpost-1796141353000-0",
       "type": "live",
       "category": "multimodal",
-      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "title": "Mistral AI Releases Mistral Multimodal Embed, a 1.2B Open Embedder",
+      "excerpt": "Mistral AI released Mistral Multimodal Embed (Clipstral), a 1. 24B open-weight model that maps images, videos and multilingual text into one 1,024-dimension space",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/01/mistral-ai-releases-mistral-multimodal-embed-clipstral/",
+      "publishedAt": "2026-12-01T16:09:13.000Z",
+      "impact": 65
+    },
+    {
+      "id": "hugging-face-1796140615000-0",
+      "type": "live",
+      "category": "research",
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
       "excerpt": "New development from the frontier.",
       "source": "Hugging Face",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-      "publishedAt": "2026-11-30T15:10:01.000Z",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "publishedAt": "2026-12-01T15:56:55.000Z",
+      "impact": 87
+    },
+    {
+      "id": "hugging-face-1796140226000-1",
+      "type": "live",
+      "category": "research",
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "excerpt": "New development from the frontier.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "publishedAt": "2026-12-01T15:50:26.000Z",
       "impact": 75
     },
     {
@@ -66,77 +66,110 @@
       "excerpt": "Researchers reverse-engineered 312 million features inside the model, including the first clear \"deception circuit\" discovered in a frontier model.",
       "source": "Anthropic",
       "url": "https://anthropic.com/research/claude-4-interp",
-      "publishedAt": "2026-11-30T11:35:44.740Z",
+      "publishedAt": "2026-12-01T11:50:19.283Z",
       "impact": 91
     },
     {
-      "id": "arxiv-cs.ai-1796014800000-0",
-      "type": "live",
-      "category": "multimodal",
-      "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
-      "excerpt": "35062v1 Announce Type: new Abstract: We envision social world models that sustain persistent, evolving virtual societies, where autonomous characters accumulate experiences, develop relationships, and create stories t...",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2611.35062",
-      "publishedAt": "2026-11-30T05:00:00.000Z",
-      "impact": 58
-    },
-    {
-      "id": "arxiv-cs.ai-1796014800000-1",
-      "type": "live",
-      "category": "hardware",
-      "title": "After 15 Years of a Sleeping Beauty: Revitalizing and Extending the GPU Planner",
-      "excerpt": "35069v1 Announce Type: new Abstract: CuDPlan was an early GPU planner for cost-optimal classical planning.  It combined a compact postfix representation of grounded actions with batched state expansion on the graphics...",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2611.35069",
-      "publishedAt": "2026-11-30T05:00:00.000Z",
-      "impact": 58
-    },
-    {
-      "id": "arxiv-cs.ai-1796014800000-2",
+      "id": "marktechpost-1796109835000-1",
       "type": "live",
       "category": "llm",
-      "title": "Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems",
-      "excerpt": "35150v1 Announce Type: new Abstract: AI agents are ubiquitous and form a central part of many systems, from software development to autonomous vehicles.  They are most useful for data-dependent tasks, where external u...",
+      "title": "DoorDash AI Team Cuts LLM Search Costs 98% With an MCP Search Gateway",
+      "excerpt": "DoorDash Decoupled Search Grounding moves web search out of the model API and behind a shared MCP gateway.  In production, it matched native search accuracy while cutting search cost from $7",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/11/30/doordash-decoupled-search-grounding-mcp-gateway/",
+      "publishedAt": "2026-12-01T07:23:55.000Z",
+      "impact": 65
+    },
+    {
+      "id": "marktechpost-1796105749000-2",
+      "type": "live",
+      "category": "llm",
+      "title": "Meet Claude-BugHunter: An Open-Source Bug Bounty Skill Bundle for Claude Code",
+      "excerpt": "Claude-BugHunter is an open-source skill bundle that gives Claude Code 85 bug bounty and external red-team skills, 16 slash commands, a scope-enforcing engine and a 7-Question validation gate built from disclosed Hack...",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/11/30/elementalsoul-claude-bughunter-bug-bounty-skills-claude-code/",
+      "publishedAt": "2026-12-01T06:15:49.000Z",
+      "impact": 65
+    },
+    {
+      "id": "arxiv-cs.ai-1796101200000-0",
+      "type": "live",
+      "category": "robotics",
+      "title": "TextCanvasBench: A Comprehensive Benchmark for Complex and Long-Text Image Generation",
+      "excerpt": "38066v1 Announce Type: new Abstract: Recent open- and closed-source text-to-image (T2I) models can generate text-rich images, including scientific figures and presentation slides, yet existing benchmarks typically foc...",
       "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2611.35150",
-      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2611.38066",
+      "publishedAt": "2026-12-01T05:00:00.000Z",
+      "impact": 58
+    },
+    {
+      "id": "arxiv-cs.ai-1796101200000-1",
+      "type": "live",
+      "category": "llm",
+      "title": "Monitoring Untrusted Cyber-Offense Agents: A Control Evaluation on Real-Vulnerability Reproduction Tasks",
+      "excerpt": "38092v1 Announce Type: new Abstract: Chain-of-thought (CoT) monitoring of AI agents is the subject of a live disagreement, established almost entirely in code-sabotage and software-engineering settings.  We port trust...",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2611.38092",
+      "publishedAt": "2026-12-01T05:00:00.000Z",
       "impact": 69
     },
     {
-      "id": "arxiv-cs.ai-1796014800000-3",
+      "id": "arxiv-cs.ai-1796101200000-2",
+      "type": "live",
+      "category": "multimodal",
+      "title": "Beyond Group Size: The Spectral Geometry of Plackett-Luce Supervision",
+      "excerpt": "38105v1 Announce Type: new Abstract: LLM post-training increasingly uses ranked groups of candidate responses rather than isolated pairwise choices.  But a complete ranking is not simply a collection of independent pa...",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2611.38105",
+      "publishedAt": "2026-12-01T05:00:00.000Z",
+      "impact": 58
+    },
+    {
+      "id": "arxiv-cs.ai-1796101200000-3",
+      "type": "live",
+      "category": "robotics",
+      "title": "Weaving 3D Physics and Property Models on a Self-Improving Molecular Loom",
+      "excerpt": "38107v1 Announce Type: new Abstract: Foundation models for 3D molecular generation, property prediction, and interatomic potentials have matured rapidly as standalone artifacts.  Yet translating them into industrial d...",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2611.38107",
+      "publishedAt": "2026-12-01T05:00:00.000Z",
+      "impact": 58
+    },
+    {
+      "id": "arxiv-cs.ai-1796101200000-4",
+      "type": "live",
+      "category": "multimodal",
+      "title": "StateForge: Synthesizing Verifiable Long-Horizon Data for Tool-Using Agents via State-Change Supervision",
+      "excerpt": "38108v1 Announce Type: new Abstract: Synthesizing long-horizon training data for tool-using agents requires reachable goals and verifiable outcomes.  Successful tool calls do not guarantee task completion, while refer...",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2611.38108",
+      "publishedAt": "2026-12-01T05:00:00.000Z",
+      "impact": 69
+    },
+    {
+      "id": "arxiv-cs.ai-1796101200000-5",
+      "type": "live",
+      "category": "llm",
+      "title": "Rethinking Decomposition: A Controlled Pilot Study of Agentic Text-to-SQL",
+      "excerpt": "38183v1 Announce Type: new Abstract: Agentic Text-to-SQL systems often decompose complex questions into intermediate sub-questions before SQL generation.  However, the independent contribution of decomposition remains...",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2611.38183",
+      "publishedAt": "2026-12-01T05:00:00.000Z",
+      "impact": 69
+    },
+    {
+      "id": "hugging-face-1796076902000-2",
       "type": "live",
       "category": "research",
-      "title": "A Preregistered Replication of TreeOPSD on Qwen3-4B",
-      "excerpt": "35156v1 Announce Type: new Abstract: We preregister and run a replication of TreeOPSD (arXiv:2610. 23181) on Qwen3-4B-Thinking-2507, training a search agent on HotpotQA and measuring transfer to BrowseComp-Plus (BC+, ...",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2611.35156",
-      "publishedAt": "2026-11-30T05:00:00.000Z",
-      "impact": 58
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "excerpt": "New development from the frontier.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "publishedAt": "2026-11-30T22:15:02.000Z",
+      "impact": 75
     },
     {
-      "id": "arxiv-cs.ai-1796014800000-4",
-      "type": "live",
-      "category": "llm",
-      "title": "Alphabet-Sequence Analogical Reasoning Across Large Language Models",
-      "excerpt": "35158v1 Announce Type: new Abstract: Recent advances in analogical reasoning by large language models have raised the question of whether these capabilities extend across model families or remain specific to particula...",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2611.35158",
-      "publishedAt": "2026-11-30T05:00:00.000Z",
-      "impact": 58
-    },
-    {
-      "id": "arxiv-cs.ai-1796014800000-5",
-      "type": "live",
-      "category": "llm",
-      "title": "ForecastBench-Sim: Forecasting Simulated Worlds",
-      "excerpt": "35160v1 Announce Type: new Abstract: Predicting how a complex system will evolve is among the most general tests of reasoning under uncertainty, and among the hardest to benchmark.  Real-world forecasting benchmarks o...",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2611.35160",
-      "publishedAt": "2026-11-30T05:00:00.000Z",
-      "impact": 58
-    },
-    {
-      "id": "marktechpost-1795929759000-0",
+      "id": "marktechpost-1795929759000-3",
       "type": "live",
       "category": "llm",
       "title": "LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs",
@@ -144,39 +177,6 @@
       "source": "MarkTechPost",
       "url": "https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser/",
       "publishedAt": "2026-11-29T05:22:39.000Z",
-      "impact": 65
-    },
-    {
-      "id": "marktechpost-1795859133000-1",
-      "type": "live",
-      "category": "llm",
-      "title": "Ant Group Releases LingSante-3.1-flash: An Open-Weight MoE Model with 560B Total Parameters and 25B Activations per Token",
-      "excerpt": "Ant Group's Afu team open-sourced LingSante-3. 1-flash, a 560B-parameter MoE medical AI model with 25B active parameters, a 1M-token context and an MIT license",
-      "source": "MarkTechPost",
-      "url": "https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai/",
-      "publishedAt": "2026-11-28T09:45:33.000Z",
-      "impact": 65
-    },
-    {
-      "id": "marktechpost-1795751015000-2",
-      "type": "live",
-      "category": "llm",
-      "title": "nexos.ai AI Adoption Platform puts 200+ models behind one AI Gateway, with budget limits and governance built in",
-      "excerpt": "ai AI Adoption Platform puts 200+ models behind one AI Gateway, with budget limits and governance built in The post nexos. ai AI Adoption Platform puts 200+ models behind one AI Gateway, with budget limits and governa...",
-      "source": "MarkTechPost",
-      "url": "https://www.marktechpost.com/2026/11/26/nexos-ai-ai-gateway-200-models-governance/",
-      "publishedAt": "2026-11-27T03:43:35.000Z",
-      "impact": 65
-    },
-    {
-      "id": "marktechpost-1795750290000-3",
-      "type": "live",
-      "category": "llm",
-      "title": "Tencent Open-Sources DFly2: Speculative Decoding That Reuses the Target’s Sparse KV Cache",
-      "excerpt": "Tencent open-sourced DFly2, a speculative decoding drafter for sparse-attention LLMs.  Each draft layer reuses the target's KV cache and top-k indexer picks, adding no draft KV memory and lifting 64K serving throughpu...",
-      "source": "MarkTechPost",
-      "url": "https://www.marktechpost.com/2026/11/26/tencent-dfly2-speculative-decoding-sparse-models/",
-      "publishedAt": "2026-11-27T03:31:30.000Z",
       "impact": 65
     }
   ]

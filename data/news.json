@@ -1,10 +1,87 @@
 {
-  "lastUpdated": "2026-12-04T07:39:54.323Z",
+  "lastUpdated": "2026-12-04T20:35:05.759Z",
   "source": "AETHER + Public RSS (arXiv, Hugging Face, MarkTechPost, Ben's Bites)",
   "count": 16,
   "articles": [
     {
-      "id": "marktechpost-1796362083000-0",
+      "id": "marktechpost-1796402251000-0",
+      "type": "live",
+      "category": "llm",
+      "title": "Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model",
+      "excerpt": "Mistral AI released Crashtral, a 1. 5B-parameter physics foundation model that predicts full-vehicle frontal crash deformation, stress and plastic strain",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/",
+      "publishedAt": "2026-12-04T16:37:31.000Z",
+      "impact": 65
+    },
+    {
+      "id": "aether-grok43",
+      "type": "premium",
+      "category": "llm",
+      "title": "xAI releases Grok-4.3 with native long-horizon agent scaffolding",
+      "excerpt": "New model demonstrates 4.2× improvement on multi-step software engineering benchmarks and sustains coherent agent trajectories beyond 110k tokens.",
+      "source": "xAI",
+      "url": "https://x.ai/blog/grok-4.3",
+      "publishedAt": "2026-12-04T15:35:05.376Z",
+      "impact": 96
+    },
+    {
+      "id": "hugging-face-1796398206000-0",
+      "type": "live",
+      "category": "llm",
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "excerpt": "New development from the frontier.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "publishedAt": "2026-12-04T15:30:06.000Z",
+      "impact": 75
+    },
+    {
+      "id": "aether-figure03",
+      "type": "premium",
+      "category": "robotics",
+      "title": "Figure 03 completes 43-hour autonomous factory shift with zero interventions",
+      "excerpt": "Humanoid achieves new milestone in unsupervised operation, performing 1,240 unique tasks across three assembly lines at the BMW South Carolina plant.",
+      "source": "Figure AI",
+      "url": "https://figure.ai/news/03-milestone",
+      "publishedAt": "2026-12-04T11:35:05.376Z",
+      "impact": 89
+    },
+    {
+      "id": "marktechpost-1796381428000-1",
+      "type": "live",
+      "category": "multimodal",
+      "title": "Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context",
+      "excerpt": "Alibaba's Qwen team released Qwen4-35B-A3B, an Apache 2. 0 open-weight MoE model with 3B active parameters, native 1M-token context and text, image and video input",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/",
+      "publishedAt": "2026-12-04T10:50:28.000Z",
+      "impact": 65
+    },
+    {
+      "id": "marktechpost-1796372228000-2",
+      "type": "live",
+      "category": "llm",
+      "title": "Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling",
+      "excerpt": "Google released MedGemma 2, an open-weight medical model built on Gemma 4.  The 26B MoE scores 86",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/",
+      "publishedAt": "2026-12-04T08:17:08.000Z",
+      "impact": 65
+    },
+    {
+      "id": "aether-interp",
+      "type": "premium",
+      "category": "safety",
+      "title": "Anthropic publishes unprecedented mechanistic interpretability map of Claude 4",
+      "excerpt": "Researchers reverse-engineered 312 million features inside the model, including the first clear \"deception circuit\" discovered in a frontier model.",
+      "source": "Anthropic",
+      "url": "https://anthropic.com/research/claude-4-interp",
+      "publishedAt": "2026-12-04T06:35:05.376Z",
+      "impact": 91
+    },
+    {
+      "id": "marktechpost-1796362083000-3",
       "type": "live",
       "category": "hardware",
       "title": "Meet MiniMax M4: A 2.74T Open-Weight MoE Model Built for Chip Limits",
@@ -81,18 +158,7 @@
       "impact": 69
     },
     {
-      "id": "aether-grok43",
-      "type": "premium",
-      "category": "llm",
-      "title": "xAI releases Grok-4.3 with native long-horizon agent scaffolding",
-      "excerpt": "New model demonstrates 4.2× improvement on multi-step software engineering benchmarks and sustains coherent agent trajectories beyond 110k tokens.",
-      "source": "xAI",
-      "url": "https://x.ai/blog/grok-4.3",
-      "publishedAt": "2026-12-04T02:39:54.018Z",
-      "impact": 96
-    },
-    {
-      "id": "hugging-face-1796342400000-0",
+      "id": "hugging-face-1796342400000-1",
       "type": "live",
       "category": "research",
       "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
@@ -103,40 +169,7 @@
       "impact": 75
     },
     {
-      "id": "aether-figure03",
-      "type": "premium",
-      "category": "robotics",
-      "title": "Figure 03 completes 43-hour autonomous factory shift with zero interventions",
-      "excerpt": "Humanoid achieves new milestone in unsupervised operation, performing 1,240 unique tasks across three assembly lines at the BMW South Carolina plant.",
-      "source": "Figure AI",
-      "url": "https://figure.ai/news/03-milestone",
-      "publishedAt": "2026-12-03T22:39:54.018Z",
-      "impact": 89
-    },
-    {
-      "id": "aether-interp",
-      "type": "premium",
-      "category": "safety",
-      "title": "Anthropic publishes unprecedented mechanistic interpretability map of Claude 4",
-      "excerpt": "Researchers reverse-engineered 312 million features inside the model, including the first clear \"deception circuit\" discovered in a frontier model.",
-      "source": "Anthropic",
-      "url": "https://anthropic.com/research/claude-4-interp",
-      "publishedAt": "2026-12-03T17:39:54.018Z",
-      "impact": 91
-    },
-    {
-      "id": "marktechpost-1796314293000-1",
-      "type": "live",
-      "category": "llm",
-      "title": "NVIDIA Releases CodonFM 5B, an Open Codon-Level RNA Foundation Model",
-      "excerpt": "NVIDIA released CodonFM 5B and 5B-CDWT, two open 4. 85B-parameter codon-level RNA models for mRNA design and variant scoring",
-      "source": "MarkTechPost",
-      "url": "https://www.marktechpost.com/2026/12/03/nvidia-codonfm-5b-rna-foundation-model/",
-      "publishedAt": "2026-12-03T16:11:33.000Z",
-      "impact": 65
-    },
-    {
-      "id": "hugging-face-1796313332000-1",
+      "id": "hugging-face-1796313332000-2",
       "type": "live",
       "category": "multimodal",
       "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
@@ -145,39 +178,6 @@
       "url": "https://huggingface.co/blog/allenai/molmo3",
       "publishedAt": "2026-12-03T15:55:32.000Z",
       "impact": 75
-    },
-    {
-      "id": "marktechpost-1796287955000-2",
-      "type": "live",
-      "category": "research",
-      "title": "NVIDIA Open-Sources Kumo Engine to Train GNNs on Relational Databases",
-      "excerpt": "NVIDIA Kumo Engine is an Apache 2. 0 Python and Rust engine that turns relational tables into an on-disk graph, samples time-correct neighborhoods from NVMe, and trains GNNs on billion-row enterprise data",
-      "source": "MarkTechPost",
-      "url": "https://www.marktechpost.com/2026/12/03/nvidia-kumo-engine-open-source-relational-graph-learning/",
-      "publishedAt": "2026-12-03T08:52:35.000Z",
-      "impact": 65
-    },
-    {
-      "id": "marktechpost-1796280644000-3",
-      "type": "live",
-      "category": "llm",
-      "title": "Ai2 Releases MolmoWeb 2: Open Visual Web Agents Trained With Reinforcement Learning RL",
-      "excerpt": "Ai2 released MolmoWeb 2, an open visual web agent family in 4B, 9B and 27B sizes built on Qwen3.  The 27B model scores 94",
-      "source": "MarkTechPost",
-      "url": "https://www.marktechpost.com/2026/12/02/ai2-molmoweb-2-open-visual-web-agent/",
-      "publishedAt": "2026-12-03T06:50:44.000Z",
-      "impact": 77
-    },
-    {
-      "id": "hugging-face-1796274091000-2",
-      "type": "live",
-      "category": "multimodal",
-      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-      "excerpt": "New development from the frontier.",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-      "publishedAt": "2026-12-03T05:01:31.000Z",
-      "impact": 93
     }
   ]
 }

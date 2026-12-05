@@ -1,8 +1,19 @@
 {
-  "lastUpdated": "2026-12-05T07:03:01.462Z",
+  "lastUpdated": "2026-12-05T20:11:11.151Z",
   "source": "AETHER + Public RSS (arXiv, Hugging Face, MarkTechPost, Ben's Bites)",
   "count": 10,
   "articles": [
+    {
+      "id": "marktechpost-1796483900000-0",
+      "type": "live",
+      "category": "research",
+      "title": "Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework",
+      "excerpt": "Sakana AI and 4 universities introduced HilbNets, a geometric deep learning framework where every point can carry a whole function.  GCNs, sheaf and gauge networks become special cases, backed by convergence and trans...",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/",
+      "publishedAt": "2026-12-05T15:18:20.000Z",
+      "impact": 65
+    },
     {
       "id": "aether-grok43",
       "type": "premium",
@@ -11,7 +22,7 @@
       "excerpt": "New model demonstrates 4.2× improvement on multi-step software engineering benchmarks and sustains coherent agent trajectories beyond 110k tokens.",
       "source": "xAI",
       "url": "https://x.ai/blog/grok-4.3",
-      "publishedAt": "2026-12-05T02:03:01.156Z",
+      "publishedAt": "2026-12-05T15:11:10.860Z",
       "impact": 96
     },
     {
@@ -22,7 +33,7 @@
       "excerpt": "Humanoid achieves new milestone in unsupervised operation, performing 1,240 unique tasks across three assembly lines at the BMW South Carolina plant.",
       "source": "Figure AI",
       "url": "https://figure.ai/news/03-milestone",
-      "publishedAt": "2026-12-04T22:03:01.156Z",
+      "publishedAt": "2026-12-05T11:11:10.860Z",
       "impact": 89
     },
     {
@@ -33,11 +44,11 @@
       "excerpt": "Researchers reverse-engineered 312 million features inside the model, including the first clear \"deception circuit\" discovered in a frontier model.",
       "source": "Anthropic",
       "url": "https://anthropic.com/research/claude-4-interp",
-      "publishedAt": "2026-12-04T17:03:01.156Z",
+      "publishedAt": "2026-12-05T06:11:10.860Z",
       "impact": 91
     },
     {
-      "id": "marktechpost-1796402251000-0",
+      "id": "marktechpost-1796402251000-1",
       "type": "live",
       "category": "llm",
       "title": "Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model",
@@ -59,7 +70,7 @@
       "impact": 75
     },
     {
-      "id": "marktechpost-1796381428000-1",
+      "id": "marktechpost-1796381428000-2",
       "type": "live",
       "category": "multimodal",
       "title": "Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context",
@@ -70,7 +81,7 @@
       "impact": 65
     },
     {
-      "id": "marktechpost-1796372228000-2",
+      "id": "marktechpost-1796372228000-3",
       "type": "live",
       "category": "llm",
       "title": "Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling",
@@ -78,17 +89,6 @@
       "source": "MarkTechPost",
       "url": "https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/",
       "publishedAt": "2026-12-04T08:17:08.000Z",
-      "impact": 65
-    },
-    {
-      "id": "marktechpost-1796362083000-3",
-      "type": "live",
-      "category": "hardware",
-      "title": "Meet MiniMax M4: A 2.74T Open-Weight MoE Model Built for Chip Limits",
-      "excerpt": "MiniMax released M4, a 2. 74T-parameter open-weight MoE model with 66B active parameters and a 1M-token context",
-      "source": "MarkTechPost",
-      "url": "https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model/",
-      "publishedAt": "2026-12-04T05:28:03.000Z",
       "impact": 65
     },
     {

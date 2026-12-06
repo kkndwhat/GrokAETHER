@@ -1,19 +1,8 @@
 {
-  "lastUpdated": "2026-12-06T06:52:50.304Z",
+  "lastUpdated": "2026-12-06T20:12:28.261Z",
   "source": "AETHER + Public RSS (arXiv, Hugging Face, MarkTechPost, Ben's Bites)",
   "count": 10,
   "articles": [
-    {
-      "id": "marktechpost-1796530525000-0",
-      "type": "live",
-      "category": "llm",
-      "title": "Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text",
-      "excerpt": "Amazon released Chronos-3, an Apache 2. 0 time series foundation model family from 25M to 1",
-      "source": "MarkTechPost",
-      "url": "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/",
-      "publishedAt": "2026-12-06T04:15:25.000Z",
-      "impact": 65
-    },
     {
       "id": "aether-grok43",
       "type": "premium",
@@ -22,7 +11,7 @@
       "excerpt": "New model demonstrates 4.2× improvement on multi-step software engineering benchmarks and sustains coherent agent trajectories beyond 110k tokens.",
       "source": "xAI",
       "url": "https://x.ai/blog/grok-4.3",
-      "publishedAt": "2026-12-06T01:52:50.049Z",
+      "publishedAt": "2026-12-06T15:12:27.953Z",
       "impact": 96
     },
     {
@@ -33,7 +22,7 @@
       "excerpt": "Humanoid achieves new milestone in unsupervised operation, performing 1,240 unique tasks across three assembly lines at the BMW South Carolina plant.",
       "source": "Figure AI",
       "url": "https://figure.ai/news/03-milestone",
-      "publishedAt": "2026-12-05T21:52:50.049Z",
+      "publishedAt": "2026-12-06T11:12:27.953Z",
       "impact": 89
     },
     {
@@ -44,8 +33,19 @@
       "excerpt": "Researchers reverse-engineered 312 million features inside the model, including the first clear \"deception circuit\" discovered in a frontier model.",
       "source": "Anthropic",
       "url": "https://anthropic.com/research/claude-4-interp",
-      "publishedAt": "2026-12-05T16:52:50.049Z",
+      "publishedAt": "2026-12-06T06:12:27.953Z",
       "impact": 91
+    },
+    {
+      "id": "marktechpost-1796530525000-0",
+      "type": "live",
+      "category": "llm",
+      "title": "Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text",
+      "excerpt": "Amazon released Chronos-3, an Apache 2. 0 time series foundation model family from 25M to 1",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/",
+      "publishedAt": "2026-12-06T04:15:25.000Z",
+      "impact": 65
     },
     {
       "id": "marktechpost-1796483900000-1",

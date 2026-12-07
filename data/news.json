@@ -1,8 +1,74 @@
 {
-  "lastUpdated": "2026-12-06T20:12:28.261Z",
+  "lastUpdated": "2026-12-07T07:25:26.407Z",
   "source": "AETHER + Public RSS (arXiv, Hugging Face, MarkTechPost, Ben's Bites)",
-  "count": 10,
+  "count": 16,
   "articles": [
+    {
+      "id": "arxiv-cs.ai-1796619600000-0",
+      "type": "live",
+      "category": "safety",
+      "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
+      "excerpt": "06323v1 Announce Type: new Abstract: Alignment between a user and a personalized assistant is not a static achievement.  Circumstances evolve, and users typically communicate these shifts through life events rather th...",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.06323",
+      "publishedAt": "2026-12-07T05:00:00.000Z",
+      "impact": 69
+    },
+    {
+      "id": "arxiv-cs.ai-1796619600000-1",
+      "type": "live",
+      "category": "llm",
+      "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
+      "excerpt": "06327v1 Announce Type: new Abstract: Can a large language model autonomously perform decision analysis correctly.  We test seven models from four providers on the Oil Wildcatter influence diagram, a classical problem ...",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.06327",
+      "publishedAt": "2026-12-07T05:00:00.000Z",
+      "impact": 58
+    },
+    {
+      "id": "arxiv-cs.ai-1796619600000-2",
+      "type": "live",
+      "category": "llm",
+      "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
+      "excerpt": "06334v1 Announce Type: new Abstract: Reliable deployment of AI agents still requires substantial human effort to inspect failures, identify root causes, modify the appropriate workflow component, and repeatedly re-eva...",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.06334",
+      "publishedAt": "2026-12-07T05:00:00.000Z",
+      "impact": 69
+    },
+    {
+      "id": "arxiv-cs.ai-1796619600000-3",
+      "type": "live",
+      "category": "research",
+      "title": "OwnPI: Your Own Principal Investigator",
+      "excerpt": "06341v1 Announce Type: new Abstract: AI research agents increasingly support tasks across the scientific process, yet coordinating these tasks into a sustained research workflow remains challenging.  Here, we present ...",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.06341",
+      "publishedAt": "2026-12-07T05:00:00.000Z",
+      "impact": 58
+    },
+    {
+      "id": "arxiv-cs.ai-1796619600000-4",
+      "type": "live",
+      "category": "llm",
+      "title": "Language-Mass Precision: A Measure-Theoretic View of Finite Logs and Infinite Model Languages",
+      "excerpt": "06345v1 Announce Type: new Abstract: In process mining, precision assesses how much behaviour permitted by a process model is unsupported by the observed event log.  We propose Language-Mass Precision (LMP): a quotien...",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.06345",
+      "publishedAt": "2026-12-07T05:00:00.000Z",
+      "impact": 58
+    },
+    {
+      "id": "arxiv-cs.ai-1796619600000-5",
+      "type": "live",
+      "category": "safety",
+      "title": "TRACE: Benchmarking Agentic Causal Estimation from Text under Covariate and Posterior Shift",
+      "excerpt": "06351v1 Announce Type: new Abstract: Average treatment effect (ATE) estimation is central to causal inference, but extending it to settings with open-ended text covariates is not straightforward.  An estimator must co...",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.06351",
+      "publishedAt": "2026-12-07T05:00:00.000Z",
+      "impact": 69
+    },
     {
       "id": "aether-grok43",
       "type": "premium",
@@ -11,7 +77,7 @@
       "excerpt": "New model demonstrates 4.2× improvement on multi-step software engineering benchmarks and sustains coherent agent trajectories beyond 110k tokens.",
       "source": "xAI",
       "url": "https://x.ai/blog/grok-4.3",
-      "publishedAt": "2026-12-06T15:12:27.953Z",
+      "publishedAt": "2026-12-07T02:25:26.081Z",
       "impact": 96
     },
     {
@@ -22,7 +88,7 @@
       "excerpt": "Humanoid achieves new milestone in unsupervised operation, performing 1,240 unique tasks across three assembly lines at the BMW South Carolina plant.",
       "source": "Figure AI",
       "url": "https://figure.ai/news/03-milestone",
-      "publishedAt": "2026-12-06T11:12:27.953Z",
+      "publishedAt": "2026-12-06T22:25:26.081Z",
       "impact": 89
     },
     {
@@ -33,7 +99,7 @@
       "excerpt": "Researchers reverse-engineered 312 million features inside the model, including the first clear \"deception circuit\" discovered in a frontier model.",
       "source": "Anthropic",
       "url": "https://anthropic.com/research/claude-4-interp",
-      "publishedAt": "2026-12-06T06:12:27.953Z",
+      "publishedAt": "2026-12-06T17:25:26.081Z",
       "impact": 91
     },
     {

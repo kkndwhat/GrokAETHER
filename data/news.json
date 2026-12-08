@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T01:41:13.306Z",
+  "lastUpdated": "2026-12-08T17:57:41.099Z",
   "source": "AETHER + Public RSS (arXiv, Hugging Face, MarkTechPost, Ben's Bites)",
   "count": 16,
   "articles": [
@@ -11,7 +11,7 @@
       "excerpt": "New model demonstrates 4.2× improvement on multi-step software engineering benchmarks and sustains coherent agent trajectories beyond 110k tokens.",
       "source": "xAI",
       "url": "https://x.ai/blog/grok-4.3",
-      "publishedAt": "2026-12-07T20:41:12.869Z",
+      "publishedAt": "2026-12-08T12:57:40.655Z",
       "impact": 96
     },
     {
@@ -22,8 +22,74 @@
       "excerpt": "Humanoid achieves new milestone in unsupervised operation, performing 1,240 unique tasks across three assembly lines at the BMW South Carolina plant.",
       "source": "Figure AI",
       "url": "https://figure.ai/news/03-milestone",
-      "publishedAt": "2026-12-07T16:41:12.869Z",
+      "publishedAt": "2026-12-08T08:57:40.655Z",
       "impact": 89
+    },
+    {
+      "id": "arxiv-cs.ai-1796706000000-0",
+      "type": "live",
+      "category": "research",
+      "title": "TraceGate: Cross-Runtime Trace Normalization and Layered Quality Gates for Local Agents",
+      "excerpt": "08011v1 Announce Type: new Abstract: An agent can return a plausible answer after a tool failure, a mismatched result, or an incomplete execution path.  Outcome-only evaluation hides these cases, while runtime-specifi...",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.08011",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "impact": 69
+    },
+    {
+      "id": "arxiv-cs.ai-1796706000000-1",
+      "type": "live",
+      "category": "safety",
+      "title": "State Tokens for Learning Agents: Steering Values After Training",
+      "excerpt": "08012v1 Announce Type: new Abstract: State tokens are special tokens whose semantics are propositions about the model's relation to the task - epistemic (ABSTAIN: unanswerable-for-me), evaluative (CARE: another party'...",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.08012",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "impact": 69
+    },
+    {
+      "id": "arxiv-cs.ai-1796706000000-2",
+      "type": "live",
+      "category": "hardware",
+      "title": "EdgeTal: On-Device Agentic RAG for Privacy-Preserving Talent Discovery",
+      "excerpt": "08013v1 Announce Type: new Abstract: Recruitment professionals increasingly rely on cloud-based LLMs to screen candidate resumes, but transmitting resumes containing Personally Identifiable Information to third-party ...",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.08013",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "impact": 69
+    },
+    {
+      "id": "arxiv-cs.ai-1796706000000-3",
+      "type": "live",
+      "category": "research",
+      "title": "Answer Set Programs with Intensional Functions and Aggregates",
+      "excerpt": "08207v1 Announce Type: new Abstract: We introduce a new framework for Answer Set Programming (ASP) with intensional functions and aggregates that generalizes several existing approaches.  We use this framework to defi...",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.08207",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "impact": 58
+    },
+    {
+      "id": "arxiv-cs.ai-1796706000000-4",
+      "type": "live",
+      "category": "robotics",
+      "title": "The Riemann Proof Atlas: organising a distributed human audit of a Lean 4 development that targets Mathlib's Riemann hypothesis",
+      "excerpt": "08225v1 Announce Type: new Abstract: In November 2026 Levent Alp\\\"oge announced a proof of the Riemann hypothesis found with Claude, with a Lean formalisation of about 17.  Luke Sernau and colleagues at Anthropic have...",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.08225",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "impact": 58
+    },
+    {
+      "id": "arxiv-cs.ai-1796706000000-5",
+      "type": "live",
+      "category": "llm",
+      "title": "Agent-as-a-Tool for Service Providers: Capability Transfer and Token Savings at Scale",
+      "excerpt": "08227v1 Announce Type: new Abstract: As large language model (LLM) powered agents increasingly rely on external tools, should the tools for a dedicated service be exposed directly to the client agent's LLM (Direct Too...",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.08227",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "impact": 69
     },
     {
       "id": "aether-interp",
@@ -33,77 +99,22 @@
       "excerpt": "Researchers reverse-engineered 312 million features inside the model, including the first clear \"deception circuit\" discovered in a frontier model.",
       "source": "Anthropic",
       "url": "https://anthropic.com/research/claude-4-interp",
-      "publishedAt": "2026-12-07T11:41:12.869Z",
+      "publishedAt": "2026-12-08T03:57:40.655Z",
       "impact": 91
     },
     {
-      "id": "arxiv-cs.ai-1796619600000-0",
-      "type": "live",
-      "category": "safety",
-      "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
-      "excerpt": "06323v1 Announce Type: new Abstract: Alignment between a user and a personalized assistant is not a static achievement.  Circumstances evolve, and users typically communicate these shifts through life events rather th...",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.06323",
-      "publishedAt": "2026-12-07T05:00:00.000Z",
-      "impact": 69
-    },
-    {
-      "id": "arxiv-cs.ai-1796619600000-1",
-      "type": "live",
-      "category": "llm",
-      "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
-      "excerpt": "06327v1 Announce Type: new Abstract: Can a large language model autonomously perform decision analysis correctly.  We test seven models from four providers on the Oil Wildcatter influence diagram, a classical problem ...",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.06327",
-      "publishedAt": "2026-12-07T05:00:00.000Z",
-      "impact": 58
-    },
-    {
-      "id": "arxiv-cs.ai-1796619600000-2",
-      "type": "live",
-      "category": "llm",
-      "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
-      "excerpt": "06334v1 Announce Type: new Abstract: Reliable deployment of AI agents still requires substantial human effort to inspect failures, identify root causes, modify the appropriate workflow component, and repeatedly re-eva...",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.06334",
-      "publishedAt": "2026-12-07T05:00:00.000Z",
-      "impact": 69
-    },
-    {
-      "id": "arxiv-cs.ai-1796619600000-3",
+      "id": "hugging-face-1796688000000-0",
       "type": "live",
       "category": "research",
-      "title": "OwnPI: Your Own Principal Investigator",
-      "excerpt": "06341v1 Announce Type: new Abstract: AI research agents increasingly support tasks across the scientific process, yet coordinating these tasks into a sustained research workflow remains challenging.  Here, we present ...",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.06341",
-      "publishedAt": "2026-12-07T05:00:00.000Z",
-      "impact": 58
+      "title": "Post-quantum SSH on the Hub",
+      "excerpt": "New development from the frontier.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/blog/ssh-post-quantum",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "impact": 75
     },
     {
-      "id": "arxiv-cs.ai-1796619600000-4",
-      "type": "live",
-      "category": "llm",
-      "title": "Language-Mass Precision: A Measure-Theoretic View of Finite Logs and Infinite Model Languages",
-      "excerpt": "06345v1 Announce Type: new Abstract: In process mining, precision assesses how much behaviour permitted by a process model is unsupported by the observed event log.  We propose Language-Mass Precision (LMP): a quotien...",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.06345",
-      "publishedAt": "2026-12-07T05:00:00.000Z",
-      "impact": 58
-    },
-    {
-      "id": "arxiv-cs.ai-1796619600000-5",
-      "type": "live",
-      "category": "safety",
-      "title": "TRACE: Benchmarking Agentic Causal Estimation from Text under Covariate and Posterior Shift",
-      "excerpt": "06351v1 Announce Type: new Abstract: Average treatment effect (ATE) estimation is central to causal inference, but extending it to settings with open-ended text covariates is not straightforward.  An estimator must co...",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.06351",
-      "publishedAt": "2026-12-07T05:00:00.000Z",
-      "impact": 69
-    },
-    {
-      "id": "hugging-face-1796601600000-0",
+      "id": "hugging-face-1796601600000-1",
       "type": "live",
       "category": "research",
       "title": "Harness Adapters for All, Now!",
@@ -147,7 +158,7 @@
       "impact": 65
     },
     {
-      "id": "hugging-face-1796398206000-1",
+      "id": "hugging-face-1796398206000-2",
       "type": "live",
       "category": "llm",
       "title": "Ash: a leading Physical AI model built for the edge",
@@ -167,17 +178,6 @@
       "url": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/",
       "publishedAt": "2026-12-04T10:50:28.000Z",
       "impact": 65
-    },
-    {
-      "id": "hugging-face-1796342400000-2",
-      "type": "live",
-      "category": "research",
-      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "excerpt": "New development from the frontier.",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/blog/qwen4",
-      "publishedAt": "2026-12-04T00:00:00.000Z",
-      "impact": 75
     }
   ]
 }

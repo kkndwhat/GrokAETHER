@@ -1,8 +1,41 @@
 {
-  "lastUpdated": "2026-12-07T07:25:26.407Z",
+  "lastUpdated": "2026-12-08T01:41:13.306Z",
   "source": "AETHER + Public RSS (arXiv, Hugging Face, MarkTechPost, Ben's Bites)",
   "count": 16,
   "articles": [
+    {
+      "id": "aether-grok43",
+      "type": "premium",
+      "category": "llm",
+      "title": "xAI releases Grok-4.3 with native long-horizon agent scaffolding",
+      "excerpt": "New model demonstrates 4.2× improvement on multi-step software engineering benchmarks and sustains coherent agent trajectories beyond 110k tokens.",
+      "source": "xAI",
+      "url": "https://x.ai/blog/grok-4.3",
+      "publishedAt": "2026-12-07T20:41:12.869Z",
+      "impact": 96
+    },
+    {
+      "id": "aether-figure03",
+      "type": "premium",
+      "category": "robotics",
+      "title": "Figure 03 completes 43-hour autonomous factory shift with zero interventions",
+      "excerpt": "Humanoid achieves new milestone in unsupervised operation, performing 1,240 unique tasks across three assembly lines at the BMW South Carolina plant.",
+      "source": "Figure AI",
+      "url": "https://figure.ai/news/03-milestone",
+      "publishedAt": "2026-12-07T16:41:12.869Z",
+      "impact": 89
+    },
+    {
+      "id": "aether-interp",
+      "type": "premium",
+      "category": "safety",
+      "title": "Anthropic publishes unprecedented mechanistic interpretability map of Claude 4",
+      "excerpt": "Researchers reverse-engineered 312 million features inside the model, including the first clear \"deception circuit\" discovered in a frontier model.",
+      "source": "Anthropic",
+      "url": "https://anthropic.com/research/claude-4-interp",
+      "publishedAt": "2026-12-07T11:41:12.869Z",
+      "impact": 91
+    },
     {
       "id": "arxiv-cs.ai-1796619600000-0",
       "type": "live",
@@ -70,37 +103,15 @@
       "impact": 69
     },
     {
-      "id": "aether-grok43",
-      "type": "premium",
-      "category": "llm",
-      "title": "xAI releases Grok-4.3 with native long-horizon agent scaffolding",
-      "excerpt": "New model demonstrates 4.2× improvement on multi-step software engineering benchmarks and sustains coherent agent trajectories beyond 110k tokens.",
-      "source": "xAI",
-      "url": "https://x.ai/blog/grok-4.3",
-      "publishedAt": "2026-12-07T02:25:26.081Z",
-      "impact": 96
-    },
-    {
-      "id": "aether-figure03",
-      "type": "premium",
-      "category": "robotics",
-      "title": "Figure 03 completes 43-hour autonomous factory shift with zero interventions",
-      "excerpt": "Humanoid achieves new milestone in unsupervised operation, performing 1,240 unique tasks across three assembly lines at the BMW South Carolina plant.",
-      "source": "Figure AI",
-      "url": "https://figure.ai/news/03-milestone",
-      "publishedAt": "2026-12-06T22:25:26.081Z",
-      "impact": 89
-    },
-    {
-      "id": "aether-interp",
-      "type": "premium",
-      "category": "safety",
-      "title": "Anthropic publishes unprecedented mechanistic interpretability map of Claude 4",
-      "excerpt": "Researchers reverse-engineered 312 million features inside the model, including the first clear \"deception circuit\" discovered in a frontier model.",
-      "source": "Anthropic",
-      "url": "https://anthropic.com/research/claude-4-interp",
-      "publishedAt": "2026-12-06T17:25:26.081Z",
-      "impact": 91
+      "id": "hugging-face-1796601600000-0",
+      "type": "live",
+      "category": "research",
+      "title": "Harness Adapters for All, Now!",
+      "excerpt": "New development from the frontier.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "impact": 75
     },
     {
       "id": "marktechpost-1796530525000-0",
@@ -136,7 +147,7 @@
       "impact": 65
     },
     {
-      "id": "hugging-face-1796398206000-0",
+      "id": "hugging-face-1796398206000-1",
       "type": "live",
       "category": "llm",
       "title": "Ash: a leading Physical AI model built for the edge",
@@ -158,7 +169,7 @@
       "impact": 65
     },
     {
-      "id": "hugging-face-1796342400000-1",
+      "id": "hugging-face-1796342400000-2",
       "type": "live",
       "category": "research",
       "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
@@ -166,17 +177,6 @@
       "source": "Hugging Face",
       "url": "https://huggingface.co/blog/qwen4",
       "publishedAt": "2026-12-04T00:00:00.000Z",
-      "impact": 75
-    },
-    {
-      "id": "hugging-face-1796313332000-2",
-      "type": "live",
-      "category": "multimodal",
-      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "excerpt": "New development from the frontier.",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/blog/allenai/molmo3",
-      "publishedAt": "2026-12-03T15:55:32.000Z",
       "impact": 75
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T17:57:41.099Z",
+  "lastUpdated": "2026-12-09T03:35:10.585Z",
   "source": "AETHER + Public RSS (arXiv, Hugging Face, MarkTechPost, Ben's Bites)",
   "count": 16,
   "articles": [
@@ -11,8 +11,19 @@
       "excerpt": "New model demonstrates 4.2× improvement on multi-step software engineering benchmarks and sustains coherent agent trajectories beyond 110k tokens.",
       "source": "xAI",
       "url": "https://x.ai/blog/grok-4.3",
-      "publishedAt": "2026-12-08T12:57:40.655Z",
+      "publishedAt": "2026-12-08T22:35:10.200Z",
       "impact": 96
+    },
+    {
+      "id": "hugging-face-1796760381000-0",
+      "type": "live",
+      "category": "research",
+      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "excerpt": "New development from the frontier.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/blog/allenai/specter3",
+      "publishedAt": "2026-12-08T20:06:21.000Z",
+      "impact": 75
     },
     {
       "id": "aether-figure03",
@@ -22,8 +33,19 @@
       "excerpt": "Humanoid achieves new milestone in unsupervised operation, performing 1,240 unique tasks across three assembly lines at the BMW South Carolina plant.",
       "source": "Figure AI",
       "url": "https://figure.ai/news/03-milestone",
-      "publishedAt": "2026-12-08T08:57:40.655Z",
+      "publishedAt": "2026-12-08T18:35:10.200Z",
       "impact": 89
+    },
+    {
+      "id": "aether-interp",
+      "type": "premium",
+      "category": "safety",
+      "title": "Anthropic publishes unprecedented mechanistic interpretability map of Claude 4",
+      "excerpt": "Researchers reverse-engineered 312 million features inside the model, including the first clear \"deception circuit\" discovered in a frontier model.",
+      "source": "Anthropic",
+      "url": "https://anthropic.com/research/claude-4-interp",
+      "publishedAt": "2026-12-08T13:35:10.200Z",
+      "impact": 91
     },
     {
       "id": "arxiv-cs.ai-1796706000000-0",
@@ -92,18 +114,7 @@
       "impact": 69
     },
     {
-      "id": "aether-interp",
-      "type": "premium",
-      "category": "safety",
-      "title": "Anthropic publishes unprecedented mechanistic interpretability map of Claude 4",
-      "excerpt": "Researchers reverse-engineered 312 million features inside the model, including the first clear \"deception circuit\" discovered in a frontier model.",
-      "source": "Anthropic",
-      "url": "https://anthropic.com/research/claude-4-interp",
-      "publishedAt": "2026-12-08T03:57:40.655Z",
-      "impact": 91
-    },
-    {
-      "id": "hugging-face-1796688000000-0",
+      "id": "hugging-face-1796688000000-1",
       "type": "live",
       "category": "research",
       "title": "Post-quantum SSH on the Hub",
@@ -114,7 +125,7 @@
       "impact": 75
     },
     {
-      "id": "hugging-face-1796601600000-1",
+      "id": "hugging-face-1796601600000-2",
       "type": "live",
       "category": "research",
       "title": "Harness Adapters for All, Now!",
@@ -156,17 +167,6 @@
       "url": "https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/",
       "publishedAt": "2026-12-04T16:37:31.000Z",
       "impact": 65
-    },
-    {
-      "id": "hugging-face-1796398206000-2",
-      "type": "live",
-      "category": "llm",
-      "title": "Ash: a leading Physical AI model built for the edge",
-      "excerpt": "New development from the frontier.",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "publishedAt": "2026-12-04T15:30:06.000Z",
-      "impact": 75
     },
     {
       "id": "marktechpost-1796381428000-3",

@@ -1,10 +1,164 @@
 {
-  "lastUpdated": "2026-12-09T20:22:30.588Z",
+  "lastUpdated": "2026-12-10T13:58:06.089Z",
   "source": "AETHER + Public RSS (arXiv, Hugging Face, MarkTechPost, Ben's Bites)",
   "count": 16,
   "articles": [
     {
-      "id": "hugging-face-1796843693000-0",
+      "id": "marktechpost-1796901171000-0",
+      "type": "live",
+      "category": "research",
+      "title": "Meta Moves Velox, Its C++ Execution Engine, to Neutral Governance",
+      "excerpt": "Meta has contributed Velox, its open-source C++ execution engine, to the Linux Foundation.  A planned Velox Foundation, backed by Google, IBM, Microsoft, NVIDIA and Uber, will govern the library behind Presto C++ and ...",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/10/meta-velox-linux-foundation-velox-foundation/",
+      "publishedAt": "2026-12-10T11:12:51.000Z",
+      "impact": 65
+    },
+    {
+      "id": "hugging-face-1796894288000-0",
+      "type": "live",
+      "category": "hardware",
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "excerpt": "New development from the frontier.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "publishedAt": "2026-12-10T09:18:08.000Z",
+      "impact": 75
+    },
+    {
+      "id": "aether-grok43",
+      "type": "premium",
+      "category": "llm",
+      "title": "xAI releases Grok-4.3 with native long-horizon agent scaffolding",
+      "excerpt": "New model demonstrates 4.2× improvement on multi-step software engineering benchmarks and sustains coherent agent trajectories beyond 110k tokens.",
+      "source": "xAI",
+      "url": "https://x.ai/blog/grok-4.3",
+      "publishedAt": "2026-12-10T08:58:05.759Z",
+      "impact": 96
+    },
+    {
+      "id": "arxiv-cs.ai-1796878800000-0",
+      "type": "live",
+      "category": "multimodal",
+      "title": "A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation",
+      "excerpt": "13797v1 Announce Type: new Abstract: Commercial music source-separation services are widely used for vocal isolation and instrumental extraction, yet standardized evaluations of their performance remain limited.  This...",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.13797",
+      "publishedAt": "2026-12-10T05:00:00.000Z",
+      "impact": 58
+    },
+    {
+      "id": "arxiv-cs.ai-1796878800000-1",
+      "type": "live",
+      "category": "robotics",
+      "title": "Human Understanding at Machine Speed: A Decision Model of Research Comprehension, with Conditional Bounds and Simulations",
+      "excerpt": "13798v1 Announce Type: new Abstract: Research now arrives in greater volume and larger pieces, some produced and checked by machines, and understanding has not been shown to keep pace.  We ask what limits a researcher...",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.13798",
+      "publishedAt": "2026-12-10T05:00:00.000Z",
+      "impact": 58
+    },
+    {
+      "id": "arxiv-cs.ai-1796878800000-2",
+      "type": "live",
+      "category": "llm",
+      "title": "SDGYM Benchmarking generative relational models for synthetic data generation",
+      "excerpt": "13814v1 Announce Type: new Abstract: SDGym benchmarks generative relational models (GRMs) across datasets on two measures: synthetic data quality and runtime.  It asks a practical question: How much better is the synt...",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.13814",
+      "publishedAt": "2026-12-10T05:00:00.000Z",
+      "impact": 58
+    },
+    {
+      "id": "arxiv-cs.ai-1796878800000-3",
+      "type": "live",
+      "category": "hardware",
+      "title": "Myla: Maximizing Yield on Lean Hardware for Resource-Constrained MoE Inference",
+      "excerpt": "13878v1 Announce Type: new Abstract: Older GPUs remain in workstations and compute clusters, yet modern inference software increasingly targets newer hardware, leaving these devices with limited support or poor perfor...",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.13878",
+      "publishedAt": "2026-12-10T05:00:00.000Z",
+      "impact": 58
+    },
+    {
+      "id": "arxiv-cs.ai-1796878800000-4",
+      "type": "live",
+      "category": "llm",
+      "title": "git-signoff: Bringing Human Accountability Back to Agent-Powered Research",
+      "excerpt": "13894v1 Announce Type: new Abstract: As coding agents author a growing share of research and production code, traditional code review risks degrading into agent-led adversarial testing and human rubber-stamping.  Whil...",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.13894",
+      "publishedAt": "2026-12-10T05:00:00.000Z",
+      "impact": 69
+    },
+    {
+      "id": "arxiv-cs.ai-1796878800000-5",
+      "type": "live",
+      "category": "llm",
+      "title": "ELIAS: Efficient LLM Inference via Adaptive Speculative Decoding in the Collaborative Edge-Cloud Continuum",
+      "excerpt": "13901v1 Announce Type: new Abstract: Nowadays, LLMs are transforming smart mobile applications but demand high-quality, efficient responses.  Edge computing is a solution, yet existing methods (model compression, dist...",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.13901",
+      "publishedAt": "2026-12-10T05:00:00.000Z",
+      "impact": 58
+    },
+    {
+      "id": "aether-figure03",
+      "type": "premium",
+      "category": "robotics",
+      "title": "Figure 03 completes 43-hour autonomous factory shift with zero interventions",
+      "excerpt": "Humanoid achieves new milestone in unsupervised operation, performing 1,240 unique tasks across three assembly lines at the BMW South Carolina plant.",
+      "source": "Figure AI",
+      "url": "https://figure.ai/news/03-milestone",
+      "publishedAt": "2026-12-10T04:58:05.759Z",
+      "impact": 89
+    },
+    {
+      "id": "marktechpost-1796876462000-1",
+      "type": "live",
+      "category": "hardware",
+      "title": "MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM Speed",
+      "excerpt": "MiniMax has open-sourced MFlashKV, a GPU-driven NVMe engine that serves sparse-attention KV cache from SSDs.  On MiniMax-M4 agent traces it matched all-HBM throughput, then scaled to 53",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/09/minimax-mflashkv-ssd-kv-cache-engine/",
+      "publishedAt": "2026-12-10T04:21:02.000Z",
+      "impact": 65
+    },
+    {
+      "id": "hugging-face-1796860800000-1",
+      "type": "live",
+      "category": "research",
+      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+      "excerpt": "New development from the frontier.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "impact": 75
+    },
+    {
+      "id": "aether-interp",
+      "type": "premium",
+      "category": "safety",
+      "title": "Anthropic publishes unprecedented mechanistic interpretability map of Claude 4",
+      "excerpt": "Researchers reverse-engineered 312 million features inside the model, including the first clear \"deception circuit\" discovered in a frontier model.",
+      "source": "Anthropic",
+      "url": "https://anthropic.com/research/claude-4-interp",
+      "publishedAt": "2026-12-09T23:58:05.759Z",
+      "impact": 91
+    },
+    {
+      "id": "marktechpost-1796859786000-2",
+      "type": "live",
+      "category": "llm",
+      "title": "Cohere Releases Transcribe 2.0 and a 450M Nano Speech Recognition Model",
+      "excerpt": "0 is a 2B open-weight speech recognition model with word timestamps, 14 languages and an Apache 2.  A 450M Nano variant targets consumer devices and runs 8,120x real time on 1 H100",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/09/cohere-transcribe-2-0-open-speech-recognition-model/",
+      "publishedAt": "2026-12-09T23:43:06.000Z",
+      "impact": 65
+    },
+    {
+      "id": "hugging-face-1796843693000-2",
       "type": "live",
       "category": "llm",
       "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
@@ -15,29 +169,7 @@
       "impact": 75
     },
     {
-      "id": "hugging-face-1796835889000-1",
-      "type": "live",
-      "category": "research",
-      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-      "excerpt": "New development from the frontier.",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-      "publishedAt": "2026-12-09T17:04:49.000Z",
-      "impact": 87
-    },
-    {
-      "id": "aether-grok43",
-      "type": "premium",
-      "category": "llm",
-      "title": "xAI releases Grok-4.3 with native long-horizon agent scaffolding",
-      "excerpt": "New model demonstrates 4.2× improvement on multi-step software engineering benchmarks and sustains coherent agent trajectories beyond 110k tokens.",
-      "source": "xAI",
-      "url": "https://x.ai/blog/grok-4.3",
-      "publishedAt": "2026-12-09T15:22:30.228Z",
-      "impact": 96
-    },
-    {
-      "id": "marktechpost-1796818282000-0",
+      "id": "marktechpost-1796818282000-3",
       "type": "live",
       "category": "llm",
       "title": "Meta AI Releases Muse Ember 1.1: 30% Cheaper Small Model Built for Agent Subtasks",
@@ -46,138 +178,6 @@
       "url": "https://www.marktechpost.com/2026/12/09/meta-muse-ember-1-1-release/",
       "publishedAt": "2026-12-09T12:11:22.000Z",
       "impact": 77
-    },
-    {
-      "id": "marktechpost-1796816061000-1",
-      "type": "live",
-      "category": "multimodal",
-      "title": "Google Releases Gemini 4 Live and Live Translate With 0.39s Voice Latency",
-      "excerpt": "Google DeepMind released Gemini 4 Live, a real-time voice model with 0. 39s time to first audio, and Gemini 4 Live Translate for 70+ languages",
-      "source": "MarkTechPost",
-      "url": "https://www.marktechpost.com/2026/12/09/google-gemini-4-live-and-live-translate-release/",
-      "publishedAt": "2026-12-09T11:34:21.000Z",
-      "impact": 65
-    },
-    {
-      "id": "aether-figure03",
-      "type": "premium",
-      "category": "robotics",
-      "title": "Figure 03 completes 43-hour autonomous factory shift with zero interventions",
-      "excerpt": "Humanoid achieves new milestone in unsupervised operation, performing 1,240 unique tasks across three assembly lines at the BMW South Carolina plant.",
-      "source": "Figure AI",
-      "url": "https://figure.ai/news/03-milestone",
-      "publishedAt": "2026-12-09T11:22:30.228Z",
-      "impact": 89
-    },
-    {
-      "id": "aether-interp",
-      "type": "premium",
-      "category": "safety",
-      "title": "Anthropic publishes unprecedented mechanistic interpretability map of Claude 4",
-      "excerpt": "Researchers reverse-engineered 312 million features inside the model, including the first clear \"deception circuit\" discovered in a frontier model.",
-      "source": "Anthropic",
-      "url": "https://anthropic.com/research/claude-4-interp",
-      "publishedAt": "2026-12-09T06:22:30.228Z",
-      "impact": 91
-    },
-    {
-      "id": "arxiv-cs.ai-1796792400000-0",
-      "type": "live",
-      "category": "safety",
-      "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
-      "excerpt": "11759v1 Announce Type: new Abstract: Deploying Large Language Models in automated medical screening and recommendation systems requires balanc- ing clinical precision with empathetic, patient-centred communi- cation. ...",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.11759",
-      "publishedAt": "2026-12-09T05:00:00.000Z",
-      "impact": 58
-    },
-    {
-      "id": "arxiv-cs.ai-1796792400000-1",
-      "type": "live",
-      "category": "llm",
-      "title": "Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes",
-      "excerpt": "11765v1 Announce Type: new Abstract: We report an exploratory study of a locally hosted LLM agent (qwen3-6-35b-lm-studio) asked to rewrite a nine-state FSM to close post-route setup timing in a LibreLane/OpenROAD flow...",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.11765",
-      "publishedAt": "2026-12-09T05:00:00.000Z",
-      "impact": 69
-    },
-    {
-      "id": "arxiv-cs.ai-1796792400000-2",
-      "type": "live",
-      "category": "safety",
-      "title": "Graph-Grounded Multimodal Agent for Trustworthy Power-Line Operations and Maintenance",
-      "excerpt": "11766v1 Announce Type: new Abstract: Trustworthy operations and maintenance (O&M) decision support for power transmission infrastructure requires more than detecting faults in UAV imagery: defects must be linked to co...",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.11766",
-      "publishedAt": "2026-12-09T05:00:00.000Z",
-      "impact": 69
-    },
-    {
-      "id": "arxiv-cs.ai-1796792400000-3",
-      "type": "live",
-      "category": "hardware",
-      "title": "Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking",
-      "excerpt": "11771v1 Announce Type: new Abstract: IC3 often gets stuck at one frame.  We present CLAD (Checker Locates, Agent Decomposes), in which IC3 locates the proof gap where it gets stuck",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.11771",
-      "publishedAt": "2026-12-09T05:00:00.000Z",
-      "impact": 69
-    },
-    {
-      "id": "arxiv-cs.ai-1796792400000-4",
-      "type": "live",
-      "category": "multimodal",
-      "title": "Learning When to Release, Revise, or Escalate Language Model Decisions with CRDO-AC Architecture",
-      "excerpt": "11820v1 Announce Type: new Abstract: When a large language model proposes any action, a supervisor can decide either to release its current intention, request a revision, or escalate the action to a secondary model.  ...",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.11820",
-      "publishedAt": "2026-12-09T05:00:00.000Z",
-      "impact": 58
-    },
-    {
-      "id": "arxiv-cs.ai-1796792400000-5",
-      "type": "live",
-      "category": "safety",
-      "title": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails",
-      "excerpt": "11826v1 Announce Type: new Abstract: Autoregressive LLMs and Chain-of-Thought (CoT) reasoning models (o1, o3, DeepSeek-R1) are widely deployed in agentic AI and Model Context Protocol (MCP) workflows under the assumpt...",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.11826",
-      "publishedAt": "2026-12-09T05:00:00.000Z",
-      "impact": 69
-    },
-    {
-      "id": "hugging-face-1796774400000-2",
-      "type": "live",
-      "category": "research",
-      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
-      "excerpt": "New development from the frontier.",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/blog/recall-eval",
-      "publishedAt": "2026-12-09T00:00:00.000Z",
-      "impact": 87
-    },
-    {
-      "id": "marktechpost-1796530525000-2",
-      "type": "live",
-      "category": "llm",
-      "title": "Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text",
-      "excerpt": "Amazon released Chronos-3, an Apache 2. 0 time series foundation model family from 25M to 1",
-      "source": "MarkTechPost",
-      "url": "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/",
-      "publishedAt": "2026-12-06T04:15:25.000Z",
-      "impact": 65
-    },
-    {
-      "id": "marktechpost-1796483900000-3",
-      "type": "live",
-      "category": "research",
-      "title": "Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework",
-      "excerpt": "Sakana AI and 4 universities introduced HilbNets, a geometric deep learning framework where every point can carry a whole function.  GCNs, sheaf and gauge networks become special cases, backed by convergence and trans...",
-      "source": "MarkTechPost",
-      "url": "https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/",
-      "publishedAt": "2026-12-05T15:18:20.000Z",
-      "impact": 65
     }
   ]
 }

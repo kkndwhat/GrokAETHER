@@ -1,73 +1,84 @@
 {
-  "lastUpdated": "2026-12-11T09:03:08.319Z",
+  "lastUpdated": "2026-12-12T05:36:01.380Z",
   "source": "AETHER + Public RSS (arXiv, Hugging Face, MarkTechPost, Ben's Bites)",
   "count": 16,
   "articles": [
     {
-      "id": "arxiv-cs.ai-1796965200000-0",
+      "id": "arxiv-cs.ai-1797051600000-0",
       "type": "live",
       "category": "llm",
       "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
       "excerpt": "15599v1 Announce Type: new Abstract: Generative AI supports a remarkable diversity of tasks, variation in how those tasks are formulated, and a wide range of input types.  This same flexibility also creates many resea...",
       "source": "arXiv cs.AI",
       "url": "https://arxiv.org/abs/2612.15599",
-      "publishedAt": "2026-12-11T05:00:00.000Z",
+      "publishedAt": "2026-12-12T05:00:00.000Z",
       "impact": 58
     },
     {
-      "id": "arxiv-cs.ai-1796965200000-1",
+      "id": "arxiv-cs.ai-1797051600000-1",
       "type": "live",
       "category": "llm",
       "title": "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification",
       "excerpt": "15625v1 Announce Type: new Abstract: Chemical ontologies such as the Chemical Entities of Biological Interest (ChEBI) provide structured taxonomies for organizing chemical knowledge, but manually extending these taxon...",
       "source": "arXiv cs.AI",
       "url": "https://arxiv.org/abs/2612.15625",
-      "publishedAt": "2026-12-11T05:00:00.000Z",
+      "publishedAt": "2026-12-12T05:00:00.000Z",
       "impact": 58
     },
     {
-      "id": "arxiv-cs.ai-1796965200000-2",
+      "id": "arxiv-cs.ai-1797051600000-2",
       "type": "live",
       "category": "multimodal",
       "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
       "excerpt": "15631v1 Announce Type: new Abstract: Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform.  Of these representations, only langu...",
       "source": "arXiv cs.AI",
       "url": "https://arxiv.org/abs/2612.15631",
-      "publishedAt": "2026-12-11T05:00:00.000Z",
+      "publishedAt": "2026-12-12T05:00:00.000Z",
       "impact": 58
     },
     {
-      "id": "arxiv-cs.ai-1796965200000-3",
+      "id": "arxiv-cs.ai-1797051600000-3",
       "type": "live",
       "category": "research",
       "title": "Preference-Guided Algorithms for Multi-objective Boolean Optimisation Problems",
       "excerpt": "15677v1 Announce Type: new Abstract: Multi-Objective Boolean Optimisation (MOBO) problems have seen a recent surge of approaches that employ SAT-based techniques to enumerate all Pareto-optimal solutions.  Proposition...",
       "source": "arXiv cs.AI",
       "url": "https://arxiv.org/abs/2612.15677",
-      "publishedAt": "2026-12-11T05:00:00.000Z",
+      "publishedAt": "2026-12-12T05:00:00.000Z",
       "impact": 58
     },
     {
-      "id": "arxiv-cs.ai-1796965200000-4",
+      "id": "arxiv-cs.ai-1797051600000-4",
       "type": "live",
       "category": "multimodal",
       "title": "Harness/Model Co-Design at the Architectural Level via Programmable Latent Context",
       "excerpt": "15697v1 Announce Type: new Abstract: Agent harnesses communicate with models via text or audiovisual token channels.  Current harness/model co-design, largely an extension of post-training, leaves this channel fixed, ...",
       "source": "arXiv cs.AI",
       "url": "https://arxiv.org/abs/2612.15697",
-      "publishedAt": "2026-12-11T05:00:00.000Z",
+      "publishedAt": "2026-12-12T05:00:00.000Z",
       "impact": 58
     },
     {
-      "id": "arxiv-cs.ai-1796965200000-5",
+      "id": "arxiv-cs.ai-1797051600000-5",
       "type": "live",
       "category": "research",
       "title": "AI Goes Mainstream: The Scaling Era and the Rise of Generative AI",
       "excerpt": "15820v1 Announce Type: new Abstract: In November 2026, the \"One Hundred Year Study on Artificial Intelligence\" project (AI100) issued the third report of its planned long-term periodic assessment of artificial intelli...",
       "source": "arXiv cs.AI",
       "url": "https://arxiv.org/abs/2612.15820",
-      "publishedAt": "2026-12-11T05:00:00.000Z",
+      "publishedAt": "2026-12-12T05:00:00.000Z",
       "impact": 58
+    },
+    {
+      "id": "marktechpost-1797037005000-0",
+      "type": "live",
+      "category": "llm",
+      "title": "Thinking Machines Releases Inkling 2 Mini Base, a 26.4B Open Base Model",
+      "excerpt": "Thinking Machines Lab released Inkling 2 Mini Base, the pretrained checkpoint behind Inkling 2 Mini. 4B looped MoE ships under Apache 2",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/11/thinking-machines-inkling-2-mini-base/",
+      "publishedAt": "2026-12-12T00:56:45.000Z",
+      "impact": 65
     },
     {
       "id": "aether-grok43",
@@ -77,11 +88,44 @@
       "excerpt": "New model demonstrates 4.2× improvement on multi-step software engineering benchmarks and sustains coherent agent trajectories beyond 110k tokens.",
       "source": "xAI",
       "url": "https://x.ai/blog/grok-4.3",
-      "publishedAt": "2026-12-11T04:03:08.079Z",
+      "publishedAt": "2026-12-12T00:36:01.041Z",
       "impact": 96
     },
     {
-      "id": "marktechpost-1796959939000-0",
+      "id": "aether-figure03",
+      "type": "premium",
+      "category": "robotics",
+      "title": "Figure 03 completes 43-hour autonomous factory shift with zero interventions",
+      "excerpt": "Humanoid achieves new milestone in unsupervised operation, performing 1,240 unique tasks across three assembly lines at the BMW South Carolina plant.",
+      "source": "Figure AI",
+      "url": "https://figure.ai/news/03-milestone",
+      "publishedAt": "2026-12-11T20:36:01.041Z",
+      "impact": 89
+    },
+    {
+      "id": "aether-interp",
+      "type": "premium",
+      "category": "safety",
+      "title": "Anthropic publishes unprecedented mechanistic interpretability map of Claude 4",
+      "excerpt": "Researchers reverse-engineered 312 million features inside the model, including the first clear \"deception circuit\" discovered in a frontier model.",
+      "source": "Anthropic",
+      "url": "https://anthropic.com/research/claude-4-interp",
+      "publishedAt": "2026-12-11T15:36:01.041Z",
+      "impact": 91
+    },
+    {
+      "id": "marktechpost-1796990565000-1",
+      "type": "live",
+      "category": "llm",
+      "title": "Zyphra Releases ZAYA1.5-8B-Diffusion: A Self-Speculative MoE Diffusion LLM With 1.3B Active Parameters and Up to 2.1x Faster Decoding",
+      "excerpt": "Zyphra released ZAYA1. 5-8B-Diffusion, an Apache 2",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/11/zyphra-zaya1-5-8b-diffusion-release/",
+      "publishedAt": "2026-12-11T12:02:45.000Z",
+      "impact": 65
+    },
+    {
+      "id": "marktechpost-1796959939000-2",
       "type": "live",
       "category": "research",
       "title": "Sakana AI AutoSim Turns Physical Data Into Executable Simulation Code",
@@ -92,18 +136,29 @@
       "impact": 65
     },
     {
-      "id": "aether-figure03",
-      "type": "premium",
-      "category": "robotics",
-      "title": "Figure 03 completes 43-hour autonomous factory shift with zero interventions",
-      "excerpt": "Humanoid achieves new milestone in unsupervised operation, performing 1,240 unique tasks across three assembly lines at the BMW South Carolina plant.",
-      "source": "Figure AI",
-      "url": "https://figure.ai/news/03-milestone",
-      "publishedAt": "2026-12-11T00:03:08.079Z",
-      "impact": 89
+      "id": "hugging-face-1796947200000-0",
+      "type": "live",
+      "category": "research",
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "excerpt": "New development from the frontier.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "impact": 75
     },
     {
-      "id": "hugging-face-1796930109000-0",
+      "id": "hugging-face-1796947200000-1",
+      "type": "live",
+      "category": "research",
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "excerpt": "New development from the frontier.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "impact": 75
+    },
+    {
+      "id": "hugging-face-1796930109000-2",
       "type": "live",
       "category": "llm",
       "title": "The Open Data Behind Nemotron Models",
@@ -114,18 +169,7 @@
       "impact": 75
     },
     {
-      "id": "aether-interp",
-      "type": "premium",
-      "category": "safety",
-      "title": "Anthropic publishes unprecedented mechanistic interpretability map of Claude 4",
-      "excerpt": "Researchers reverse-engineered 312 million features inside the model, including the first clear \"deception circuit\" discovered in a frontier model.",
-      "source": "Anthropic",
-      "url": "https://anthropic.com/research/claude-4-interp",
-      "publishedAt": "2026-12-10T19:03:08.079Z",
-      "impact": 91
-    },
-    {
-      "id": "marktechpost-1796916743000-1",
+      "id": "marktechpost-1796916743000-3",
       "type": "live",
       "category": "research",
       "title": "AI Writes the Code. Who’s Securing It? Findings from the 2026 State of AI in AppSec Report",
@@ -133,50 +177,6 @@
       "source": "MarkTechPost",
       "url": "https://www.marktechpost.com/2026/12/10/mend-io-2026-state-of-ai-in-appsec-report/",
       "publishedAt": "2026-12-10T15:32:23.000Z",
-      "impact": 65
-    },
-    {
-      "id": "hugging-face-1796915152000-1",
-      "type": "live",
-      "category": "research",
-      "title": "Training the next Olmo with Google Cloud TPUs",
-      "excerpt": "New development from the frontier.",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-      "publishedAt": "2026-12-10T15:05:52.000Z",
-      "impact": 75
-    },
-    {
-      "id": "marktechpost-1796901171000-2",
-      "type": "live",
-      "category": "research",
-      "title": "Meta Moves Velox, Its C++ Execution Engine, to Neutral Governance",
-      "excerpt": "Meta has contributed Velox, its open-source C++ execution engine, to the Linux Foundation.  A planned Velox Foundation, backed by Google, IBM, Microsoft, NVIDIA and Uber, will govern the library behind Presto C++ and ...",
-      "source": "MarkTechPost",
-      "url": "https://www.marktechpost.com/2026/12/10/meta-velox-linux-foundation-velox-foundation/",
-      "publishedAt": "2026-12-10T11:12:51.000Z",
-      "impact": 65
-    },
-    {
-      "id": "hugging-face-1796894288000-2",
-      "type": "live",
-      "category": "hardware",
-      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-      "excerpt": "New development from the frontier.",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
-      "publishedAt": "2026-12-10T09:18:08.000Z",
-      "impact": 75
-    },
-    {
-      "id": "marktechpost-1796876462000-3",
-      "type": "live",
-      "category": "hardware",
-      "title": "MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM Speed",
-      "excerpt": "MiniMax has open-sourced MFlashKV, a GPU-driven NVMe engine that serves sparse-attention KV cache from SSDs.  On MiniMax-M4 agent traces it matched all-HBM throughput, then scaled to 53",
-      "source": "MarkTechPost",
-      "url": "https://www.marktechpost.com/2026/12/09/minimax-mflashkv-ssd-kv-cache-engine/",
-      "publishedAt": "2026-12-10T04:21:02.000Z",
       "impact": 65
     }
   ]

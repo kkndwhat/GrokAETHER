@@ -1,73 +1,73 @@
 {
-  "lastUpdated": "2026-12-14T07:33:21.655Z",
+  "lastUpdated": "2026-12-15T09:53:12.960Z",
   "source": "AETHER + Public RSS (arXiv, Hugging Face, MarkTechPost, Ben's Bites)",
   "count": 16,
   "articles": [
     {
-      "id": "arxiv-cs.ai-1797224400000-0",
-      "type": "live",
-      "category": "llm",
-      "title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
-      "excerpt": "17398v1 Announce Type: new Abstract: Large-scale autonomous formalisation raises an assurance question beyond proof correctness: whether intermediate formal objects represent the mathematics they are intended to captu...",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.17398",
-      "publishedAt": "2026-12-14T05:00:00.000Z",
-      "impact": 58
-    },
-    {
-      "id": "arxiv-cs.ai-1797224400000-1",
-      "type": "live",
-      "category": "llm",
-      "title": "LLMs as Automated Trading Strategy Generators",
-      "excerpt": "17405v1 Announce Type: new Abstract: Many domains require transforming large datasets into solutions that are both executable and explainable, despite large design spaces and limited model context.  Pure LLM prompting...",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.17405",
-      "publishedAt": "2026-12-14T05:00:00.000Z",
-      "impact": 58
-    },
-    {
-      "id": "arxiv-cs.ai-1797224400000-2",
-      "type": "live",
-      "category": "llm",
-      "title": "Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards",
-      "excerpt": "17422v1 Announce Type: new Abstract: Retrieval-Augmented Generation (RAG) systems are commonly evaluated by retrieval performance and answer correctness, but a correct answer does not imply that a model can reliably p...",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.17422",
-      "publishedAt": "2026-12-14T05:00:00.000Z",
-      "impact": 58
-    },
-    {
-      "id": "arxiv-cs.ai-1797224400000-3",
+      "id": "arxiv-cs.ai-1797310800000-0",
       "type": "live",
       "category": "safety",
-      "title": "Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports",
-      "excerpt": "17425v1 Announce Type: new Abstract: Before a machine learning model can identify physical relaxation dynamics from frequency response measurements, it must separate intrinsic dissipation from boundary parasitics.  In...",
+      "title": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
+      "excerpt": "19048v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly evaluated not only for their mathematical reasoning ability but also for whether this ability generalizes equitably across cultural co...",
       "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.17425",
-      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.19048",
+      "publishedAt": "2026-12-15T05:00:00.000Z",
       "impact": 58
     },
     {
-      "id": "arxiv-cs.ai-1797224400000-4",
+      "id": "arxiv-cs.ai-1797310800000-1",
       "type": "live",
-      "category": "llm",
-      "title": "Proof-carrying hypothesis testing: certified statistical inference by AI",
-      "excerpt": "17446v1 Announce Type: new Abstract: Progress in formalisation technology, such as Lean, has allowed advanced mathematical proofs to be confirmed mechanically by computers.  As well as providing greater assurance arou...",
+      "category": "safety",
+      "title": "The Last Mile of Model Safety: Targeted Model Repair",
+      "excerpt": "19057v1 Announce Type: new Abstract: An organization may depend on a foundation model that meets its requirements for capability, latency, infrastructure, and workflow integration, yet fails one bounded behavioral req...",
       "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.17446",
-      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.19057",
+      "publishedAt": "2026-12-15T05:00:00.000Z",
       "impact": 58
     },
     {
-      "id": "arxiv-cs.ai-1797224400000-5",
+      "id": "arxiv-cs.ai-1797310800000-2",
       "type": "live",
       "category": "llm",
-      "title": "Learning Reusable Partial-Order Skills from Agent Traces",
-      "excerpt": "17451v1 Announce Type: new Abstract: Agent traces are sequential, but the procedures they record may allow alternative action orders, repetition, and repair.  We introduce Reusable Partial-Order Skills (RPOS), a proba...",
+      "title": "CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?",
+      "excerpt": "19067v1 Announce Type: new Abstract: Managing cloud infrastructure requires substantial expertise and operational effort, motivating automation with AI agents.  As cloud infrastructure is inherently shared, cloud mana...",
       "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.17451",
-      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.19067",
+      "publishedAt": "2026-12-15T05:00:00.000Z",
       "impact": 69
+    },
+    {
+      "id": "arxiv-cs.ai-1797310800000-3",
+      "type": "live",
+      "category": "llm",
+      "title": "ProSGS: Spatiotemporal Turbulence Generation via Probabilistic Subgrid-Scale Closure",
+      "excerpt": "19157v1 Announce Type: new Abstract: Existing diffusion-based approaches for physical modeling often produce overly smooth turbulent flow fields with degraded fine-scale structures.  A resolved turbulent flow can admi...",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.19157",
+      "publishedAt": "2026-12-15T05:00:00.000Z",
+      "impact": 58
+    },
+    {
+      "id": "arxiv-cs.ai-1797310800000-4",
+      "type": "live",
+      "category": "research",
+      "title": "Position: A Blueprint for the Reflect-Abstract-Integrate Architecture for Agent Self-Evolution from Production Failures",
+      "excerpt": "19200v1 Announce Type: new Abstract: Production AI agents fail regularly on multi-step tasks, yet most agent frameworks discard failure information after logging an error.  We propose the Reflect-Abstract-Integrate (R...",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.19200",
+      "publishedAt": "2026-12-15T05:00:00.000Z",
+      "impact": 69
+    },
+    {
+      "id": "arxiv-cs.ai-1797310800000-5",
+      "type": "live",
+      "category": "llm",
+      "title": "Development and Empirical Evaluation of an LLM-Based Review Support System for University Mathematics Entrance Examinations",
+      "excerpt": "19215v1 Announce Type: new Abstract: We developed EXAMCHECKER, a large language model (LLM)-based review support system for mathematics entrance examination problems.  It divides review into stages, controls the infor...",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.19215",
+      "publishedAt": "2026-12-15T05:00:00.000Z",
+      "impact": 58
     },
     {
       "id": "aether-grok43",
@@ -77,7 +77,7 @@
       "excerpt": "New model demonstrates 4.2× improvement on multi-step software engineering benchmarks and sustains coherent agent trajectories beyond 110k tokens.",
       "source": "xAI",
       "url": "https://x.ai/blog/grok-4.3",
-      "publishedAt": "2026-12-14T02:33:21.309Z",
+      "publishedAt": "2026-12-15T04:53:12.629Z",
       "impact": 96
     },
     {
@@ -88,8 +88,30 @@
       "excerpt": "Humanoid achieves new milestone in unsupervised operation, performing 1,240 unique tasks across three assembly lines at the BMW South Carolina plant.",
       "source": "Figure AI",
       "url": "https://figure.ai/news/03-milestone",
-      "publishedAt": "2026-12-13T22:33:21.309Z",
+      "publishedAt": "2026-12-15T00:53:12.629Z",
       "impact": 89
+    },
+    {
+      "id": "marktechpost-1797293403000-0",
+      "type": "live",
+      "category": "hardware",
+      "title": "Best Inference Platforms for Kimi K3.1 Pro and DeepSeek V4.1 Flash (December 2026)",
+      "excerpt": "1 Pro and DeepSeek V4. 1 Flash now run on 30+ inference hosts",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/14/best-inference-platforms-kimi-k3-1-pro-deepseek-v4-1-flash/",
+      "publishedAt": "2026-12-15T00:10:03.000Z",
+      "impact": 65
+    },
+    {
+      "id": "hugging-face-1797284984000-0",
+      "type": "live",
+      "category": "research",
+      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "excerpt": "New development from the frontier.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "publishedAt": "2026-12-14T21:49:44.000Z",
+      "impact": 75
     },
     {
       "id": "aether-interp",
@@ -99,11 +121,22 @@
       "excerpt": "Researchers reverse-engineered 312 million features inside the model, including the first clear \"deception circuit\" discovered in a frontier model.",
       "source": "Anthropic",
       "url": "https://anthropic.com/research/claude-4-interp",
-      "publishedAt": "2026-12-13T17:33:21.309Z",
+      "publishedAt": "2026-12-14T19:53:12.629Z",
       "impact": 91
     },
     {
-      "id": "marktechpost-1797180860000-0",
+      "id": "marktechpost-1797272613000-1",
+      "type": "live",
+      "category": "llm",
+      "title": "DeepSeek-V4.1-Flash-1214 Adds Computer Use and Parallel Tool Calls",
+      "excerpt": "1-Flash-1214 is an MIT-licensed update to V4. 1-Flash that adds desktop computer use and parallel tool calls",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/14/deepseek-v4-1-flash-1214-computer-use/",
+      "publishedAt": "2026-12-14T18:23:33.000Z",
+      "impact": 65
+    },
+    {
+      "id": "marktechpost-1797180860000-2",
       "type": "live",
       "category": "hardware",
       "title": "Aleph Alpha Releases Bienenelfe-Mini: 11.9B MoE, 0.65B Active Params",
@@ -114,7 +147,7 @@
       "impact": 65
     },
     {
-      "id": "marktechpost-1797161252000-1",
+      "id": "marktechpost-1797161252000-3",
       "type": "live",
       "category": "llm",
       "title": "How LLMs Are Trained: A Step-by-Step Guide From Raw Web Text to Reasoning Models",
@@ -125,29 +158,7 @@
       "impact": 65
     },
     {
-      "id": "marktechpost-1797157540000-2",
-      "type": "live",
-      "category": "llm",
-      "title": "Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions Across 6 Species",
-      "excerpt": "Google DeepMind released AlphaFold Kinome, an AlphaFold 3 based model that ranks which serine/threonine kinase phosphorylates a protein site. 7M predictions across 6 species in the AlphaFold Database",
-      "source": "MarkTechPost",
-      "url": "https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions/",
-      "publishedAt": "2026-12-13T10:25:40.000Z",
-      "impact": 65
-    },
-    {
-      "id": "marktechpost-1797131866000-3",
-      "type": "live",
-      "category": "llm",
-      "title": "OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price",
-      "excerpt": "OpenAI released GPT-6. 3 Astra, its new flagship for coding, design and professional work",
-      "source": "MarkTechPost",
-      "url": "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/",
-      "publishedAt": "2026-12-13T03:17:46.000Z",
-      "impact": 65
-    },
-    {
-      "id": "hugging-face-1796947200000-0",
+      "id": "hugging-face-1796947200000-1",
       "type": "live",
       "category": "research",
       "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
@@ -158,7 +169,7 @@
       "impact": 75
     },
     {
-      "id": "hugging-face-1796947200000-1",
+      "id": "hugging-face-1796947200000-2",
       "type": "live",
       "category": "research",
       "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
@@ -166,17 +177,6 @@
       "source": "Hugging Face",
       "url": "https://huggingface.co/blog/hf-s3ream",
       "publishedAt": "2026-12-11T00:00:00.000Z",
-      "impact": 75
-    },
-    {
-      "id": "hugging-face-1796930109000-2",
-      "type": "live",
-      "category": "llm",
-      "title": "The Open Data Behind Nemotron Models",
-      "excerpt": "New development from the frontier.",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-      "publishedAt": "2026-12-10T19:15:09.000Z",
       "impact": 75
     }
   ]

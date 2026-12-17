@@ -1,8 +1,30 @@
 {
-  "lastUpdated": "2026-12-16T23:54:14.382Z",
+  "lastUpdated": "2026-12-17T05:23:40.140Z",
   "source": "AETHER + Public RSS (arXiv, Hugging Face, MarkTechPost, Ben's Bites)",
-  "count": 16,
+  "count": 10,
   "articles": [
+    {
+      "id": "marktechpost-1797474369000-0",
+      "type": "live",
+      "category": "llm",
+      "title": "Best AI Decision Models in 2026: 10 Models Ranked and Compared",
+      "excerpt": "We rank the 10 best AI decision models of 2026 by independent Decision Index score.  The guide compares GLiDE v1",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/16/best-ai-decision-models/",
+      "publishedAt": "2026-12-17T02:26:09.000Z",
+      "impact": 65
+    },
+    {
+      "id": "marktechpost-1797469699000-1",
+      "type": "live",
+      "category": "multimodal",
+      "title": "Google Releases Gemini Decision 2, a Multimodal Model Scoring 79 on AA",
+      "excerpt": "Google has released Gemini Decision 2, a multimodal decision model that returns probabilities instead of text.  It scores 79 on the Artificial Analysis Decision Index and costs $0",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/16/google-gemini-decision-2-multimodal-decision-model/",
+      "publishedAt": "2026-12-17T01:08:19.000Z",
+      "impact": 65
+    },
     {
       "id": "aether-grok43",
       "type": "premium",
@@ -11,11 +33,22 @@
       "excerpt": "New model demonstrates 4.2× improvement on multi-step software engineering benchmarks and sustains coherent agent trajectories beyond 110k tokens.",
       "source": "xAI",
       "url": "https://x.ai/blog/grok-4.3",
-      "publishedAt": "2026-12-16T18:54:14.134Z",
+      "publishedAt": "2026-12-17T00:23:39.916Z",
       "impact": 96
     },
     {
-      "id": "marktechpost-1797434874000-0",
+      "id": "aether-figure03",
+      "type": "premium",
+      "category": "robotics",
+      "title": "Figure 03 completes 43-hour autonomous factory shift with zero interventions",
+      "excerpt": "Humanoid achieves new milestone in unsupervised operation, performing 1,240 unique tasks across three assembly lines at the BMW South Carolina plant.",
+      "source": "Figure AI",
+      "url": "https://figure.ai/news/03-milestone",
+      "publishedAt": "2026-12-16T20:23:39.916Z",
+      "impact": 89
+    },
+    {
+      "id": "marktechpost-1797434874000-2",
       "type": "live",
       "category": "llm",
       "title": "Google Releases Lyria 4: Music Model With Stem Edits and 5-Minute Songs",
@@ -26,15 +59,15 @@
       "impact": 65
     },
     {
-      "id": "aether-figure03",
+      "id": "aether-interp",
       "type": "premium",
-      "category": "robotics",
-      "title": "Figure 03 completes 43-hour autonomous factory shift with zero interventions",
-      "excerpt": "Humanoid achieves new milestone in unsupervised operation, performing 1,240 unique tasks across three assembly lines at the BMW South Carolina plant.",
-      "source": "Figure AI",
-      "url": "https://figure.ai/news/03-milestone",
-      "publishedAt": "2026-12-16T14:54:14.134Z",
-      "impact": 89
+      "category": "safety",
+      "title": "Anthropic publishes unprecedented mechanistic interpretability map of Claude 4",
+      "excerpt": "Researchers reverse-engineered 312 million features inside the model, including the first clear \"deception circuit\" discovered in a frontier model.",
+      "source": "Anthropic",
+      "url": "https://anthropic.com/research/claude-4-interp",
+      "publishedAt": "2026-12-16T15:23:39.916Z",
+      "impact": 91
     },
     {
       "id": "hugging-face-1797423644000-0",
@@ -48,7 +81,7 @@
       "impact": 75
     },
     {
-      "id": "marktechpost-1797419047000-1",
+      "id": "marktechpost-1797419047000-3",
       "type": "live",
       "category": "llm",
       "title": "NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents",
@@ -56,105 +89,6 @@
       "source": "MarkTechPost",
       "url": "https://www.marktechpost.com/2026/12/16/nvidia-nemotron-3-5-decision-open-8b-model/",
       "publishedAt": "2026-12-16T11:04:07.000Z",
-      "impact": 77
-    },
-    {
-      "id": "aether-interp",
-      "type": "premium",
-      "category": "safety",
-      "title": "Anthropic publishes unprecedented mechanistic interpretability map of Claude 4",
-      "excerpt": "Researchers reverse-engineered 312 million features inside the model, including the first clear \"deception circuit\" discovered in a frontier model.",
-      "source": "Anthropic",
-      "url": "https://anthropic.com/research/claude-4-interp",
-      "publishedAt": "2026-12-16T09:54:14.134Z",
-      "impact": 91
-    },
-    {
-      "id": "arxiv-cs.ai-1797397200000-0",
-      "type": "live",
-      "category": "llm",
-      "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
-      "excerpt": "22966v1 Announce Type: new Abstract: To address issues in applying large language model (LLM) agents to long-cycle mechanical design, such as knowledge retrieved via retrieval-augmented generation (RAG) not being enfo...",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.22966",
-      "publishedAt": "2026-12-16T05:00:00.000Z",
-      "impact": 69
-    },
-    {
-      "id": "arxiv-cs.ai-1797397200000-1",
-      "type": "live",
-      "category": "safety",
-      "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
-      "excerpt": "22969v1 Announce Type: new Abstract: Skills capture procedural knowledge that helps agents solve complex tasks.  Existing skill-refinement methods improve these instructions by generating new rollouts with candidate s...",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.22969",
-      "publishedAt": "2026-12-16T05:00:00.000Z",
-      "impact": 69
-    },
-    {
-      "id": "arxiv-cs.ai-1797397200000-2",
-      "type": "live",
-      "category": "llm",
-      "title": "Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act",
-      "excerpt": "22981v1 Announce Type: new Abstract: Task completion and visually grounded interface control are related but distinct objectives for computer-use agents.  When an agent fails a computer task, the outcome alone does no...",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.22981",
-      "publishedAt": "2026-12-16T05:00:00.000Z",
-      "impact": 69
-    },
-    {
-      "id": "arxiv-cs.ai-1797397200000-3",
-      "type": "live",
-      "category": "llm",
-      "title": "Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging",
-      "excerpt": "22994v1 Announce Type: new Abstract: Neuro-symbolic approaches aim to combine the flexible language understanding of neural models with the rigorous reasoning of symbolic solvers.  These approaches typically use a lar...",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.22994",
-      "publishedAt": "2026-12-16T05:00:00.000Z",
-      "impact": 58
-    },
-    {
-      "id": "arxiv-cs.ai-1797397200000-4",
-      "type": "live",
-      "category": "llm",
-      "title": "Chain-of-Thought Reliance does not Guarantee Monitorability",
-      "excerpt": "22997v1 Announce Type: new Abstract: A prevailing hypothesis in chain-of-thought (CoT) monitorability, the ability of a monitor to determine whether a model is taking an undesirable action, is that models are more mon...",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.22997",
-      "publishedAt": "2026-12-16T05:00:00.000Z",
-      "impact": 58
-    },
-    {
-      "id": "arxiv-cs.ai-1797397200000-5",
-      "type": "live",
-      "category": "llm",
-      "title": "Contractible Industrial AI: Evidence and Conditional Adoption",
-      "excerpt": "23011v1 Announce Type: new Abstract: An AI score alone is not a contract.  The buyer and seller must also agree on which events count, what proof is needed, when the result is final, and what it costs to check",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.23011",
-      "publishedAt": "2026-12-16T05:00:00.000Z",
-      "impact": 58
-    },
-    {
-      "id": "marktechpost-1797387162000-2",
-      "type": "live",
-      "category": "llm",
-      "title": "Base Labs Releases Nibbling: Inkling 2 Small With 35% Fewer Output Tokens",
-      "excerpt": "Base Labs has released Nibbling, a post-trained version of Thinking Machines' Inkling 2 Small. 0 on 15 unseen benchmarks while using 35% fewer output tokens",
-      "source": "MarkTechPost",
-      "url": "https://www.marktechpost.com/2026/12/15/base-labs-nibbling-inkling-2-small-post-trained-model/",
-      "publishedAt": "2026-12-16T02:12:42.000Z",
-      "impact": 65
-    },
-    {
-      "id": "marktechpost-1797383638000-3",
-      "type": "live",
-      "category": "safety",
-      "title": "Alibaba Open-Sources OpenGuardrail, an Evidence Gate for AI Agents",
-      "excerpt": "Alibaba OpenGuardrail is an open-source service that turns agent-submitted evidence into ALLOW or DENY decisions.  It gates MCP tool calls, file deletions and production rollouts, but it remains an alpha preview witho...",
-      "source": "MarkTechPost",
-      "url": "https://www.marktechpost.com/2026/12/15/alibaba-openguardrail-ai-agent-guardrails/",
-      "publishedAt": "2026-12-16T01:13:58.000Z",
       "impact": 77
     },
     {

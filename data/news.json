@@ -1,8 +1,74 @@
 {
-  "lastUpdated": "2026-12-16T05:46:43.012Z",
+  "lastUpdated": "2026-12-16T23:54:14.382Z",
   "source": "AETHER + Public RSS (arXiv, Hugging Face, MarkTechPost, Ben's Bites)",
   "count": 16,
   "articles": [
+    {
+      "id": "aether-grok43",
+      "type": "premium",
+      "category": "llm",
+      "title": "xAI releases Grok-4.3 with native long-horizon agent scaffolding",
+      "excerpt": "New model demonstrates 4.2× improvement on multi-step software engineering benchmarks and sustains coherent agent trajectories beyond 110k tokens.",
+      "source": "xAI",
+      "url": "https://x.ai/blog/grok-4.3",
+      "publishedAt": "2026-12-16T18:54:14.134Z",
+      "impact": 96
+    },
+    {
+      "id": "marktechpost-1797434874000-0",
+      "type": "live",
+      "category": "llm",
+      "title": "Google Releases Lyria 4: Music Model With Stem Edits and 5-Minute Songs",
+      "excerpt": "Google Lyria 4 is a music model that edits sections, stems and lyrics without regenerating the whole song.  It creates tracks of up to 5 minutes and costs $0",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/16/google-lyria-4-music-model-stem-editing/",
+      "publishedAt": "2026-12-16T15:27:54.000Z",
+      "impact": 65
+    },
+    {
+      "id": "aether-figure03",
+      "type": "premium",
+      "category": "robotics",
+      "title": "Figure 03 completes 43-hour autonomous factory shift with zero interventions",
+      "excerpt": "Humanoid achieves new milestone in unsupervised operation, performing 1,240 unique tasks across three assembly lines at the BMW South Carolina plant.",
+      "source": "Figure AI",
+      "url": "https://figure.ai/news/03-milestone",
+      "publishedAt": "2026-12-16T14:54:14.134Z",
+      "impact": 89
+    },
+    {
+      "id": "hugging-face-1797423644000-0",
+      "type": "live",
+      "category": "research",
+      "title": "Hugging Face Memo Series",
+      "excerpt": "New development from the frontier.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "publishedAt": "2026-12-16T12:20:44.000Z",
+      "impact": 75
+    },
+    {
+      "id": "marktechpost-1797419047000-1",
+      "type": "live",
+      "category": "llm",
+      "title": "NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents",
+      "excerpt": "NVIDIA has released Nemotron 3. 5 Decision, an open 8B decision model for AI agents",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/16/nvidia-nemotron-3-5-decision-open-8b-model/",
+      "publishedAt": "2026-12-16T11:04:07.000Z",
+      "impact": 77
+    },
+    {
+      "id": "aether-interp",
+      "type": "premium",
+      "category": "safety",
+      "title": "Anthropic publishes unprecedented mechanistic interpretability map of Claude 4",
+      "excerpt": "Researchers reverse-engineered 312 million features inside the model, including the first clear \"deception circuit\" discovered in a frontier model.",
+      "source": "Anthropic",
+      "url": "https://anthropic.com/research/claude-4-interp",
+      "publishedAt": "2026-12-16T09:54:14.134Z",
+      "impact": 91
+    },
     {
       "id": "arxiv-cs.ai-1797397200000-0",
       "type": "live",
@@ -70,7 +136,7 @@
       "impact": 58
     },
     {
-      "id": "marktechpost-1797387162000-0",
+      "id": "marktechpost-1797387162000-2",
       "type": "live",
       "category": "llm",
       "title": "Base Labs Releases Nibbling: Inkling 2 Small With 35% Fewer Output Tokens",
@@ -81,7 +147,7 @@
       "impact": 65
     },
     {
-      "id": "marktechpost-1797383638000-1",
+      "id": "marktechpost-1797383638000-3",
       "type": "live",
       "category": "safety",
       "title": "Alibaba Open-Sources OpenGuardrail, an Evidence Gate for AI Agents",
@@ -92,29 +158,18 @@
       "impact": 77
     },
     {
-      "id": "aether-grok43",
-      "type": "premium",
-      "category": "llm",
-      "title": "xAI releases Grok-4.3 with native long-horizon agent scaffolding",
-      "excerpt": "New model demonstrates 4.2× improvement on multi-step software engineering benchmarks and sustains coherent agent trajectories beyond 110k tokens.",
-      "source": "xAI",
-      "url": "https://x.ai/blog/grok-4.3",
-      "publishedAt": "2026-12-16T00:46:42.633Z",
-      "impact": 96
+      "id": "hugging-face-1797379200000-1",
+      "type": "live",
+      "category": "research",
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "excerpt": "New development from the frontier.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "impact": 75
     },
     {
-      "id": "aether-figure03",
-      "type": "premium",
-      "category": "robotics",
-      "title": "Figure 03 completes 43-hour autonomous factory shift with zero interventions",
-      "excerpt": "Humanoid achieves new milestone in unsupervised operation, performing 1,240 unique tasks across three assembly lines at the BMW South Carolina plant.",
-      "source": "Figure AI",
-      "url": "https://figure.ai/news/03-milestone",
-      "publishedAt": "2026-12-15T20:46:42.633Z",
-      "impact": 89
-    },
-    {
-      "id": "hugging-face-1797357653000-0",
+      "id": "hugging-face-1797357653000-2",
       "type": "live",
       "category": "llm",
       "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
@@ -123,61 +178,6 @@
       "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
       "publishedAt": "2026-12-15T18:00:53.000Z",
       "impact": 75
-    },
-    {
-      "id": "hugging-face-1797349672000-1",
-      "type": "live",
-      "category": "robotics",
-      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-      "excerpt": "New development from the frontier.",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-      "publishedAt": "2026-12-15T15:47:52.000Z",
-      "impact": 75
-    },
-    {
-      "id": "aether-interp",
-      "type": "premium",
-      "category": "safety",
-      "title": "Anthropic publishes unprecedented mechanistic interpretability map of Claude 4",
-      "excerpt": "Researchers reverse-engineered 312 million features inside the model, including the first clear \"deception circuit\" discovered in a frontier model.",
-      "source": "Anthropic",
-      "url": "https://anthropic.com/research/claude-4-interp",
-      "publishedAt": "2026-12-15T15:46:42.633Z",
-      "impact": 91
-    },
-    {
-      "id": "hugging-face-1797347588000-2",
-      "type": "live",
-      "category": "llm",
-      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-      "excerpt": "New development from the frontier.",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
-      "publishedAt": "2026-12-15T15:13:08.000Z",
-      "impact": 75
-    },
-    {
-      "id": "marktechpost-1797337829000-2",
-      "type": "live",
-      "category": "robotics",
-      "title": "Genmo Introduces Mochi 2: A 45B World Model for Robot Control",
-      "excerpt": "Genmo has introduced the Mochi 2 world model, a 45B system that simulates robots and controls them zero-shot. 6% on MolmoSpaces and real-time pipelined control on 1 NVIDIA B200",
-      "source": "MarkTechPost",
-      "url": "https://www.marktechpost.com/2026/12/15/genmo-mochi-2-world-model-robot-control/",
-      "publishedAt": "2026-12-15T12:30:29.000Z",
-      "impact": 65
-    },
-    {
-      "id": "marktechpost-1797332462000-3",
-      "type": "live",
-      "category": "multimodal",
-      "title": "OpenAI Skydive Brings Real-Time Voice Computer Use to ChatGPT on Mac",
-      "excerpt": "OpenAI Skydive is a new ChatGPT desktop mode for macOS that streams live video of your screen to the model.  It acts on voice or text and finishes OSWorld 2",
-      "source": "MarkTechPost",
-      "url": "https://www.marktechpost.com/2026/12/15/openai-skydive-brings-real-time-voice-computer-use-to-chatgpt-on-mac/",
-      "publishedAt": "2026-12-15T11:01:02.000Z",
-      "impact": 65
     }
   ]
 }

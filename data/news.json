@@ -1,10 +1,43 @@
 {
-  "lastUpdated": "2026-12-18T12:21:01.189Z",
+  "lastUpdated": "2026-12-18T21:46:16.933Z",
   "source": "AETHER + Public RSS (arXiv, Hugging Face, MarkTechPost, Ben's Bites)",
   "count": 16,
   "articles": [
     {
-      "id": "marktechpost-1797595124000-0",
+      "id": "aether-grok43",
+      "type": "premium",
+      "category": "llm",
+      "title": "xAI releases Grok-4.3 with native long-horizon agent scaffolding",
+      "excerpt": "New model demonstrates 4.2× improvement on multi-step software engineering benchmarks and sustains coherent agent trajectories beyond 110k tokens.",
+      "source": "xAI",
+      "url": "https://x.ai/blog/grok-4.3",
+      "publishedAt": "2026-12-18T16:46:16.621Z",
+      "impact": 96
+    },
+    {
+      "id": "marktechpost-1797605008000-0",
+      "type": "live",
+      "category": "multimodal",
+      "title": "Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model",
+      "excerpt": "Google DeepMind released EmbeddingGemma for Biomedicine, an open 740M-parameter embedding model (440M active) that maps medical images, clinical text and single-cell data into 1 space, beating MedSigLIP on 26 of 27 ta...",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/",
+      "publishedAt": "2026-12-18T14:43:28.000Z",
+      "impact": 65
+    },
+    {
+      "id": "aether-figure03",
+      "type": "premium",
+      "category": "robotics",
+      "title": "Figure 03 completes 43-hour autonomous factory shift with zero interventions",
+      "excerpt": "Humanoid achieves new milestone in unsupervised operation, performing 1,240 unique tasks across three assembly lines at the BMW South Carolina plant.",
+      "source": "Figure AI",
+      "url": "https://figure.ai/news/03-milestone",
+      "publishedAt": "2026-12-18T12:46:16.621Z",
+      "impact": 89
+    },
+    {
+      "id": "marktechpost-1797595124000-1",
       "type": "live",
       "category": "research",
       "title": "Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To",
@@ -15,7 +48,7 @@
       "impact": 77
     },
     {
-      "id": "marktechpost-1797582290000-1",
+      "id": "marktechpost-1797582290000-2",
       "type": "live",
       "category": "llm",
       "title": "Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models",
@@ -26,15 +59,15 @@
       "impact": 65
     },
     {
-      "id": "aether-grok43",
+      "id": "aether-interp",
       "type": "premium",
-      "category": "llm",
-      "title": "xAI releases Grok-4.3 with native long-horizon agent scaffolding",
-      "excerpt": "New model demonstrates 4.2× improvement on multi-step software engineering benchmarks and sustains coherent agent trajectories beyond 110k tokens.",
-      "source": "xAI",
-      "url": "https://x.ai/blog/grok-4.3",
-      "publishedAt": "2026-12-18T07:21:00.873Z",
-      "impact": 96
+      "category": "safety",
+      "title": "Anthropic publishes unprecedented mechanistic interpretability map of Claude 4",
+      "excerpt": "Researchers reverse-engineered 312 million features inside the model, including the first clear \"deception circuit\" discovered in a frontier model.",
+      "source": "Anthropic",
+      "url": "https://anthropic.com/research/claude-4-interp",
+      "publishedAt": "2026-12-18T07:46:16.621Z",
+      "impact": 91
     },
     {
       "id": "hugging-face-1797570013000-0",
@@ -114,18 +147,7 @@
       "impact": 58
     },
     {
-      "id": "aether-figure03",
-      "type": "premium",
-      "category": "robotics",
-      "title": "Figure 03 completes 43-hour autonomous factory shift with zero interventions",
-      "excerpt": "Humanoid achieves new milestone in unsupervised operation, performing 1,240 unique tasks across three assembly lines at the BMW South Carolina plant.",
-      "source": "Figure AI",
-      "url": "https://figure.ai/news/03-milestone",
-      "publishedAt": "2026-12-18T03:21:00.873Z",
-      "impact": 89
-    },
-    {
-      "id": "marktechpost-1797560781000-2",
+      "id": "marktechpost-1797560781000-3",
       "type": "live",
       "category": "llm",
       "title": "CopilotKit Releases OpenBot: A Free Grok Bot alternative for Enterprises",
@@ -136,18 +158,18 @@
       "impact": 65
     },
     {
-      "id": "aether-interp",
-      "type": "premium",
-      "category": "safety",
-      "title": "Anthropic publishes unprecedented mechanistic interpretability map of Claude 4",
-      "excerpt": "Researchers reverse-engineered 312 million features inside the model, including the first clear \"deception circuit\" discovered in a frontier model.",
-      "source": "Anthropic",
-      "url": "https://anthropic.com/research/claude-4-interp",
-      "publishedAt": "2026-12-17T22:21:00.873Z",
-      "impact": 91
+      "id": "hugging-face-1797552000000-1",
+      "type": "live",
+      "category": "research",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "excerpt": "New development from the frontier.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "impact": 87
     },
     {
-      "id": "hugging-face-1797535458000-1",
+      "id": "hugging-face-1797535458000-2",
       "type": "live",
       "category": "llm",
       "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
@@ -156,28 +178,6 @@
       "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
       "publishedAt": "2026-12-17T19:24:18.000Z",
       "impact": 75
-    },
-    {
-      "id": "hugging-face-1797529963000-2",
-      "type": "live",
-      "category": "llm",
-      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-      "excerpt": "New development from the frontier.",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-      "publishedAt": "2026-12-17T17:52:43.000Z",
-      "impact": 93
-    },
-    {
-      "id": "marktechpost-1797516873000-3",
-      "type": "live",
-      "category": "llm",
-      "title": "Perplexity Releases Hydra 1 Flash, a 321B Open-Weight Research Model",
-      "excerpt": "Perplexity has released Perplexity Hydra 1 Flash, an open-weight model for web research.  It can work alone or as a team of agents sharing the same weights",
-      "source": "MarkTechPost",
-      "url": "https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model/",
-      "publishedAt": "2026-12-17T14:14:33.000Z",
-      "impact": 65
     }
   ]
 }

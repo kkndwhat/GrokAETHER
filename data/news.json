@@ -1,17 +1,28 @@
 {
-  "lastUpdated": "2026-12-18T04:49:41.592Z",
+  "lastUpdated": "2026-12-18T12:21:01.189Z",
   "source": "AETHER + Public RSS (arXiv, Hugging Face, MarkTechPost, Ben's Bites)",
   "count": 16,
   "articles": [
     {
-      "id": "marktechpost-1797560781000-0",
+      "id": "marktechpost-1797595124000-0",
+      "type": "live",
+      "category": "research",
+      "title": "Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To",
+      "excerpt": "Kilo Code's v7 rewrite left some users rolling back to v5.  Here are 5 maintained alternatives, with verified licenses, prices and trade-offs",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/18/leaving-kilo-code-5-ai-coding-agents-developers-are-switching-to/",
+      "publishedAt": "2026-12-18T11:58:44.000Z",
+      "impact": 77
+    },
+    {
+      "id": "marktechpost-1797582290000-1",
       "type": "live",
       "category": "llm",
-      "title": "CopilotKit Releases OpenBot: A Free Grok Bot alternative for Enterprises",
-      "excerpt": "CopilotKit released OpenBot, an open-source agent workspace where every Bot gets its own sandboxed computer.  Teams can self-host it on Kubernetes, bring their own LangChain, ADK or Mastra agents, and white-label it",
+      "title": "Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models",
+      "excerpt": "Mistral AI released Mistral 5 Flash (422B total, 24B active) and Mistral 5 Nano (95B total, 6. 7B active), open-weight MoE previews with 1M-token context, co-pretrained with NVIDIA",
       "source": "MarkTechPost",
-      "url": "https://www.marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative/",
-      "publishedAt": "2026-12-18T02:26:21.000Z",
+      "url": "https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/",
+      "publishedAt": "2026-12-18T08:24:50.000Z",
       "impact": 65
     },
     {
@@ -22,19 +33,85 @@
       "excerpt": "New model demonstrates 4.2× improvement on multi-step software engineering benchmarks and sustains coherent agent trajectories beyond 110k tokens.",
       "source": "xAI",
       "url": "https://x.ai/blog/grok-4.3",
-      "publishedAt": "2026-12-17T23:49:41.323Z",
+      "publishedAt": "2026-12-18T07:21:00.873Z",
       "impact": 96
     },
     {
-      "id": "hugging-face-1797547863000-0",
+      "id": "hugging-face-1797570013000-0",
       "type": "live",
-      "category": "llm",
-      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "category": "research",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
       "excerpt": "New development from the frontier.",
       "source": "Hugging Face",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-      "publishedAt": "2026-12-17T22:51:03.000Z",
-      "impact": 87
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "publishedAt": "2026-12-18T05:00:13.000Z",
+      "impact": 75
+    },
+    {
+      "id": "arxiv-cs.ai-1797570000000-0",
+      "type": "live",
+      "category": "llm",
+      "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
+      "excerpt": "27260v1 Announce Type: new Abstract: Background: Duplicate adverse event reports may distort statistical analyses and impede human review in pharmacovigilance.  Computational requirements limit assessment depth in dup...",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.27260",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "impact": 58
+    },
+    {
+      "id": "arxiv-cs.ai-1797570000000-1",
+      "type": "live",
+      "category": "llm",
+      "title": "Reliable Activation Steering under Sampling",
+      "excerpt": "27282v1 Announce Type: new Abstract: Activation steering offers a lightweight way to control the behavior of a language model without modifying its weights.  Despite the probabilistic nature of language models, prior ...",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.27282",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "impact": 58
+    },
+    {
+      "id": "arxiv-cs.ai-1797570000000-2",
+      "type": "live",
+      "category": "llm",
+      "title": "From Assistants to Coworkers: AI Agents in the Enterprise",
+      "excerpt": "27320v1 Announce Type: new Abstract: AI agents now read company records, use production tools, and sometimes act without case-by-case approval.  This paper studies them as deployments, not as models",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.27320",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "impact": 69
+    },
+    {
+      "id": "arxiv-cs.ai-1797570000000-3",
+      "type": "live",
+      "category": "safety",
+      "title": "Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation",
+      "excerpt": "27331v1 Announce Type: new Abstract: How quickly are AI agents improving at knowledge work.  How fast is competition among AI labs driving down costs",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.27331",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "impact": 69
+    },
+    {
+      "id": "arxiv-cs.ai-1797570000000-4",
+      "type": "live",
+      "category": "llm",
+      "title": "Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents",
+      "excerpt": "27408v1 Announce Type: new Abstract: Self-evolving LLM-based medical agents promise to improve as patient encounters accumulate.  Memory is central to this process, allowing lessons from completed encounters to persis...",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.27408",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "impact": 69
+    },
+    {
+      "id": "arxiv-cs.ai-1797570000000-5",
+      "type": "live",
+      "category": "llm",
+      "title": "Adaptive Human Oversight for Targeting: A Dynamic State Variable Framework",
+      "excerpt": "27429v1 Announce Type: new Abstract: AI-enabled targeting can shift delay from nomination to human validation and authorization.  This paper models commander/target-release-authority attention as a limited resource in...",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.27429",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "impact": 58
     },
     {
       "id": "aether-figure03",
@@ -44,8 +121,30 @@
       "excerpt": "Humanoid achieves new milestone in unsupervised operation, performing 1,240 unique tasks across three assembly lines at the BMW South Carolina plant.",
       "source": "Figure AI",
       "url": "https://figure.ai/news/03-milestone",
-      "publishedAt": "2026-12-17T19:49:41.323Z",
+      "publishedAt": "2026-12-18T03:21:00.873Z",
       "impact": 89
+    },
+    {
+      "id": "marktechpost-1797560781000-2",
+      "type": "live",
+      "category": "llm",
+      "title": "CopilotKit Releases OpenBot: A Free Grok Bot alternative for Enterprises",
+      "excerpt": "CopilotKit released OpenBot, an open-source agent workspace where every Bot gets its own sandboxed computer.  Teams can self-host it on Kubernetes, bring their own LangChain, ADK or Mastra agents, and white-label it",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative/",
+      "publishedAt": "2026-12-18T02:26:21.000Z",
+      "impact": 65
+    },
+    {
+      "id": "aether-interp",
+      "type": "premium",
+      "category": "safety",
+      "title": "Anthropic publishes unprecedented mechanistic interpretability map of Claude 4",
+      "excerpt": "Researchers reverse-engineered 312 million features inside the model, including the first clear \"deception circuit\" discovered in a frontier model.",
+      "source": "Anthropic",
+      "url": "https://anthropic.com/research/claude-4-interp",
+      "publishedAt": "2026-12-17T22:21:00.873Z",
+      "impact": 91
     },
     {
       "id": "hugging-face-1797535458000-1",
@@ -70,18 +169,7 @@
       "impact": 93
     },
     {
-      "id": "aether-interp",
-      "type": "premium",
-      "category": "safety",
-      "title": "Anthropic publishes unprecedented mechanistic interpretability map of Claude 4",
-      "excerpt": "Researchers reverse-engineered 312 million features inside the model, including the first clear \"deception circuit\" discovered in a frontier model.",
-      "source": "Anthropic",
-      "url": "https://anthropic.com/research/claude-4-interp",
-      "publishedAt": "2026-12-17T14:49:41.323Z",
-      "impact": 91
-    },
-    {
-      "id": "marktechpost-1797516873000-1",
+      "id": "marktechpost-1797516873000-3",
       "type": "live",
       "category": "llm",
       "title": "Perplexity Releases Hydra 1 Flash, a 321B Open-Weight Research Model",
@@ -90,94 +178,6 @@
       "url": "https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model/",
       "publishedAt": "2026-12-17T14:14:33.000Z",
       "impact": 65
-    },
-    {
-      "id": "marktechpost-1797499517000-2",
-      "type": "live",
-      "category": "llm",
-      "title": "TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month Support",
-      "excerpt": "TypeSafe AI has released Jev 1. 16, a decision model guaranteed through at least December 16, 2028",
-      "source": "MarkTechPost",
-      "url": "https://www.marktechpost.com/2026/12/17/typesafe-ai-jev-1-16-decision-model-long-term-support/",
-      "publishedAt": "2026-12-17T09:25:17.000Z",
-      "impact": 65
-    },
-    {
-      "id": "marktechpost-1797485114000-3",
-      "type": "live",
-      "category": "llm",
-      "title": "Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security Detection",
-      "excerpt": "Perplexity has released Guardian 1 Decider, a security detection model that scores logs and agent sessions in 1 forward pass. 923 AUPRC on SecDetect, its internal benchmark, at $0",
-      "source": "MarkTechPost",
-      "url": "https://www.marktechpost.com/2026/12/16/perplexity-guardian-1-decider-security-detection-model/",
-      "publishedAt": "2026-12-17T05:25:14.000Z",
-      "impact": 65
-    },
-    {
-      "id": "arxiv-cs.ai-1797483600000-0",
-      "type": "live",
-      "category": "llm",
-      "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
-      "excerpt": "25152v1 Announce Type: new Abstract: Large language models (LLMs) have demonstrated strong capabilities in mathematical reasoning, yet graph algorithmic tasks remain challenging, particularly as graph size and topolog...",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.25152",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "impact": 58
-    },
-    {
-      "id": "arxiv-cs.ai-1797483600000-1",
-      "type": "live",
-      "category": "safety",
-      "title": "Calibrating Agentic LLMs for Clinical Prediction",
-      "excerpt": "25160v1 Announce Type: new Abstract: Agentic Large Language Models (LLMs) show great promise in clinical prediction using real-world clinical data.  While recent studies have primarily examined their discrimination pe...",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.25160",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "impact": 69
-    },
-    {
-      "id": "arxiv-cs.ai-1797483600000-2",
-      "type": "live",
-      "category": "llm",
-      "title": "Does Performance on Educational Tasks Depend on LLMs' Math Ability?",
-      "excerpt": "25177v1 Announce Type: new Abstract: Large language models (LLMs) increasingly serve as base models for math educational tasks, yet the role of their math ability in downstream educational task performance remains unc...",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.25177",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "impact": 58
-    },
-    {
-      "id": "arxiv-cs.ai-1797483600000-3",
-      "type": "live",
-      "category": "multimodal",
-      "title": "A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction",
-      "excerpt": "25198v1 Announce Type: new Abstract: Evaluating agents on long-horizon scientific workflows requires detailed, task-specific criteria that credit meaningful intermediate progress.  PaperBench provides such criteria fo...",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.25198",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "impact": 69
-    },
-    {
-      "id": "arxiv-cs.ai-1797483600000-4",
-      "type": "live",
-      "category": "multimodal",
-      "title": "AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics",
-      "excerpt": "25217v1 Announce Type: new Abstract: Stretchable electronics enable intimate integration with soft, curvilinear and dynamic biological tissues, but their structural design remains slow and expertise-intensive because ...",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.25217",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "impact": 69
-    },
-    {
-      "id": "arxiv-cs.ai-1797483600000-5",
-      "type": "live",
-      "category": "llm",
-      "title": "Template-Guided General-Purpose Agent for Closed-Loop TCAD Device Optimization",
-      "excerpt": "25247v1 Announce Type: new Abstract: Conventional technology computer-aided design (TCAD) automation faces challenges arising from complex scripting syntax and demanding debugging requirements.  Although existing TCAD...",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.25247",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "impact": 69
     }
   ]
 }

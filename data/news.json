@@ -1,17 +1,17 @@
 {
-  "lastUpdated": "2026-12-19T04:41:16.544Z",
+  "lastUpdated": "2026-12-19T11:44:56.216Z",
   "source": "AETHER + Public RSS (arXiv, Hugging Face, MarkTechPost, Ben's Bites)",
-  "count": 16,
+  "count": 10,
   "articles": [
     {
-      "id": "marktechpost-1797644007000-0",
+      "id": "marktechpost-1797672419000-0",
       "type": "live",
       "category": "llm",
-      "title": "Meta Releases Muse Realtime Voice: Speech-to-Speech Model at $0.02 per Minute",
-      "excerpt": "Meta has released Muse Realtime Voice, a speech-to-speech model on the Meta Model API.  It talks while a Muse model or your own agent works in the background, costs $0",
+      "title": "Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall",
+      "excerpt": "Liquid AI released ParaTTT, a method that parallelizes test-time training layers with deep MLP memories.  Its 340M model trains 7",
       "source": "MarkTechPost",
-      "url": "https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech/",
-      "publishedAt": "2026-12-19T01:33:27.000Z",
+      "url": "https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/",
+      "publishedAt": "2026-12-19T09:26:59.000Z",
       "impact": 65
     },
     {
@@ -22,7 +22,7 @@
       "excerpt": "New model demonstrates 4.2× improvement on multi-step software engineering benchmarks and sustains coherent agent trajectories beyond 110k tokens.",
       "source": "xAI",
       "url": "https://x.ai/blog/grok-4.3",
-      "publishedAt": "2026-12-18T23:41:16.125Z",
+      "publishedAt": "2026-12-19T06:44:55.928Z",
       "impact": 96
     },
     {
@@ -33,18 +33,18 @@
       "excerpt": "Humanoid achieves new milestone in unsupervised operation, performing 1,240 unique tasks across three assembly lines at the BMW South Carolina plant.",
       "source": "Figure AI",
       "url": "https://figure.ai/news/03-milestone",
-      "publishedAt": "2026-12-18T19:41:16.125Z",
+      "publishedAt": "2026-12-19T02:44:55.928Z",
       "impact": 89
     },
     {
-      "id": "marktechpost-1797605008000-1",
+      "id": "marktechpost-1797644007000-1",
       "type": "live",
-      "category": "multimodal",
-      "title": "Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model",
-      "excerpt": "Google DeepMind released EmbeddingGemma for Biomedicine, an open 740M-parameter embedding model (440M active) that maps medical images, clinical text and single-cell data into 1 space, beating MedSigLIP on 26 of 27 ta...",
+      "category": "llm",
+      "title": "Meta Releases Muse Realtime Voice: Speech-to-Speech Model at $0.02 per Minute",
+      "excerpt": "Meta has released Muse Realtime Voice, a speech-to-speech model on the Meta Model API.  It talks while a Muse model or your own agent works in the background, costs $0",
       "source": "MarkTechPost",
-      "url": "https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/",
-      "publishedAt": "2026-12-18T14:43:28.000Z",
+      "url": "https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech/",
+      "publishedAt": "2026-12-19T01:33:27.000Z",
       "impact": 65
     },
     {
@@ -55,11 +55,22 @@
       "excerpt": "Researchers reverse-engineered 312 million features inside the model, including the first clear \"deception circuit\" discovered in a frontier model.",
       "source": "Anthropic",
       "url": "https://anthropic.com/research/claude-4-interp",
-      "publishedAt": "2026-12-18T14:41:16.125Z",
+      "publishedAt": "2026-12-18T21:44:55.928Z",
       "impact": 91
     },
     {
-      "id": "marktechpost-1797595124000-2",
+      "id": "marktechpost-1797605008000-2",
+      "type": "live",
+      "category": "multimodal",
+      "title": "Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model",
+      "excerpt": "Google DeepMind released EmbeddingGemma for Biomedicine, an open 740M-parameter embedding model (440M active) that maps medical images, clinical text and single-cell data into 1 space, beating MedSigLIP on 26 of 27 ta...",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/",
+      "publishedAt": "2026-12-18T14:43:28.000Z",
+      "impact": 65
+    },
+    {
+      "id": "marktechpost-1797595124000-3",
       "type": "live",
       "category": "research",
       "title": "Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To",
@@ -68,17 +79,6 @@
       "url": "https://www.marktechpost.com/2026/12/18/leaving-kilo-code-5-ai-coding-agents-developers-are-switching-to/",
       "publishedAt": "2026-12-18T11:58:44.000Z",
       "impact": 77
-    },
-    {
-      "id": "marktechpost-1797582290000-3",
-      "type": "live",
-      "category": "llm",
-      "title": "Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models",
-      "excerpt": "Mistral AI released Mistral 5 Flash (422B total, 24B active) and Mistral 5 Nano (95B total, 6. 7B active), open-weight MoE previews with 1M-token context, co-pretrained with NVIDIA",
-      "source": "MarkTechPost",
-      "url": "https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/",
-      "publishedAt": "2026-12-18T08:24:50.000Z",
-      "impact": 65
     },
     {
       "id": "hugging-face-1797570013000-0",
@@ -90,72 +90,6 @@
       "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
       "publishedAt": "2026-12-18T05:00:13.000Z",
       "impact": 75
-    },
-    {
-      "id": "arxiv-cs.ai-1797570000000-0",
-      "type": "live",
-      "category": "llm",
-      "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
-      "excerpt": "27260v1 Announce Type: new Abstract: Background: Duplicate adverse event reports may distort statistical analyses and impede human review in pharmacovigilance.  Computational requirements limit assessment depth in dup...",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.27260",
-      "publishedAt": "2026-12-18T05:00:00.000Z",
-      "impact": 58
-    },
-    {
-      "id": "arxiv-cs.ai-1797570000000-1",
-      "type": "live",
-      "category": "llm",
-      "title": "Reliable Activation Steering under Sampling",
-      "excerpt": "27282v1 Announce Type: new Abstract: Activation steering offers a lightweight way to control the behavior of a language model without modifying its weights.  Despite the probabilistic nature of language models, prior ...",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.27282",
-      "publishedAt": "2026-12-18T05:00:00.000Z",
-      "impact": 58
-    },
-    {
-      "id": "arxiv-cs.ai-1797570000000-2",
-      "type": "live",
-      "category": "llm",
-      "title": "From Assistants to Coworkers: AI Agents in the Enterprise",
-      "excerpt": "27320v1 Announce Type: new Abstract: AI agents now read company records, use production tools, and sometimes act without case-by-case approval.  This paper studies them as deployments, not as models",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.27320",
-      "publishedAt": "2026-12-18T05:00:00.000Z",
-      "impact": 69
-    },
-    {
-      "id": "arxiv-cs.ai-1797570000000-3",
-      "type": "live",
-      "category": "safety",
-      "title": "Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation",
-      "excerpt": "27331v1 Announce Type: new Abstract: How quickly are AI agents improving at knowledge work.  How fast is competition among AI labs driving down costs",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.27331",
-      "publishedAt": "2026-12-18T05:00:00.000Z",
-      "impact": 69
-    },
-    {
-      "id": "arxiv-cs.ai-1797570000000-4",
-      "type": "live",
-      "category": "llm",
-      "title": "Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents",
-      "excerpt": "27408v1 Announce Type: new Abstract: Self-evolving LLM-based medical agents promise to improve as patient encounters accumulate.  Memory is central to this process, allowing lessons from completed encounters to persis...",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.27408",
-      "publishedAt": "2026-12-18T05:00:00.000Z",
-      "impact": 69
-    },
-    {
-      "id": "arxiv-cs.ai-1797570000000-5",
-      "type": "live",
-      "category": "llm",
-      "title": "Adaptive Human Oversight for Targeting: A Dynamic State Variable Framework",
-      "excerpt": "27429v1 Announce Type: new Abstract: AI-enabled targeting can shift delay from nomination to human validation and authorization.  This paper models commander/target-release-authority attention as a limited resource in...",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.27429",
-      "publishedAt": "2026-12-18T05:00:00.000Z",
-      "impact": 58
     },
     {
       "id": "hugging-face-1797552000000-1",

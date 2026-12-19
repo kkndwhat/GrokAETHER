@@ -1,8 +1,30 @@
 {
-  "lastUpdated": "2026-12-19T16:49:27.422Z",
+  "lastUpdated": "2026-12-19T21:03:43.488Z",
   "source": "AETHER + Public RSS (arXiv, Hugging Face, MarkTechPost, Ben's Bites)",
   "count": 10,
   "articles": [
+    {
+      "id": "marktechpost-1797707465000-0",
+      "type": "live",
+      "category": "llm",
+      "title": "Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters",
+      "excerpt": "A complete guide to mixture of experts (MoE).  Learn how routers, shared experts and load balancing let Amazon Ergo run 55B of its 1",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/19/mixture-of-experts-explained/",
+      "publishedAt": "2026-12-19T19:11:05.000Z",
+      "impact": 65
+    },
+    {
+      "id": "marktechpost-1797705240000-1",
+      "type": "live",
+      "category": "multimodal",
+      "title": "Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour",
+      "excerpt": "Inworld AI released Realtime STT-1. 5, a streaming speech-to-text model for voice agents",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/",
+      "publishedAt": "2026-12-19T18:34:00.000Z",
+      "impact": 65
+    },
     {
       "id": "aether-grok43",
       "type": "premium",
@@ -11,11 +33,22 @@
       "excerpt": "New model demonstrates 4.2× improvement on multi-step software engineering benchmarks and sustains coherent agent trajectories beyond 110k tokens.",
       "source": "xAI",
       "url": "https://x.ai/blog/grok-4.3",
-      "publishedAt": "2026-12-19T11:49:27.172Z",
+      "publishedAt": "2026-12-19T16:03:43.034Z",
       "impact": 96
     },
     {
-      "id": "marktechpost-1797672419000-0",
+      "id": "aether-figure03",
+      "type": "premium",
+      "category": "robotics",
+      "title": "Figure 03 completes 43-hour autonomous factory shift with zero interventions",
+      "excerpt": "Humanoid achieves new milestone in unsupervised operation, performing 1,240 unique tasks across three assembly lines at the BMW South Carolina plant.",
+      "source": "Figure AI",
+      "url": "https://figure.ai/news/03-milestone",
+      "publishedAt": "2026-12-19T12:03:43.034Z",
+      "impact": 89
+    },
+    {
+      "id": "marktechpost-1797672419000-2",
       "type": "live",
       "category": "llm",
       "title": "Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall",
@@ -26,17 +59,6 @@
       "impact": 65
     },
     {
-      "id": "aether-figure03",
-      "type": "premium",
-      "category": "robotics",
-      "title": "Figure 03 completes 43-hour autonomous factory shift with zero interventions",
-      "excerpt": "Humanoid achieves new milestone in unsupervised operation, performing 1,240 unique tasks across three assembly lines at the BMW South Carolina plant.",
-      "source": "Figure AI",
-      "url": "https://figure.ai/news/03-milestone",
-      "publishedAt": "2026-12-19T07:49:27.172Z",
-      "impact": 89
-    },
-    {
       "id": "aether-interp",
       "type": "premium",
       "category": "safety",
@@ -44,11 +66,11 @@
       "excerpt": "Researchers reverse-engineered 312 million features inside the model, including the first clear \"deception circuit\" discovered in a frontier model.",
       "source": "Anthropic",
       "url": "https://anthropic.com/research/claude-4-interp",
-      "publishedAt": "2026-12-19T02:49:27.172Z",
+      "publishedAt": "2026-12-19T07:03:43.034Z",
       "impact": 91
     },
     {
-      "id": "marktechpost-1797644007000-1",
+      "id": "marktechpost-1797644007000-3",
       "type": "live",
       "category": "llm",
       "title": "Meta Releases Muse Realtime Voice: Speech-to-Speech Model at $0.02 per Minute",
@@ -57,28 +79,6 @@
       "url": "https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech/",
       "publishedAt": "2026-12-19T01:33:27.000Z",
       "impact": 65
-    },
-    {
-      "id": "marktechpost-1797605008000-2",
-      "type": "live",
-      "category": "multimodal",
-      "title": "Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model",
-      "excerpt": "Google DeepMind released EmbeddingGemma for Biomedicine, an open 740M-parameter embedding model (440M active) that maps medical images, clinical text and single-cell data into 1 space, beating MedSigLIP on 26 of 27 ta...",
-      "source": "MarkTechPost",
-      "url": "https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/",
-      "publishedAt": "2026-12-18T14:43:28.000Z",
-      "impact": 65
-    },
-    {
-      "id": "marktechpost-1797595124000-3",
-      "type": "live",
-      "category": "research",
-      "title": "Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To",
-      "excerpt": "Kilo Code's v7 rewrite left some users rolling back to v5.  Here are 5 maintained alternatives, with verified licenses, prices and trade-offs",
-      "source": "MarkTechPost",
-      "url": "https://www.marktechpost.com/2026/12/18/leaving-kilo-code-5-ai-coding-agents-developers-are-switching-to/",
-      "publishedAt": "2026-12-18T11:58:44.000Z",
-      "impact": 77
     },
     {
       "id": "hugging-face-1797570013000-0",

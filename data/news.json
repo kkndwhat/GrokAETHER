@@ -1,8 +1,19 @@
 {
-  "lastUpdated": "2026-12-20T04:29:37.744Z",
+  "lastUpdated": "2026-12-20T17:04:39.420Z",
   "source": "AETHER + Public RSS (arXiv, Hugging Face, MarkTechPost, Ben's Bites)",
   "count": 10,
   "articles": [
+    {
+      "id": "marktechpost-1797780041000-0",
+      "type": "live",
+      "category": "safety",
+      "title": "Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra",
+      "excerpt": "Key Takeaways LangGraph (1. 5, MIT) is the most mature option for durable, checkpointed, human-in-the-loop graphs",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks/",
+      "publishedAt": "2026-12-20T15:20:41.000Z",
+      "impact": 77
+    },
     {
       "id": "aether-grok43",
       "type": "premium",
@@ -11,7 +22,7 @@
       "excerpt": "New model demonstrates 4.2× improvement on multi-step software engineering benchmarks and sustains coherent agent trajectories beyond 110k tokens.",
       "source": "xAI",
       "url": "https://x.ai/blog/grok-4.3",
-      "publishedAt": "2026-12-19T23:29:37.581Z",
+      "publishedAt": "2026-12-20T12:04:38.933Z",
       "impact": 96
     },
     {
@@ -22,11 +33,33 @@
       "excerpt": "Humanoid achieves new milestone in unsupervised operation, performing 1,240 unique tasks across three assembly lines at the BMW South Carolina plant.",
       "source": "Figure AI",
       "url": "https://figure.ai/news/03-milestone",
-      "publishedAt": "2026-12-19T19:29:37.581Z",
+      "publishedAt": "2026-12-20T08:04:38.933Z",
       "impact": 89
     },
     {
-      "id": "marktechpost-1797707465000-0",
+      "id": "marktechpost-1797747478000-1",
+      "type": "live",
+      "category": "llm",
+      "title": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning",
+      "excerpt": "Google Research's Model Specializer is an experimental agent system for LLM fine-tuning.  It routes between SFT and prompt optimization, audits every metric, and improved held-out performance in 76% of simulated runs",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/",
+      "publishedAt": "2026-12-20T06:17:58.000Z",
+      "impact": 77
+    },
+    {
+      "id": "aether-interp",
+      "type": "premium",
+      "category": "safety",
+      "title": "Anthropic publishes unprecedented mechanistic interpretability map of Claude 4",
+      "excerpt": "Researchers reverse-engineered 312 million features inside the model, including the first clear \"deception circuit\" discovered in a frontier model.",
+      "source": "Anthropic",
+      "url": "https://anthropic.com/research/claude-4-interp",
+      "publishedAt": "2026-12-20T03:04:38.933Z",
+      "impact": 91
+    },
+    {
+      "id": "marktechpost-1797707465000-2",
       "type": "live",
       "category": "llm",
       "title": "Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters",
@@ -37,7 +70,7 @@
       "impact": 65
     },
     {
-      "id": "marktechpost-1797705240000-1",
+      "id": "marktechpost-1797705240000-3",
       "type": "live",
       "category": "multimodal",
       "title": "Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour",
@@ -45,39 +78,6 @@
       "source": "MarkTechPost",
       "url": "https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/",
       "publishedAt": "2026-12-19T18:34:00.000Z",
-      "impact": 65
-    },
-    {
-      "id": "aether-interp",
-      "type": "premium",
-      "category": "safety",
-      "title": "Anthropic publishes unprecedented mechanistic interpretability map of Claude 4",
-      "excerpt": "Researchers reverse-engineered 312 million features inside the model, including the first clear \"deception circuit\" discovered in a frontier model.",
-      "source": "Anthropic",
-      "url": "https://anthropic.com/research/claude-4-interp",
-      "publishedAt": "2026-12-19T14:29:37.581Z",
-      "impact": 91
-    },
-    {
-      "id": "marktechpost-1797672419000-2",
-      "type": "live",
-      "category": "llm",
-      "title": "Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall",
-      "excerpt": "Liquid AI released ParaTTT, a method that parallelizes test-time training layers with deep MLP memories.  Its 340M model trains 7",
-      "source": "MarkTechPost",
-      "url": "https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/",
-      "publishedAt": "2026-12-19T09:26:59.000Z",
-      "impact": 65
-    },
-    {
-      "id": "marktechpost-1797644007000-3",
-      "type": "live",
-      "category": "llm",
-      "title": "Meta Releases Muse Realtime Voice: Speech-to-Speech Model at $0.02 per Minute",
-      "excerpt": "Meta has released Muse Realtime Voice, a speech-to-speech model on the Meta Model API.  It talks while a Muse model or your own agent works in the background, costs $0",
-      "source": "MarkTechPost",
-      "url": "https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech/",
-      "publishedAt": "2026-12-19T01:33:27.000Z",
       "impact": 65
     },
     {

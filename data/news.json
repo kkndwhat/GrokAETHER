@@ -1,17 +1,17 @@
 {
-  "lastUpdated": "2026-12-20T17:04:39.420Z",
+  "lastUpdated": "2026-12-21T04:55:58.131Z",
   "source": "AETHER + Public RSS (arXiv, Hugging Face, MarkTechPost, Ben's Bites)",
   "count": 10,
   "articles": [
     {
-      "id": "marktechpost-1797780041000-0",
+      "id": "marktechpost-1797827085000-0",
       "type": "live",
-      "category": "safety",
-      "title": "Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra",
-      "excerpt": "Key Takeaways LangGraph (1. 5, MIT) is the most mature option for durable, checkpointed, human-in-the-loop graphs",
+      "category": "llm",
+      "title": "Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model",
+      "excerpt": "Prime Intellect has released INTELLECT-4, a 284B open-weight MoE trained natively as a recursive language model.  It leads 6 open models on APEX-Agents 1",
       "source": "MarkTechPost",
-      "url": "https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks/",
-      "publishedAt": "2026-12-20T15:20:41.000Z",
+      "url": "https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/",
+      "publishedAt": "2026-12-21T04:24:45.000Z",
       "impact": 77
     },
     {
@@ -22,7 +22,7 @@
       "excerpt": "New model demonstrates 4.2× improvement on multi-step software engineering benchmarks and sustains coherent agent trajectories beyond 110k tokens.",
       "source": "xAI",
       "url": "https://x.ai/blog/grok-4.3",
-      "publishedAt": "2026-12-20T12:04:38.933Z",
+      "publishedAt": "2026-12-20T23:55:57.785Z",
       "impact": 96
     },
     {
@@ -33,18 +33,18 @@
       "excerpt": "Humanoid achieves new milestone in unsupervised operation, performing 1,240 unique tasks across three assembly lines at the BMW South Carolina plant.",
       "source": "Figure AI",
       "url": "https://figure.ai/news/03-milestone",
-      "publishedAt": "2026-12-20T08:04:38.933Z",
+      "publishedAt": "2026-12-20T19:55:57.785Z",
       "impact": 89
     },
     {
-      "id": "marktechpost-1797747478000-1",
+      "id": "marktechpost-1797780041000-1",
       "type": "live",
-      "category": "llm",
-      "title": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning",
-      "excerpt": "Google Research's Model Specializer is an experimental agent system for LLM fine-tuning.  It routes between SFT and prompt optimization, audits every metric, and improved held-out performance in 76% of simulated runs",
+      "category": "safety",
+      "title": "Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra",
+      "excerpt": "Key Takeaways LangGraph (1. 5, MIT) is the most mature option for durable, checkpointed, human-in-the-loop graphs",
       "source": "MarkTechPost",
-      "url": "https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/",
-      "publishedAt": "2026-12-20T06:17:58.000Z",
+      "url": "https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks/",
+      "publishedAt": "2026-12-20T15:20:41.000Z",
       "impact": 77
     },
     {
@@ -55,11 +55,22 @@
       "excerpt": "Researchers reverse-engineered 312 million features inside the model, including the first clear \"deception circuit\" discovered in a frontier model.",
       "source": "Anthropic",
       "url": "https://anthropic.com/research/claude-4-interp",
-      "publishedAt": "2026-12-20T03:04:38.933Z",
+      "publishedAt": "2026-12-20T14:55:57.785Z",
       "impact": 91
     },
     {
-      "id": "marktechpost-1797707465000-2",
+      "id": "marktechpost-1797747478000-2",
+      "type": "live",
+      "category": "llm",
+      "title": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning",
+      "excerpt": "Google Research's Model Specializer is an experimental agent system for LLM fine-tuning.  It routes between SFT and prompt optimization, audits every metric, and improved held-out performance in 76% of simulated runs",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/",
+      "publishedAt": "2026-12-20T06:17:58.000Z",
+      "impact": 77
+    },
+    {
+      "id": "marktechpost-1797707465000-3",
       "type": "live",
       "category": "llm",
       "title": "Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters",
@@ -67,17 +78,6 @@
       "source": "MarkTechPost",
       "url": "https://www.marktechpost.com/2026/12/19/mixture-of-experts-explained/",
       "publishedAt": "2026-12-19T19:11:05.000Z",
-      "impact": 65
-    },
-    {
-      "id": "marktechpost-1797705240000-3",
-      "type": "live",
-      "category": "multimodal",
-      "title": "Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour",
-      "excerpt": "Inworld AI released Realtime STT-1. 5, a streaming speech-to-text model for voice agents",
-      "source": "MarkTechPost",
-      "url": "https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/",
-      "publishedAt": "2026-12-19T18:34:00.000Z",
       "impact": 65
     },
     {

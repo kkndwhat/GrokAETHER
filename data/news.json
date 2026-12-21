@@ -1,8 +1,96 @@
 {
-  "lastUpdated": "2026-12-21T04:55:58.131Z",
+  "lastUpdated": "2026-12-21T14:44:43.411Z",
   "source": "AETHER + Public RSS (arXiv, Hugging Face, MarkTechPost, Ben's Bites)",
-  "count": 10,
+  "count": 16,
   "articles": [
+    {
+      "id": "aether-grok43",
+      "type": "premium",
+      "category": "llm",
+      "title": "xAI releases Grok-4.3 with native long-horizon agent scaffolding",
+      "excerpt": "New model demonstrates 4.2× improvement on multi-step software engineering benchmarks and sustains coherent agent trajectories beyond 110k tokens.",
+      "source": "xAI",
+      "url": "https://x.ai/blog/grok-4.3",
+      "publishedAt": "2026-12-21T09:44:43.132Z",
+      "impact": 96
+    },
+    {
+      "id": "aether-figure03",
+      "type": "premium",
+      "category": "robotics",
+      "title": "Figure 03 completes 43-hour autonomous factory shift with zero interventions",
+      "excerpt": "Humanoid achieves new milestone in unsupervised operation, performing 1,240 unique tasks across three assembly lines at the BMW South Carolina plant.",
+      "source": "Figure AI",
+      "url": "https://figure.ai/news/03-milestone",
+      "publishedAt": "2026-12-21T05:44:43.132Z",
+      "impact": 89
+    },
+    {
+      "id": "arxiv-cs.ai-1797829200000-0",
+      "type": "live",
+      "category": "llm",
+      "title": "Consilient persona induction from observed behaviour for user simulation by language models",
+      "excerpt": "29581v1 Announce Type: new Abstract: Language models are nowadays used to generate so-called silicon samples by simulating users from personas which are short textual descriptions of users induced from their behaviour...",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.29581",
+      "publishedAt": "2026-12-21T05:00:00.000Z",
+      "impact": 58
+    },
+    {
+      "id": "arxiv-cs.ai-1797829200000-1",
+      "type": "live",
+      "category": "llm",
+      "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
+      "excerpt": "29645v1 Announce Type: new Abstract: Computer-use agents operate a machine through its graphical interface, browser, and shell, which lets them complete workflows that no application API exposes.  Such an agent acts w...",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.29645",
+      "publishedAt": "2026-12-21T05:00:00.000Z",
+      "impact": 69
+    },
+    {
+      "id": "arxiv-cs.ai-1797829200000-2",
+      "type": "live",
+      "category": "multimodal",
+      "title": "Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves",
+      "excerpt": "29654v1 Announce Type: new Abstract: Using invariant-gated multi-model discovery paired with bare-kernel Lean 4. 0 verification (11 standalone zero-import modules, 2,032 machine-checked theorems), we establish six res...",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.29654",
+      "publishedAt": "2026-12-21T05:00:00.000Z",
+      "impact": 58
+    },
+    {
+      "id": "arxiv-cs.ai-1797829200000-3",
+      "type": "live",
+      "category": "llm",
+      "title": "Scaling Relationships and Family Resemblance Effects in LLMs Across Self-Knowledge and Self-Regarding Disposition Metrics",
+      "excerpt": "29685v1 Announce Type: new Abstract: Some LLM self-modeling constructs vary strongly with scale, while others depend primarily on model family.  A variety of previously published self-recognition and self-regarding di...",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.29685",
+      "publishedAt": "2026-12-21T05:00:00.000Z",
+      "impact": 58
+    },
+    {
+      "id": "arxiv-cs.ai-1797829200000-4",
+      "type": "live",
+      "category": "llm",
+      "title": "Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval",
+      "excerpt": "29693v1 Announce Type: new Abstract: Generative retrieval (GR) quantizes items into discrete Semantic IDs (SIDs) and autoregressively decodes targets without nearest neighbor search.  Echoing LLMs, prevailing GR frame...",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.29693",
+      "publishedAt": "2026-12-21T05:00:00.000Z",
+      "impact": 58
+    },
+    {
+      "id": "arxiv-cs.ai-1797829200000-5",
+      "type": "live",
+      "category": "multimodal",
+      "title": "From Passive Observation to Natural Conversation with a Multimodal fMRI Foundation Model",
+      "excerpt": "29697v1 Announce Type: new Abstract: In live conversation, people alternate between listening and speaking, and what they say influences what they hear next.  Whole-brain fMRI foundation models, however, are pretraine...",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.29697",
+      "publishedAt": "2026-12-21T05:00:00.000Z",
+      "impact": 58
+    },
     {
       "id": "marktechpost-1797827085000-0",
       "type": "live",
@@ -15,26 +103,15 @@
       "impact": 77
     },
     {
-      "id": "aether-grok43",
+      "id": "aether-interp",
       "type": "premium",
-      "category": "llm",
-      "title": "xAI releases Grok-4.3 with native long-horizon agent scaffolding",
-      "excerpt": "New model demonstrates 4.2× improvement on multi-step software engineering benchmarks and sustains coherent agent trajectories beyond 110k tokens.",
-      "source": "xAI",
-      "url": "https://x.ai/blog/grok-4.3",
-      "publishedAt": "2026-12-20T23:55:57.785Z",
-      "impact": 96
-    },
-    {
-      "id": "aether-figure03",
-      "type": "premium",
-      "category": "robotics",
-      "title": "Figure 03 completes 43-hour autonomous factory shift with zero interventions",
-      "excerpt": "Humanoid achieves new milestone in unsupervised operation, performing 1,240 unique tasks across three assembly lines at the BMW South Carolina plant.",
-      "source": "Figure AI",
-      "url": "https://figure.ai/news/03-milestone",
-      "publishedAt": "2026-12-20T19:55:57.785Z",
-      "impact": 89
+      "category": "safety",
+      "title": "Anthropic publishes unprecedented mechanistic interpretability map of Claude 4",
+      "excerpt": "Researchers reverse-engineered 312 million features inside the model, including the first clear \"deception circuit\" discovered in a frontier model.",
+      "source": "Anthropic",
+      "url": "https://anthropic.com/research/claude-4-interp",
+      "publishedAt": "2026-12-21T00:44:43.132Z",
+      "impact": 91
     },
     {
       "id": "marktechpost-1797780041000-1",
@@ -46,17 +123,6 @@
       "url": "https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks/",
       "publishedAt": "2026-12-20T15:20:41.000Z",
       "impact": 77
-    },
-    {
-      "id": "aether-interp",
-      "type": "premium",
-      "category": "safety",
-      "title": "Anthropic publishes unprecedented mechanistic interpretability map of Claude 4",
-      "excerpt": "Researchers reverse-engineered 312 million features inside the model, including the first clear \"deception circuit\" discovered in a frontier model.",
-      "source": "Anthropic",
-      "url": "https://anthropic.com/research/claude-4-interp",
-      "publishedAt": "2026-12-20T14:55:57.785Z",
-      "impact": 91
     },
     {
       "id": "marktechpost-1797747478000-2",

@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T14:44:43.411Z",
+  "lastUpdated": "2026-12-22T00:16:46.870Z",
   "source": "AETHER + Public RSS (arXiv, Hugging Face, MarkTechPost, Ben's Bites)",
   "count": 16,
   "articles": [
@@ -11,8 +11,30 @@
       "excerpt": "New model demonstrates 4.2× improvement on multi-step software engineering benchmarks and sustains coherent agent trajectories beyond 110k tokens.",
       "source": "xAI",
       "url": "https://x.ai/blog/grok-4.3",
-      "publishedAt": "2026-12-21T09:44:43.132Z",
+      "publishedAt": "2026-12-21T19:16:46.427Z",
       "impact": 96
+    },
+    {
+      "id": "hugging-face-1797876759000-0",
+      "type": "live",
+      "category": "research",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "excerpt": "New development from the frontier.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "publishedAt": "2026-12-21T18:12:39.000Z",
+      "impact": 75
+    },
+    {
+      "id": "hugging-face-1797872929000-1",
+      "type": "live",
+      "category": "research",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "excerpt": "New development from the frontier.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "publishedAt": "2026-12-21T17:08:49.000Z",
+      "impact": 87
     },
     {
       "id": "aether-figure03",
@@ -22,8 +44,19 @@
       "excerpt": "Humanoid achieves new milestone in unsupervised operation, performing 1,240 unique tasks across three assembly lines at the BMW South Carolina plant.",
       "source": "Figure AI",
       "url": "https://figure.ai/news/03-milestone",
-      "publishedAt": "2026-12-21T05:44:43.132Z",
+      "publishedAt": "2026-12-21T15:16:46.427Z",
       "impact": 89
+    },
+    {
+      "id": "aether-interp",
+      "type": "premium",
+      "category": "safety",
+      "title": "Anthropic publishes unprecedented mechanistic interpretability map of Claude 4",
+      "excerpt": "Researchers reverse-engineered 312 million features inside the model, including the first clear \"deception circuit\" discovered in a frontier model.",
+      "source": "Anthropic",
+      "url": "https://anthropic.com/research/claude-4-interp",
+      "publishedAt": "2026-12-21T10:16:46.427Z",
+      "impact": 91
     },
     {
       "id": "arxiv-cs.ai-1797829200000-0",
@@ -103,17 +136,6 @@
       "impact": 77
     },
     {
-      "id": "aether-interp",
-      "type": "premium",
-      "category": "safety",
-      "title": "Anthropic publishes unprecedented mechanistic interpretability map of Claude 4",
-      "excerpt": "Researchers reverse-engineered 312 million features inside the model, including the first clear \"deception circuit\" discovered in a frontier model.",
-      "source": "Anthropic",
-      "url": "https://anthropic.com/research/claude-4-interp",
-      "publishedAt": "2026-12-21T00:44:43.132Z",
-      "impact": 91
-    },
-    {
       "id": "marktechpost-1797780041000-1",
       "type": "live",
       "category": "safety",
@@ -147,18 +169,7 @@
       "impact": 65
     },
     {
-      "id": "hugging-face-1797570013000-0",
-      "type": "live",
-      "category": "research",
-      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "excerpt": "New development from the frontier.",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "publishedAt": "2026-12-18T05:00:13.000Z",
-      "impact": 75
-    },
-    {
-      "id": "hugging-face-1797552000000-1",
+      "id": "hugging-face-1797552000000-2",
       "type": "live",
       "category": "research",
       "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
@@ -167,17 +178,6 @@
       "url": "https://huggingface.co/blog/qwen4-harness-adapters",
       "publishedAt": "2026-12-18T00:00:00.000Z",
       "impact": 87
-    },
-    {
-      "id": "hugging-face-1797535458000-2",
-      "type": "live",
-      "category": "llm",
-      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-      "excerpt": "New development from the frontier.",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-      "publishedAt": "2026-12-17T19:24:18.000Z",
-      "impact": 75
     }
   ]
 }

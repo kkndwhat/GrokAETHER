@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-23T05:34:47.757Z",
+  "lastUpdated": "2026-12-23T13:27:41.625Z",
   "source": "AETHER + Public RSS (arXiv, Hugging Face, MarkTechPost, Ben's Bites)",
-  "count": 10,
+  "count": 16,
   "articles": [
     {
       "id": "aether-grok43",
@@ -11,8 +11,74 @@
       "excerpt": "New model demonstrates 4.2× improvement on multi-step software engineering benchmarks and sustains coherent agent trajectories beyond 110k tokens.",
       "source": "xAI",
       "url": "https://x.ai/blog/grok-4.3",
-      "publishedAt": "2026-12-23T00:34:47.582Z",
+      "publishedAt": "2026-12-23T08:27:41.200Z",
       "impact": 96
+    },
+    {
+      "id": "arxiv-cs.ai-1798002000000-0",
+      "type": "live",
+      "category": "llm",
+      "title": "Artificial Intelligence in Wargaming and the Future of Operational Planning",
+      "excerpt": "35591v1 Announce Type: new Abstract: The automation of course of action development is well advanced.  The automation of the wargame that tests those options against a thinking enemy is less discussed, and this articl...",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.35591",
+      "publishedAt": "2026-12-23T05:00:00.000Z",
+      "impact": 58
+    },
+    {
+      "id": "arxiv-cs.ai-1798002000000-1",
+      "type": "live",
+      "category": "hardware",
+      "title": "CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents",
+      "excerpt": "35695v1 Announce Type: new Abstract: Running dozens or hundreds of stateful AI agents alongside a local open-weights LLM on a single tight-RAM Linux host exposes three concrete bottlenecks in stock Linux and stock vLL...",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.35695",
+      "publishedAt": "2026-12-23T05:00:00.000Z",
+      "impact": 69
+    },
+    {
+      "id": "arxiv-cs.ai-1798002000000-2",
+      "type": "live",
+      "category": "llm",
+      "title": "HERMES: A Pre-trained Foundation Model for Intraday Forecasting",
+      "excerpt": "35709v1 Announce Type: new Abstract: Forecasts of intraday volatility and volume are central to trade execution and risk control, and one-minute bars are the most widely available data for such forecasts.  At the same...",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.35709",
+      "publishedAt": "2026-12-23T05:00:00.000Z",
+      "impact": 58
+    },
+    {
+      "id": "arxiv-cs.ai-1798002000000-3",
+      "type": "live",
+      "category": "robotics",
+      "title": "Three-Arm Evaluation of the CliniAtlas Agentic Harness on the Full 525-Case HealthBench Professional Benchmark",
+      "excerpt": "35713v1 Announce Type: new Abstract: Structured clinical harnesses are a promising way to improve large language model reliability in medicine, as standalone completions frequently omit safety boundaries, accept flawe...",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.35713",
+      "publishedAt": "2026-12-23T05:00:00.000Z",
+      "impact": 69
+    },
+    {
+      "id": "arxiv-cs.ai-1798002000000-4",
+      "type": "live",
+      "category": "robotics",
+      "title": "FinMAS: Evaluating Indirect Prompt Injection in Financial Multi-Agent Systems",
+      "excerpt": "35728v1 Announce Type: new Abstract: LLM agents are increasingly deployed as teams, in which some agents read untrusted external data while more privileged agents take consequential actions.  We ask how this division ...",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.35728",
+      "publishedAt": "2026-12-23T05:00:00.000Z",
+      "impact": 69
+    },
+    {
+      "id": "arxiv-cs.ai-1798002000000-5",
+      "type": "live",
+      "category": "llm",
+      "title": "Towards a Broad View on Meaningful Data Context for Agentic AI",
+      "excerpt": "35735v1 Announce Type: new Abstract: Large Language Models have introduced powerful capabilities for developing AI agents that are able to reason and operate autonomously.  However, they also come with non-determinist...",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.35735",
+      "publishedAt": "2026-12-23T05:00:00.000Z",
+      "impact": 69
     },
     {
       "id": "aether-figure03",
@@ -22,7 +88,7 @@
       "excerpt": "Humanoid achieves new milestone in unsupervised operation, performing 1,240 unique tasks across three assembly lines at the BMW South Carolina plant.",
       "source": "Figure AI",
       "url": "https://figure.ai/news/03-milestone",
-      "publishedAt": "2026-12-22T20:34:47.582Z",
+      "publishedAt": "2026-12-23T04:27:41.200Z",
       "impact": 89
     },
     {
@@ -33,7 +99,7 @@
       "excerpt": "Researchers reverse-engineered 312 million features inside the model, including the first clear \"deception circuit\" discovered in a frontier model.",
       "source": "Anthropic",
       "url": "https://anthropic.com/research/claude-4-interp",
-      "publishedAt": "2026-12-22T15:34:47.582Z",
+      "publishedAt": "2026-12-22T23:27:41.200Z",
       "impact": 91
     },
     {

@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-24T05:38:55.927Z",
+  "lastUpdated": "2026-12-24T13:34:49.364Z",
   "source": "AETHER + Public RSS (arXiv, Hugging Face, MarkTechPost, Ben's Bites)",
-  "count": 10,
+  "count": 16,
   "articles": [
     {
       "id": "aether-grok43",
@@ -11,8 +11,96 @@
       "excerpt": "New model demonstrates 4.2× improvement on multi-step software engineering benchmarks and sustains coherent agent trajectories beyond 110k tokens.",
       "source": "xAI",
       "url": "https://x.ai/blog/grok-4.3",
-      "publishedAt": "2026-12-24T00:38:55.731Z",
+      "publishedAt": "2026-12-24T08:34:49.118Z",
       "impact": 96
+    },
+    {
+      "id": "marktechpost-1798094715000-0",
+      "type": "live",
+      "category": "llm",
+      "title": "Google Releases Gemini Helium: 1M Context at $1.50/$7.50",
+      "excerpt": "Google DeepMind released Gemini Helium, a fast 1M-context model for coding and subagents.  It scores 55 on the Artificial Analysis Index and keeps Hydrogen's $1",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/",
+      "publishedAt": "2026-12-24T06:45:15.000Z",
+      "impact": 65
+    },
+    {
+      "id": "marktechpost-1798092834000-1",
+      "type": "live",
+      "category": "llm",
+      "title": "OpenAI Releases GPT-6.2 Cyber: 82.7% on ExploitBench Plus",
+      "excerpt": "OpenAI released GPT-6. 2 Cyber, a security model that finds exploits, patches binaries and tests its own fixes",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/23/openai-gpt-6-2-cyber-release/",
+      "publishedAt": "2026-12-24T06:13:54.000Z",
+      "impact": 65
+    },
+    {
+      "id": "arxiv-cs.ai-1798088400000-0",
+      "type": "live",
+      "category": "llm",
+      "title": "(Why) Are AI Models Dishonest?",
+      "excerpt": "37768v1 Announce Type: new Abstract: Large language models may generate \"dishonest\" claims that contradict their internal beliefs when pressured to do so.  Prior work attributes model dishonesty to training that rewar...",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.37768",
+      "publishedAt": "2026-12-24T05:00:00.000Z",
+      "impact": 58
+    },
+    {
+      "id": "arxiv-cs.ai-1798088400000-1",
+      "type": "live",
+      "category": "llm",
+      "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+      "excerpt": "37838v1 Announce Type: new Abstract: AI agents are increasingly used for complex, real-world engineering work.  Yet current frontier benchmarks still grade them with fixed tests in frozen environments, leaving many pr...",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.37838",
+      "publishedAt": "2026-12-24T05:00:00.000Z",
+      "impact": 69
+    },
+    {
+      "id": "arxiv-cs.ai-1798088400000-2",
+      "type": "live",
+      "category": "safety",
+      "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
+      "excerpt": "37840v1 Announce Type: new Abstract: Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such claims are later used to justify...",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.37840",
+      "publishedAt": "2026-12-24T05:00:00.000Z",
+      "impact": 58
+    },
+    {
+      "id": "arxiv-cs.ai-1798088400000-3",
+      "type": "live",
+      "category": "llm",
+      "title": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
+      "excerpt": "37875v1 Announce Type: new Abstract: Most mathematical-reasoning benchmarks pair a static question with one reference answer.  Computer-aided assessment encodes more: randomized parameters give one question many versi...",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.37875",
+      "publishedAt": "2026-12-24T05:00:00.000Z",
+      "impact": 58
+    },
+    {
+      "id": "arxiv-cs.ai-1798088400000-4",
+      "type": "live",
+      "category": "safety",
+      "title": "Rethinking Abstraction in AI",
+      "excerpt": "37879v1 Announce Type: new Abstract: As AI systems, especially foundation models, become societally impactful agents, understanding their abilities and shortcomings becomes increasingly important.  Today's statistical...",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.37879",
+      "publishedAt": "2026-12-24T05:00:00.000Z",
+      "impact": 58
+    },
+    {
+      "id": "arxiv-cs.ai-1798088400000-5",
+      "type": "live",
+      "category": "llm",
+      "title": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
+      "excerpt": "37882v1 Announce Type: new Abstract: While large language models have achieved remarkable success on formal benchmarks, from winning mathematical Olympiads to solving challenging coding competitions, their ability to ...",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.37882",
+      "publishedAt": "2026-12-24T05:00:00.000Z",
+      "impact": 58
     },
     {
       "id": "aether-figure03",
@@ -22,7 +110,7 @@
       "excerpt": "Humanoid achieves new milestone in unsupervised operation, performing 1,240 unique tasks across three assembly lines at the BMW South Carolina plant.",
       "source": "Figure AI",
       "url": "https://figure.ai/news/03-milestone",
-      "publishedAt": "2026-12-23T20:38:55.731Z",
+      "publishedAt": "2026-12-24T04:34:49.118Z",
       "impact": 89
     },
     {
@@ -33,7 +121,7 @@
       "excerpt": "Researchers reverse-engineered 312 million features inside the model, including the first clear \"deception circuit\" discovered in a frontier model.",
       "source": "Anthropic",
       "url": "https://anthropic.com/research/claude-4-interp",
-      "publishedAt": "2026-12-23T15:38:55.731Z",
+      "publishedAt": "2026-12-23T23:34:49.118Z",
       "impact": 91
     },
     {
@@ -59,7 +147,7 @@
       "impact": 87
     },
     {
-      "id": "marktechpost-1797827085000-0",
+      "id": "marktechpost-1797827085000-2",
       "type": "live",
       "category": "llm",
       "title": "Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model",
@@ -70,7 +158,7 @@
       "impact": 77
     },
     {
-      "id": "marktechpost-1797780041000-1",
+      "id": "marktechpost-1797780041000-3",
       "type": "live",
       "category": "safety",
       "title": "Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra",
@@ -79,28 +167,6 @@
       "url": "https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks/",
       "publishedAt": "2026-12-20T15:20:41.000Z",
       "impact": 77
-    },
-    {
-      "id": "marktechpost-1797747478000-2",
-      "type": "live",
-      "category": "llm",
-      "title": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning",
-      "excerpt": "Google Research's Model Specializer is an experimental agent system for LLM fine-tuning.  It routes between SFT and prompt optimization, audits every metric, and improved held-out performance in 76% of simulated runs",
-      "source": "MarkTechPost",
-      "url": "https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/",
-      "publishedAt": "2026-12-20T06:17:58.000Z",
-      "impact": 77
-    },
-    {
-      "id": "marktechpost-1797707465000-3",
-      "type": "live",
-      "category": "llm",
-      "title": "Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters",
-      "excerpt": "A complete guide to mixture of experts (MoE).  Learn how routers, shared experts and load balancing let Amazon Ergo run 55B of its 1",
-      "source": "MarkTechPost",
-      "url": "https://www.marktechpost.com/2026/12/19/mixture-of-experts-explained/",
-      "publishedAt": "2026-12-19T19:11:05.000Z",
-      "impact": 65
     },
     {
       "id": "hugging-face-1797552000000-2",

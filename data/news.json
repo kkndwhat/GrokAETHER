@@ -1,8 +1,19 @@
 {
-  "lastUpdated": "2026-12-27T05:10:28.380Z",
+  "lastUpdated": "2026-12-27T12:55:33.021Z",
   "source": "AETHER + Public RSS (arXiv, Hugging Face, MarkTechPost, Ben's Bites)",
   "count": 10,
   "articles": [
+    {
+      "id": "marktechpost-1798368440000-0",
+      "type": "live",
+      "category": "llm",
+      "title": "Meet Superintelligence 1: A 72.9M Reasoning Model",
+      "excerpt": "CyberTofue has released Superintelligence 1, a 72. 9M-parameter reasoning model pretrained on 20B tokens",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/27/cybertofue-superintelligence-1-release/",
+      "publishedAt": "2026-12-27T10:47:20.000Z",
+      "impact": 65
+    },
     {
       "id": "aether-grok43",
       "type": "premium",
@@ -11,8 +22,30 @@
       "excerpt": "New model demonstrates 4.2× improvement on multi-step software engineering benchmarks and sustains coherent agent trajectories beyond 110k tokens.",
       "source": "xAI",
       "url": "https://x.ai/blog/grok-4.3",
-      "publishedAt": "2026-12-27T00:10:28.095Z",
+      "publishedAt": "2026-12-27T07:55:32.774Z",
       "impact": 96
+    },
+    {
+      "id": "marktechpost-1798352899000-1",
+      "type": "live",
+      "category": "research",
+      "title": "Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more",
+      "excerpt": "We ranked the 9 best AI code review tools on the same 2 independent tests.  Cubic comes first, followed by GitHub Copilot and CodeRabbit, with prices, strengths and limits for each",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/26/best-ai-code-review-tools/",
+      "publishedAt": "2026-12-27T06:28:19.000Z",
+      "impact": 65
+    },
+    {
+      "id": "marktechpost-1798350234000-2",
+      "type": "live",
+      "category": "llm",
+      "title": "Meet Orion: A New Superhuman Optimization Software",
+      "excerpt": "Orion is a mathematical optimization solver from SLAI and AutoKernel that does not rely on LLMs.  Its self-reported charts show a lead over 2 unnamed commercial solvers, widest early on linear problems",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/26/orion-optimization-solver-slai-autokernel/",
+      "publishedAt": "2026-12-27T05:43:54.000Z",
+      "impact": 65
     },
     {
       "id": "aether-figure03",
@@ -22,7 +55,7 @@
       "excerpt": "Humanoid achieves new milestone in unsupervised operation, performing 1,240 unique tasks across three assembly lines at the BMW South Carolina plant.",
       "source": "Figure AI",
       "url": "https://figure.ai/news/03-milestone",
-      "publishedAt": "2026-12-26T20:10:28.095Z",
+      "publishedAt": "2026-12-27T03:55:32.774Z",
       "impact": 89
     },
     {
@@ -33,11 +66,11 @@
       "excerpt": "Researchers reverse-engineered 312 million features inside the model, including the first clear \"deception circuit\" discovered in a frontier model.",
       "source": "Anthropic",
       "url": "https://anthropic.com/research/claude-4-interp",
-      "publishedAt": "2026-12-26T15:10:28.095Z",
+      "publishedAt": "2026-12-26T22:55:32.774Z",
       "impact": 91
     },
     {
-      "id": "marktechpost-1798283784000-0",
+      "id": "marktechpost-1798283784000-3",
       "type": "live",
       "category": "llm",
       "title": "From Decision Models to World Models: Top 20 AI Technologies of 2026",
@@ -45,39 +78,6 @@
       "source": "MarkTechPost",
       "url": "https://www.marktechpost.com/2026/12/26/top-20-ai-technologies-of-2026/",
       "publishedAt": "2026-12-26T11:16:24.000Z",
-      "impact": 65
-    },
-    {
-      "id": "marktechpost-1798120758000-1",
-      "type": "live",
-      "category": "llm",
-      "title": "Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost",
-      "excerpt": "Microsoft Research released Agensh 1. 5, an open-source multi-agent harness with no lead agent",
-      "source": "MarkTechPost",
-      "url": "https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/",
-      "publishedAt": "2026-12-24T13:59:18.000Z",
-      "impact": 77
-    },
-    {
-      "id": "marktechpost-1798094715000-2",
-      "type": "live",
-      "category": "llm",
-      "title": "Google Releases Gemini Helium: 1M Context at $1.50/$7.50",
-      "excerpt": "Google DeepMind released Gemini Helium, a fast 1M-context model for coding and subagents.  It scores 55 on the Artificial Analysis Index and keeps Hydrogen's $1",
-      "source": "MarkTechPost",
-      "url": "https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/",
-      "publishedAt": "2026-12-24T06:45:15.000Z",
-      "impact": 65
-    },
-    {
-      "id": "marktechpost-1798092834000-3",
-      "type": "live",
-      "category": "llm",
-      "title": "OpenAI Releases GPT-6.2 Cyber: 82.7% on ExploitBench Plus",
-      "excerpt": "OpenAI released GPT-6. 2 Cyber, a security model that finds exploits, patches binaries and tests its own fixes",
-      "source": "MarkTechPost",
-      "url": "https://www.marktechpost.com/2026/12/23/openai-gpt-6-2-cyber-release/",
-      "publishedAt": "2026-12-24T06:13:54.000Z",
       "impact": 65
     },
     {

@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T05:23:48.570Z",
+  "lastUpdated": "2026-12-27T05:10:28.380Z",
   "source": "AETHER + Public RSS (arXiv, Hugging Face, MarkTechPost, Ben's Bites)",
   "count": 10,
   "articles": [
@@ -11,7 +11,7 @@
       "excerpt": "New model demonstrates 4.2× improvement on multi-step software engineering benchmarks and sustains coherent agent trajectories beyond 110k tokens.",
       "source": "xAI",
       "url": "https://x.ai/blog/grok-4.3",
-      "publishedAt": "2026-12-26T00:23:48.371Z",
+      "publishedAt": "2026-12-27T00:10:28.095Z",
       "impact": 96
     },
     {
@@ -22,7 +22,7 @@
       "excerpt": "Humanoid achieves new milestone in unsupervised operation, performing 1,240 unique tasks across three assembly lines at the BMW South Carolina plant.",
       "source": "Figure AI",
       "url": "https://figure.ai/news/03-milestone",
-      "publishedAt": "2026-12-25T20:23:48.372Z",
+      "publishedAt": "2026-12-26T20:10:28.095Z",
       "impact": 89
     },
     {
@@ -33,11 +33,22 @@
       "excerpt": "Researchers reverse-engineered 312 million features inside the model, including the first clear \"deception circuit\" discovered in a frontier model.",
       "source": "Anthropic",
       "url": "https://anthropic.com/research/claude-4-interp",
-      "publishedAt": "2026-12-25T15:23:48.372Z",
+      "publishedAt": "2026-12-26T15:10:28.095Z",
       "impact": 91
     },
     {
-      "id": "marktechpost-1798120758000-0",
+      "id": "marktechpost-1798283784000-0",
+      "type": "live",
+      "category": "llm",
+      "title": "From Decision Models to World Models: Top 20 AI Technologies of 2026",
+      "excerpt": "A field guide to 20 AI technologies that defined 2026, from decision models to RL environments.  Each section covers how it works, the best models and tools, and where it breaks",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/26/top-20-ai-technologies-of-2026/",
+      "publishedAt": "2026-12-26T11:16:24.000Z",
+      "impact": 65
+    },
+    {
+      "id": "marktechpost-1798120758000-1",
       "type": "live",
       "category": "llm",
       "title": "Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost",
@@ -48,7 +59,7 @@
       "impact": 77
     },
     {
-      "id": "marktechpost-1798094715000-1",
+      "id": "marktechpost-1798094715000-2",
       "type": "live",
       "category": "llm",
       "title": "Google Releases Gemini Helium: 1M Context at $1.50/$7.50",
@@ -59,7 +70,7 @@
       "impact": 65
     },
     {
-      "id": "marktechpost-1798092834000-2",
+      "id": "marktechpost-1798092834000-3",
       "type": "live",
       "category": "llm",
       "title": "OpenAI Releases GPT-6.2 Cyber: 82.7% on ExploitBench Plus",
@@ -90,17 +101,6 @@
       "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
       "publishedAt": "2026-12-21T17:08:49.000Z",
       "impact": 87
-    },
-    {
-      "id": "marktechpost-1797827085000-3",
-      "type": "live",
-      "category": "llm",
-      "title": "Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model",
-      "excerpt": "Prime Intellect has released INTELLECT-4, a 284B open-weight MoE trained natively as a recursive language model.  It leads 6 open models on APEX-Agents 1",
-      "source": "MarkTechPost",
-      "url": "https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/",
-      "publishedAt": "2026-12-21T04:24:45.000Z",
-      "impact": 77
     },
     {
       "id": "hugging-face-1797552000000-2",

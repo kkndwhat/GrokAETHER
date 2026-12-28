@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T05:42:00.162Z",
+  "lastUpdated": "2026-12-28T16:00:42.992Z",
   "source": "AETHER + Public RSS (arXiv, Hugging Face, MarkTechPost, Ben's Bites)",
   "count": 10,
   "articles": [
@@ -11,18 +11,18 @@
       "excerpt": "New model demonstrates 4.2× improvement on multi-step software engineering benchmarks and sustains coherent agent trajectories beyond 110k tokens.",
       "source": "xAI",
       "url": "https://x.ai/blog/grok-4.3",
-      "publishedAt": "2026-12-28T00:41:59.938Z",
+      "publishedAt": "2026-12-28T11:00:42.467Z",
       "impact": 96
     },
     {
-      "id": "marktechpost-1798407022000-0",
+      "id": "marktechpost-1798451758000-0",
       "type": "live",
       "category": "llm",
-      "title": "From Full-Duplex Models to Voice Computer Use: Top 12 Voice AI Technologies of 2026",
-      "excerpt": "A field guide to 12 voice AI technologies that defined 2026, from full-duplex models to deepfake detection.  Each section covers how it works, the best tools and where it breaks",
+      "title": "What Is a Decision Model? How It Works, Best Models and Limits",
+      "excerpt": "A decision model is an AI model that picks from answers you define and returns a probability for each one.  This guide explains how decision models work, how they compare with LLMs, which models lead and where they fail",
       "source": "MarkTechPost",
-      "url": "https://www.marktechpost.com/2026/12/27/top-12-voice-ai-technologies-of-2026/",
-      "publishedAt": "2026-12-27T21:30:22.000Z",
+      "url": "https://www.marktechpost.com/2026/12/28/what-is-a-decision-model/",
+      "publishedAt": "2026-12-28T09:55:58.000Z",
       "impact": 65
     },
     {
@@ -33,7 +33,7 @@
       "excerpt": "Humanoid achieves new milestone in unsupervised operation, performing 1,240 unique tasks across three assembly lines at the BMW South Carolina plant.",
       "source": "Figure AI",
       "url": "https://figure.ai/news/03-milestone",
-      "publishedAt": "2026-12-27T20:41:59.939Z",
+      "publishedAt": "2026-12-28T07:00:42.467Z",
       "impact": 89
     },
     {
@@ -44,11 +44,22 @@
       "excerpt": "Researchers reverse-engineered 312 million features inside the model, including the first clear \"deception circuit\" discovered in a frontier model.",
       "source": "Anthropic",
       "url": "https://anthropic.com/research/claude-4-interp",
-      "publishedAt": "2026-12-27T15:41:59.939Z",
+      "publishedAt": "2026-12-28T02:00:42.467Z",
       "impact": 91
     },
     {
-      "id": "marktechpost-1798368440000-1",
+      "id": "marktechpost-1798407022000-1",
+      "type": "live",
+      "category": "llm",
+      "title": "From Full-Duplex Models to Voice Computer Use: Top 12 Voice AI Technologies of 2026",
+      "excerpt": "A field guide to 12 voice AI technologies that defined 2026, from full-duplex models to deepfake detection.  Each section covers how it works, the best tools and where it breaks",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/27/top-12-voice-ai-technologies-of-2026/",
+      "publishedAt": "2026-12-27T21:30:22.000Z",
+      "impact": 65
+    },
+    {
+      "id": "marktechpost-1798368440000-2",
       "type": "live",
       "category": "llm",
       "title": "Meet Superintelligence 1: A 72.9M Reasoning Model",
@@ -59,7 +70,7 @@
       "impact": 65
     },
     {
-      "id": "marktechpost-1798352899000-2",
+      "id": "marktechpost-1798352899000-3",
       "type": "live",
       "category": "research",
       "title": "Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more",
@@ -67,17 +78,6 @@
       "source": "MarkTechPost",
       "url": "https://www.marktechpost.com/2026/12/26/best-ai-code-review-tools/",
       "publishedAt": "2026-12-27T06:28:19.000Z",
-      "impact": 65
-    },
-    {
-      "id": "marktechpost-1798350234000-3",
-      "type": "live",
-      "category": "llm",
-      "title": "Meet Orion: A New Superhuman Optimization Software",
-      "excerpt": "Orion is a mathematical optimization solver from SLAI and AutoKernel that does not rely on LLMs.  Its self-reported charts show a lead over 2 unnamed commercial solvers, widest early on linear problems",
-      "source": "MarkTechPost",
-      "url": "https://www.marktechpost.com/2026/12/26/orion-optimization-solver-slai-autokernel/",
-      "publishedAt": "2026-12-27T05:43:54.000Z",
       "impact": 65
     },
     {

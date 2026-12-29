@@ -1,8 +1,19 @@
 {
-  "lastUpdated": "2026-12-29T14:48:11.911Z",
+  "lastUpdated": "2026-12-29T23:19:10.386Z",
   "source": "AETHER + Public RSS (arXiv, Hugging Face, MarkTechPost, Ben's Bites)",
   "count": 16,
   "articles": [
+    {
+      "id": "marktechpost-1798583185000-0",
+      "type": "live",
+      "category": "llm",
+      "title": "Telegram Releases TinyASR, a 34 MB Speech Recognition Model",
+      "excerpt": "Telegram has moved TinyASR, its on-device speech recognition library, from GPL-3.  It covers 75 languages in 30 to 38 MiB packs, but Apple Speech still leads in English",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/29/telegram-tinyasr-apache-2-on-device-speech-recognition/",
+      "publishedAt": "2026-12-29T22:26:25.000Z",
+      "impact": 65
+    },
     {
       "id": "aether-grok43",
       "type": "premium",
@@ -11,7 +22,7 @@
       "excerpt": "New model demonstrates 4.2× improvement on multi-step software engineering benchmarks and sustains coherent agent trajectories beyond 110k tokens.",
       "source": "xAI",
       "url": "https://x.ai/blog/grok-4.3",
-      "publishedAt": "2026-12-29T09:48:11.393Z",
+      "publishedAt": "2026-12-29T18:19:09.944Z",
       "impact": 96
     },
     {
@@ -22,8 +33,19 @@
       "excerpt": "Humanoid achieves new milestone in unsupervised operation, performing 1,240 unique tasks across three assembly lines at the BMW South Carolina plant.",
       "source": "Figure AI",
       "url": "https://figure.ai/news/03-milestone",
-      "publishedAt": "2026-12-29T05:48:11.393Z",
+      "publishedAt": "2026-12-29T14:19:09.945Z",
       "impact": 89
+    },
+    {
+      "id": "aether-interp",
+      "type": "premium",
+      "category": "safety",
+      "title": "Anthropic publishes unprecedented mechanistic interpretability map of Claude 4",
+      "excerpt": "Researchers reverse-engineered 312 million features inside the model, including the first clear \"deception circuit\" discovered in a frontier model.",
+      "source": "Anthropic",
+      "url": "https://anthropic.com/research/claude-4-interp",
+      "publishedAt": "2026-12-29T09:19:09.945Z",
+      "impact": 91
     },
     {
       "id": "arxiv-cs.ai-1798520400000-0",
@@ -92,7 +114,7 @@
       "impact": 58
     },
     {
-      "id": "marktechpost-1798516093000-0",
+      "id": "marktechpost-1798516093000-1",
       "type": "live",
       "category": "research",
       "title": "Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon",
@@ -103,18 +125,7 @@
       "impact": 65
     },
     {
-      "id": "aether-interp",
-      "type": "premium",
-      "category": "safety",
-      "title": "Anthropic publishes unprecedented mechanistic interpretability map of Claude 4",
-      "excerpt": "Researchers reverse-engineered 312 million features inside the model, including the first clear \"deception circuit\" discovered in a frontier model.",
-      "source": "Anthropic",
-      "url": "https://anthropic.com/research/claude-4-interp",
-      "publishedAt": "2026-12-29T00:48:11.393Z",
-      "impact": 91
-    },
-    {
-      "id": "marktechpost-1798494437000-1",
+      "id": "marktechpost-1798494437000-2",
       "type": "live",
       "category": "hardware",
       "title": "What Is a Token Factory? How It Works, Costs and Limits",
@@ -125,7 +136,7 @@
       "impact": 65
     },
     {
-      "id": "marktechpost-1798476695000-2",
+      "id": "marktechpost-1798476695000-3",
       "type": "live",
       "category": "llm",
       "title": "What Is MCP? How It Works, What It Costs and Where It Fails",
@@ -133,17 +144,6 @@
       "source": "MarkTechPost",
       "url": "https://www.marktechpost.com/2026/12/28/what-is-mcp/",
       "publishedAt": "2026-12-28T16:51:35.000Z",
-      "impact": 65
-    },
-    {
-      "id": "marktechpost-1798451758000-3",
-      "type": "live",
-      "category": "llm",
-      "title": "What Is a Decision Model? How It Works, Best Models and Limits",
-      "excerpt": "A decision model is an AI model that picks from answers you define and returns a probability for each one.  This guide explains how decision models work, how they compare with LLMs, which models lead and where they fail",
-      "source": "MarkTechPost",
-      "url": "https://www.marktechpost.com/2026/12/28/what-is-a-decision-model/",
-      "publishedAt": "2026-12-28T09:55:58.000Z",
       "impact": 65
     },
     {

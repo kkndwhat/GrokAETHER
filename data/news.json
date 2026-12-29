@@ -1,10 +1,120 @@
 {
-  "lastUpdated": "2026-12-29T01:39:18.145Z",
+  "lastUpdated": "2026-12-29T14:48:11.911Z",
   "source": "AETHER + Public RSS (arXiv, Hugging Face, MarkTechPost, Ben's Bites)",
-  "count": 10,
+  "count": 16,
   "articles": [
     {
-      "id": "marktechpost-1798494437000-0",
+      "id": "aether-grok43",
+      "type": "premium",
+      "category": "llm",
+      "title": "xAI releases Grok-4.3 with native long-horizon agent scaffolding",
+      "excerpt": "New model demonstrates 4.2× improvement on multi-step software engineering benchmarks and sustains coherent agent trajectories beyond 110k tokens.",
+      "source": "xAI",
+      "url": "https://x.ai/blog/grok-4.3",
+      "publishedAt": "2026-12-29T09:48:11.393Z",
+      "impact": 96
+    },
+    {
+      "id": "aether-figure03",
+      "type": "premium",
+      "category": "robotics",
+      "title": "Figure 03 completes 43-hour autonomous factory shift with zero interventions",
+      "excerpt": "Humanoid achieves new milestone in unsupervised operation, performing 1,240 unique tasks across three assembly lines at the BMW South Carolina plant.",
+      "source": "Figure AI",
+      "url": "https://figure.ai/news/03-milestone",
+      "publishedAt": "2026-12-29T05:48:11.393Z",
+      "impact": 89
+    },
+    {
+      "id": "arxiv-cs.ai-1798520400000-0",
+      "type": "live",
+      "category": "hardware",
+      "title": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
+      "excerpt": "41482v1 Announce Type: new Abstract: Mamba language models make autoregressive decoding efficient, but prefill still processes every prompt token through every layer.  We propose ReBound, a training-free readout-aware...",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.41482",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "impact": 58
+    },
+    {
+      "id": "arxiv-cs.ai-1798520400000-1",
+      "type": "live",
+      "category": "research",
+      "title": "Penelope Chess: Two Paths to Victory",
+      "excerpt": "41516v1 Announce Type: new Abstract: Penelope Chess, originally introduced as Kiss Chess on 14 February 2013, is a chess variant in which the initial positions of the queens are exchanged, the queens are non-capturing...",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.41516",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "impact": 58
+    },
+    {
+      "id": "arxiv-cs.ai-1798520400000-2",
+      "type": "live",
+      "category": "research",
+      "title": "An Exact Positivstellensatz Certificate, Equality Characterization, and Lean 4 Formal Proof of a Cyclic Inequality: A Case Study of Capability-Driven Upgrades to the DMVK Verification Kernel",
+      "excerpt": "41536v1 Announce Type: new Abstract: We present a rigorous proof of the cyclic inequality (x+y)/(4+yz) + (y+z)/(4+xz) + (x+z)/(4+xy) >= 3/2 for nonnegative reals x, y, z satisfying x^2+y^2+z^2=12.  The proof uses a co...",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.41536",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "impact": 58
+    },
+    {
+      "id": "arxiv-cs.ai-1798520400000-3",
+      "type": "live",
+      "category": "safety",
+      "title": "AI Assisted Personalized Yoga - Challenges and Opportunities for Improving Holistic Individual and Public Health",
+      "excerpt": "41541v1 Announce Type: new Abstract: In this blue sky paper, we identify challenges and opportunities for AI researchers to make a significant impact in healthcare with Yoga - a globally recognized practice that combi...",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.41541",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "impact": 58
+    },
+    {
+      "id": "arxiv-cs.ai-1798520400000-4",
+      "type": "live",
+      "category": "llm",
+      "title": "Multi-Level Ensemble Learning with Large Language Models for Systematic Literature Screening in Non-Alcoholic Fatty Liver Disease: A Bagging and Meta-Learning Framework",
+      "excerpt": "41563v1 Announce Type: new Abstract: Background: Systematic literature screening is labor-intensive.  Although large language models (LLMs) show potential for automating screening, ensemble strategies across multiple ...",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.41563",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "impact": 58
+    },
+    {
+      "id": "arxiv-cs.ai-1798520400000-5",
+      "type": "live",
+      "category": "research",
+      "title": "A Tractable Circuit Zoo",
+      "excerpt": "41599v1 Announce Type: new Abstract: Representations of Boolean functions are subject to a tradeoff between their succinctness and tractability for queries and transformations.  There has been much progress in our und...",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.41599",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "impact": 58
+    },
+    {
+      "id": "marktechpost-1798516093000-0",
+      "type": "live",
+      "category": "research",
+      "title": "Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon",
+      "excerpt": "Google DeepMind is rolling out Gemini cryptanalysis safeguards on Carbon and Neon to stop help with breaking widely used cryptography.  Post-quantum migration, security reviews and textbook study stay allowed, but no ...",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/28/google-deepmind-gemini-cryptanalysis-safeguards/",
+      "publishedAt": "2026-12-29T03:48:13.000Z",
+      "impact": 65
+    },
+    {
+      "id": "aether-interp",
+      "type": "premium",
+      "category": "safety",
+      "title": "Anthropic publishes unprecedented mechanistic interpretability map of Claude 4",
+      "excerpt": "Researchers reverse-engineered 312 million features inside the model, including the first clear \"deception circuit\" discovered in a frontier model.",
+      "source": "Anthropic",
+      "url": "https://anthropic.com/research/claude-4-interp",
+      "publishedAt": "2026-12-29T00:48:11.393Z",
+      "impact": 91
+    },
+    {
+      "id": "marktechpost-1798494437000-1",
       "type": "live",
       "category": "hardware",
       "title": "What Is a Token Factory? How It Works, Costs and Limits",
@@ -15,18 +125,7 @@
       "impact": 65
     },
     {
-      "id": "aether-grok43",
-      "type": "premium",
-      "category": "llm",
-      "title": "xAI releases Grok-4.3 with native long-horizon agent scaffolding",
-      "excerpt": "New model demonstrates 4.2× improvement on multi-step software engineering benchmarks and sustains coherent agent trajectories beyond 110k tokens.",
-      "source": "xAI",
-      "url": "https://x.ai/blog/grok-4.3",
-      "publishedAt": "2026-12-28T20:39:17.909Z",
-      "impact": 96
-    },
-    {
-      "id": "marktechpost-1798476695000-1",
+      "id": "marktechpost-1798476695000-2",
       "type": "live",
       "category": "llm",
       "title": "What Is MCP? How It Works, What It Costs and Where It Fails",
@@ -37,29 +136,7 @@
       "impact": 65
     },
     {
-      "id": "aether-figure03",
-      "type": "premium",
-      "category": "robotics",
-      "title": "Figure 03 completes 43-hour autonomous factory shift with zero interventions",
-      "excerpt": "Humanoid achieves new milestone in unsupervised operation, performing 1,240 unique tasks across three assembly lines at the BMW South Carolina plant.",
-      "source": "Figure AI",
-      "url": "https://figure.ai/news/03-milestone",
-      "publishedAt": "2026-12-28T16:39:17.909Z",
-      "impact": 89
-    },
-    {
-      "id": "aether-interp",
-      "type": "premium",
-      "category": "safety",
-      "title": "Anthropic publishes unprecedented mechanistic interpretability map of Claude 4",
-      "excerpt": "Researchers reverse-engineered 312 million features inside the model, including the first clear \"deception circuit\" discovered in a frontier model.",
-      "source": "Anthropic",
-      "url": "https://anthropic.com/research/claude-4-interp",
-      "publishedAt": "2026-12-28T11:39:17.909Z",
-      "impact": 91
-    },
-    {
-      "id": "marktechpost-1798451758000-2",
+      "id": "marktechpost-1798451758000-3",
       "type": "live",
       "category": "llm",
       "title": "What Is a Decision Model? How It Works, Best Models and Limits",
@@ -67,17 +144,6 @@
       "source": "MarkTechPost",
       "url": "https://www.marktechpost.com/2026/12/28/what-is-a-decision-model/",
       "publishedAt": "2026-12-28T09:55:58.000Z",
-      "impact": 65
-    },
-    {
-      "id": "marktechpost-1798407022000-3",
-      "type": "live",
-      "category": "llm",
-      "title": "From Full-Duplex Models to Voice Computer Use: Top 12 Voice AI Technologies of 2026",
-      "excerpt": "A field guide to 12 voice AI technologies that defined 2026, from full-duplex models to deepfake detection.  Each section covers how it works, the best tools and where it breaks",
-      "source": "MarkTechPost",
-      "url": "https://www.marktechpost.com/2026/12/27/top-12-voice-ai-technologies-of-2026/",
-      "publishedAt": "2026-12-27T21:30:22.000Z",
       "impact": 65
     },
     {

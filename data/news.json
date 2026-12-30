@@ -1,8 +1,85 @@
 {
-  "lastUpdated": "2026-12-29T23:19:10.386Z",
+  "lastUpdated": "2026-12-30T05:46:12.970Z",
   "source": "AETHER + Public RSS (arXiv, Hugging Face, MarkTechPost, Ben's Bites)",
   "count": 16,
   "articles": [
+    {
+      "id": "arxiv-cs.ai-1798606800000-0",
+      "type": "live",
+      "category": "llm",
+      "title": "Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network",
+      "excerpt": "45468v1 Announce Type: new Abstract: Elicitation procedures in multi-criteria decision aid infer the parameters of a method from the answers of a decision maker to a few questions.  The method is usually fixed before ...",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.45468",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "impact": 58
+    },
+    {
+      "id": "arxiv-cs.ai-1798606800000-1",
+      "type": "live",
+      "category": "llm",
+      "title": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System",
+      "excerpt": "45484v1 Announce Type: new Abstract: With the rapid increase in sub-agents (tools, or skills), routing at scale becomes a critical bottleneck in building effective multi-agent systems.  Listing all sub-agents in the n...",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.45484",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "impact": 69
+    },
+    {
+      "id": "arxiv-cs.ai-1798606800000-2",
+      "type": "live",
+      "category": "llm",
+      "title": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
+      "excerpt": "45506v1 Announce Type: new Abstract: Reliable LLM judges are potential building blocks for the audit and update-release layers of evolving enterprise agents.  We study whether these judges can distinguish successful o...",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.45506",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "impact": 69
+    },
+    {
+      "id": "arxiv-cs.ai-1798606800000-3",
+      "type": "live",
+      "category": "llm",
+      "title": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
+      "excerpt": "45519v1 Announce Type: new Abstract: Pocket-conditioned diffusion models such as DiffSBDD generate atomic coordinates and atom types before covalent bonds are assigned.  We introduce ScattSBDD, which uses geometric sc...",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.45519",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "impact": 58
+    },
+    {
+      "id": "arxiv-cs.ai-1798606800000-4",
+      "type": "live",
+      "category": "multimodal",
+      "title": "An AI-Augmented Holistic Approach to Building Maintenance",
+      "excerpt": "45553v1 Announce Type: new Abstract: In commercial buildings, the preventive maintenance plan is the artefact that turns knowledge of the technical asset base into scheduled interventions.  Its quality depends on link...",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.45553",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "impact": 58
+    },
+    {
+      "id": "arxiv-cs.ai-1798606800000-5",
+      "type": "live",
+      "category": "llm",
+      "title": "ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation",
+      "excerpt": "45556v1 Announce Type: new Abstract: This paper presents ORPilot 0. 2, which extends ORPilot (an open-source agentic AI system for operations research modeling) with executable solution validation and retrieval augmen...",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.45556",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "impact": 58
+    },
+    {
+      "id": "aether-grok43",
+      "type": "premium",
+      "category": "llm",
+      "title": "xAI releases Grok-4.3 with native long-horizon agent scaffolding",
+      "excerpt": "New model demonstrates 4.2× improvement on multi-step software engineering benchmarks and sustains coherent agent trajectories beyond 110k tokens.",
+      "source": "xAI",
+      "url": "https://x.ai/blog/grok-4.3",
+      "publishedAt": "2026-12-30T00:46:12.690Z",
+      "impact": 96
+    },
     {
       "id": "marktechpost-1798583185000-0",
       "type": "live",
@@ -15,17 +92,6 @@
       "impact": 65
     },
     {
-      "id": "aether-grok43",
-      "type": "premium",
-      "category": "llm",
-      "title": "xAI releases Grok-4.3 with native long-horizon agent scaffolding",
-      "excerpt": "New model demonstrates 4.2× improvement on multi-step software engineering benchmarks and sustains coherent agent trajectories beyond 110k tokens.",
-      "source": "xAI",
-      "url": "https://x.ai/blog/grok-4.3",
-      "publishedAt": "2026-12-29T18:19:09.944Z",
-      "impact": 96
-    },
-    {
       "id": "aether-figure03",
       "type": "premium",
       "category": "robotics",
@@ -33,7 +99,7 @@
       "excerpt": "Humanoid achieves new milestone in unsupervised operation, performing 1,240 unique tasks across three assembly lines at the BMW South Carolina plant.",
       "source": "Figure AI",
       "url": "https://figure.ai/news/03-milestone",
-      "publishedAt": "2026-12-29T14:19:09.945Z",
+      "publishedAt": "2026-12-29T20:46:12.691Z",
       "impact": 89
     },
     {
@@ -44,74 +110,8 @@
       "excerpt": "Researchers reverse-engineered 312 million features inside the model, including the first clear \"deception circuit\" discovered in a frontier model.",
       "source": "Anthropic",
       "url": "https://anthropic.com/research/claude-4-interp",
-      "publishedAt": "2026-12-29T09:19:09.945Z",
+      "publishedAt": "2026-12-29T15:46:12.691Z",
       "impact": 91
-    },
-    {
-      "id": "arxiv-cs.ai-1798520400000-0",
-      "type": "live",
-      "category": "hardware",
-      "title": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
-      "excerpt": "41482v1 Announce Type: new Abstract: Mamba language models make autoregressive decoding efficient, but prefill still processes every prompt token through every layer.  We propose ReBound, a training-free readout-aware...",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.41482",
-      "publishedAt": "2026-12-29T05:00:00.000Z",
-      "impact": 58
-    },
-    {
-      "id": "arxiv-cs.ai-1798520400000-1",
-      "type": "live",
-      "category": "research",
-      "title": "Penelope Chess: Two Paths to Victory",
-      "excerpt": "41516v1 Announce Type: new Abstract: Penelope Chess, originally introduced as Kiss Chess on 14 February 2013, is a chess variant in which the initial positions of the queens are exchanged, the queens are non-capturing...",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.41516",
-      "publishedAt": "2026-12-29T05:00:00.000Z",
-      "impact": 58
-    },
-    {
-      "id": "arxiv-cs.ai-1798520400000-2",
-      "type": "live",
-      "category": "research",
-      "title": "An Exact Positivstellensatz Certificate, Equality Characterization, and Lean 4 Formal Proof of a Cyclic Inequality: A Case Study of Capability-Driven Upgrades to the DMVK Verification Kernel",
-      "excerpt": "41536v1 Announce Type: new Abstract: We present a rigorous proof of the cyclic inequality (x+y)/(4+yz) + (y+z)/(4+xz) + (x+z)/(4+xy) >= 3/2 for nonnegative reals x, y, z satisfying x^2+y^2+z^2=12.  The proof uses a co...",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.41536",
-      "publishedAt": "2026-12-29T05:00:00.000Z",
-      "impact": 58
-    },
-    {
-      "id": "arxiv-cs.ai-1798520400000-3",
-      "type": "live",
-      "category": "safety",
-      "title": "AI Assisted Personalized Yoga - Challenges and Opportunities for Improving Holistic Individual and Public Health",
-      "excerpt": "41541v1 Announce Type: new Abstract: In this blue sky paper, we identify challenges and opportunities for AI researchers to make a significant impact in healthcare with Yoga - a globally recognized practice that combi...",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.41541",
-      "publishedAt": "2026-12-29T05:00:00.000Z",
-      "impact": 58
-    },
-    {
-      "id": "arxiv-cs.ai-1798520400000-4",
-      "type": "live",
-      "category": "llm",
-      "title": "Multi-Level Ensemble Learning with Large Language Models for Systematic Literature Screening in Non-Alcoholic Fatty Liver Disease: A Bagging and Meta-Learning Framework",
-      "excerpt": "41563v1 Announce Type: new Abstract: Background: Systematic literature screening is labor-intensive.  Although large language models (LLMs) show potential for automating screening, ensemble strategies across multiple ...",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.41563",
-      "publishedAt": "2026-12-29T05:00:00.000Z",
-      "impact": 58
-    },
-    {
-      "id": "arxiv-cs.ai-1798520400000-5",
-      "type": "live",
-      "category": "research",
-      "title": "A Tractable Circuit Zoo",
-      "excerpt": "41599v1 Announce Type: new Abstract: Representations of Boolean functions are subject to a tradeoff between their succinctness and tractability for queries and transformations.  There has been much progress in our und...",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.41599",
-      "publishedAt": "2026-12-29T05:00:00.000Z",
-      "impact": 58
     },
     {
       "id": "marktechpost-1798516093000-1",

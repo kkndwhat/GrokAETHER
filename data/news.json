@@ -1,8 +1,74 @@
 {
-  "lastUpdated": "2026-12-30T23:26:46.562Z",
+  "lastUpdated": "2026-12-31T05:48:14.304Z",
   "source": "AETHER + Public RSS (arXiv, Hugging Face, MarkTechPost, Ben's Bites)",
   "count": 16,
   "articles": [
+    {
+      "id": "arxiv-cs.ai-1798693200000-0",
+      "type": "live",
+      "category": "research",
+      "title": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
+      "excerpt": "47202v1 Announce Type: new Abstract: Artificial intelligence (AI) agents can now autonomously perform tasks of varying complexity, from advanced software engineering tasks to frontier mathematical problems.  We assess...",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.47202",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "impact": 69
+    },
+    {
+      "id": "arxiv-cs.ai-1798693200000-1",
+      "type": "live",
+      "category": "llm",
+      "title": "Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making",
+      "excerpt": "47203v1 Announce Type: new Abstract: How does the requirement of semantic minimality constrain the probabilistic representation of decision systems.  We investigate this question using a shared-resource decision model...",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.47203",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "impact": 58
+    },
+    {
+      "id": "arxiv-cs.ai-1798693200000-2",
+      "type": "live",
+      "category": "safety",
+      "title": "Executable guideline graphs improve large language model decision making in acute myeloid leukaemia",
+      "excerpt": "47207v1 Announce Type: new Abstract: Objective: To evaluate how large language models translate clinical knowledge into case-specific assessments and management recommendations, and whether executable guideline suppor...",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.47207",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "impact": 58
+    },
+    {
+      "id": "arxiv-cs.ai-1798693200000-3",
+      "type": "live",
+      "category": "research",
+      "title": "Machine Studying",
+      "excerpt": "47254v1 Announce Type: new Abstract: We introduce Machine Studying, a problem in which an AI agent prepares to work in a novel domain using nothing but a raw corpus, and is then tested open-book.  Agents can always us...",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.47254",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "impact": 58
+    },
+    {
+      "id": "arxiv-cs.ai-1798693200000-4",
+      "type": "live",
+      "category": "llm",
+      "title": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts",
+      "excerpt": "47265v1 Announce Type: new Abstract: Recursive self-improvement (RSI) increasingly relies on branching search over populations of self-modified agents.  We identify two structural limitations of this paradigm",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.47265",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "impact": 58
+    },
+    {
+      "id": "arxiv-cs.ai-1798693200000-5",
+      "type": "live",
+      "category": "safety",
+      "title": "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents",
+      "excerpt": "47277v1 Announce Type: new Abstract: Language Models have demonstrated capabilities in ontology engineering and related tasks, including ontology exploration, editing, and alignment.  In this work, we present Semantic...",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.47277",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "impact": 69
+    },
     {
       "id": "aether-grok43",
       "type": "premium",
@@ -11,18 +77,18 @@
       "excerpt": "New model demonstrates 4.2× improvement on multi-step software engineering benchmarks and sustains coherent agent trajectories beyond 110k tokens.",
       "source": "xAI",
       "url": "https://x.ai/blog/grok-4.3",
-      "publishedAt": "2026-12-30T18:26:46.272Z",
+      "publishedAt": "2026-12-31T00:48:13.828Z",
       "impact": 96
     },
     {
-      "id": "marktechpost-1798654529000-0",
+      "id": "marktechpost-1798670423000-0",
       "type": "live",
-      "category": "research",
-      "title": "Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents",
-      "excerpt": "SpannerCG is an open-source code graph from Google Cloud that AI coding agents query over MCP instead of searching files.  Google claims up to 50% fewer tokens, but outside tests are mixed",
+      "category": "llm",
+      "title": "15 Best Agent Harnesses Compared: Same Model, Different Bill",
+      "excerpt": "We ranked 15 agent harnesses on cost per solved task, permissions, model choice, license and prompt size.  With the same model, one harness can cost 4 times more than another",
       "source": "MarkTechPost",
-      "url": "https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/",
-      "publishedAt": "2026-12-30T18:15:29.000Z",
+      "url": "https://www.marktechpost.com/2026/12/30/best-agent-harnesses-compared/",
+      "publishedAt": "2026-12-30T22:40:23.000Z",
       "impact": 77
     },
     {
@@ -33,11 +99,33 @@
       "excerpt": "Humanoid achieves new milestone in unsupervised operation, performing 1,240 unique tasks across three assembly lines at the BMW South Carolina plant.",
       "source": "Figure AI",
       "url": "https://figure.ai/news/03-milestone",
-      "publishedAt": "2026-12-30T14:26:46.272Z",
+      "publishedAt": "2026-12-30T20:48:13.829Z",
       "impact": 89
     },
     {
-      "id": "marktechpost-1798628164000-1",
+      "id": "marktechpost-1798654529000-1",
+      "type": "live",
+      "category": "research",
+      "title": "Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents",
+      "excerpt": "SpannerCG is an open-source code graph from Google Cloud that AI coding agents query over MCP instead of searching files.  Google claims up to 50% fewer tokens, but outside tests are mixed",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/",
+      "publishedAt": "2026-12-30T18:15:29.000Z",
+      "impact": 77
+    },
+    {
+      "id": "aether-interp",
+      "type": "premium",
+      "category": "safety",
+      "title": "Anthropic publishes unprecedented mechanistic interpretability map of Claude 4",
+      "excerpt": "Researchers reverse-engineered 312 million features inside the model, including the first clear \"deception circuit\" discovered in a frontier model.",
+      "source": "Anthropic",
+      "url": "https://anthropic.com/research/claude-4-interp",
+      "publishedAt": "2026-12-30T15:48:13.829Z",
+      "impact": 91
+    },
+    {
+      "id": "marktechpost-1798628164000-2",
       "type": "live",
       "category": "llm",
       "title": "What Is an Agent Harness? How It Works, What It Costs and Where It Fails",
@@ -48,7 +136,7 @@
       "impact": 77
     },
     {
-      "id": "marktechpost-1798627395000-2",
+      "id": "marktechpost-1798627395000-3",
       "type": "live",
       "category": "multimodal",
       "title": "Alibaba Qwen Releases Qwen-Image-3.5 for 100+ Round Image Editing",
@@ -56,94 +144,6 @@
       "source": "MarkTechPost",
       "url": "https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/",
       "publishedAt": "2026-12-30T10:43:15.000Z",
-      "impact": 65
-    },
-    {
-      "id": "aether-interp",
-      "type": "premium",
-      "category": "safety",
-      "title": "Anthropic publishes unprecedented mechanistic interpretability map of Claude 4",
-      "excerpt": "Researchers reverse-engineered 312 million features inside the model, including the first clear \"deception circuit\" discovered in a frontier model.",
-      "source": "Anthropic",
-      "url": "https://anthropic.com/research/claude-4-interp",
-      "publishedAt": "2026-12-30T09:26:46.272Z",
-      "impact": 91
-    },
-    {
-      "id": "arxiv-cs.ai-1798606800000-0",
-      "type": "live",
-      "category": "llm",
-      "title": "Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network",
-      "excerpt": "45468v1 Announce Type: new Abstract: Elicitation procedures in multi-criteria decision aid infer the parameters of a method from the answers of a decision maker to a few questions.  The method is usually fixed before ...",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.45468",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "impact": 58
-    },
-    {
-      "id": "arxiv-cs.ai-1798606800000-1",
-      "type": "live",
-      "category": "llm",
-      "title": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System",
-      "excerpt": "45484v1 Announce Type: new Abstract: With the rapid increase in sub-agents (tools, or skills), routing at scale becomes a critical bottleneck in building effective multi-agent systems.  Listing all sub-agents in the n...",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.45484",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "impact": 69
-    },
-    {
-      "id": "arxiv-cs.ai-1798606800000-2",
-      "type": "live",
-      "category": "llm",
-      "title": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
-      "excerpt": "45506v1 Announce Type: new Abstract: Reliable LLM judges are potential building blocks for the audit and update-release layers of evolving enterprise agents.  We study whether these judges can distinguish successful o...",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.45506",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "impact": 69
-    },
-    {
-      "id": "arxiv-cs.ai-1798606800000-3",
-      "type": "live",
-      "category": "llm",
-      "title": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
-      "excerpt": "45519v1 Announce Type: new Abstract: Pocket-conditioned diffusion models such as DiffSBDD generate atomic coordinates and atom types before covalent bonds are assigned.  We introduce ScattSBDD, which uses geometric sc...",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.45519",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "impact": 58
-    },
-    {
-      "id": "arxiv-cs.ai-1798606800000-4",
-      "type": "live",
-      "category": "multimodal",
-      "title": "An AI-Augmented Holistic Approach to Building Maintenance",
-      "excerpt": "45553v1 Announce Type: new Abstract: In commercial buildings, the preventive maintenance plan is the artefact that turns knowledge of the technical asset base into scheduled interventions.  Its quality depends on link...",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.45553",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "impact": 58
-    },
-    {
-      "id": "arxiv-cs.ai-1798606800000-5",
-      "type": "live",
-      "category": "llm",
-      "title": "ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation",
-      "excerpt": "45556v1 Announce Type: new Abstract: This paper presents ORPilot 0. 2, which extends ORPilot (an open-source agentic AI system for operations research modeling) with executable solution validation and retrieval augmen...",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.45556",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "impact": 58
-    },
-    {
-      "id": "marktechpost-1798583185000-3",
-      "type": "live",
-      "category": "llm",
-      "title": "Telegram Releases TinyASR, a 34 MB Speech Recognition Model",
-      "excerpt": "Telegram has moved TinyASR, its on-device speech recognition library, from GPL-3.  It covers 75 languages in 30 to 38 MiB packs, but Apple Speech still leads in English",
-      "source": "MarkTechPost",
-      "url": "https://www.marktechpost.com/2026/12/29/telegram-tinyasr-apache-2-on-device-speech-recognition/",
-      "publishedAt": "2026-12-29T22:26:25.000Z",
       "impact": 65
     },
     {

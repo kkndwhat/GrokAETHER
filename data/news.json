@@ -1,10 +1,120 @@
 {
-  "lastUpdated": "2026-12-31T14:10:34.004Z",
+  "lastUpdated": "2027-01-01T06:09:51.830Z",
   "source": "AETHER + Public RSS (arXiv, Hugging Face, MarkTechPost, Ben's Bites)",
   "count": 16,
   "articles": [
     {
-      "id": "marktechpost-1798713197000-0",
+      "id": "arxiv-cs.ai-1798779600000-0",
+      "type": "live",
+      "category": "hardware",
+      "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+      "excerpt": "49216v1 Announce Type: new Abstract: Small language models (SLMs) have emerged as a promising solution for privacy-preserving, low-latency artificial intelligence on edge devices.  However, SLM inference remains const...",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.49216",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "impact": 58
+    },
+    {
+      "id": "arxiv-cs.ai-1798779600000-1",
+      "type": "live",
+      "category": "multimodal",
+      "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+      "excerpt": "49247v1 Announce Type: new Abstract: Organisations that run AI agents in regulated work must keep automatic records of what the agents did (EU AI Act Art.  12), protect them against tampering and deletion (DORA), eras...",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.49247",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "impact": 69
+    },
+    {
+      "id": "arxiv-cs.ai-1798779600000-2",
+      "type": "live",
+      "category": "llm",
+      "title": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+      "excerpt": "49257v1 Announce Type: new Abstract: When a language model cannot reproduce a fact, should it search its history or report that the user never supplied it.  We formalize prior exposure as membership of an address in a...",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.49257",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "impact": 58
+    },
+    {
+      "id": "arxiv-cs.ai-1798779600000-3",
+      "type": "live",
+      "category": "llm",
+      "title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
+      "excerpt": "49295v1 Announce Type: new Abstract: Recurrent electrical waveforms in fungal mycelia can resemble control signals or recording artifacts.  We used this ambiguity to test how language model agents gather evidence befo...",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.49295",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "impact": 69
+    },
+    {
+      "id": "arxiv-cs.ai-1798779600000-4",
+      "type": "live",
+      "category": "safety",
+      "title": "On the reliability of introspective self-reports in language models",
+      "excerpt": "49305v1 Announce Type: new Abstract: Language models can report on their internal states, but it is unclear whether these reports reflect internal representations, or expectations communicated via the prompt.  This st...",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.49305",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "impact": 58
+    },
+    {
+      "id": "arxiv-cs.ai-1798779600000-5",
+      "type": "live",
+      "category": "safety",
+      "title": "Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs",
+      "excerpt": "49306v1 Announce Type: new Abstract: Institutional documents present data in tables, charts, maps, and dashboards.  In the absence of a suitable metadata schema for these data artifacts, systematic metadata extraction...",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.49306",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "impact": 58
+    },
+    {
+      "id": "aether-grok43",
+      "type": "premium",
+      "category": "llm",
+      "title": "xAI releases Grok-4.3 with native long-horizon agent scaffolding",
+      "excerpt": "New model demonstrates 4.2× improvement on multi-step software engineering benchmarks and sustains coherent agent trajectories beyond 110k tokens.",
+      "source": "xAI",
+      "url": "https://x.ai/blog/grok-4.3",
+      "publishedAt": "2027-01-01T01:09:51.385Z",
+      "impact": 96
+    },
+    {
+      "id": "aether-figure03",
+      "type": "premium",
+      "category": "robotics",
+      "title": "Figure 03 completes 43-hour autonomous factory shift with zero interventions",
+      "excerpt": "Humanoid achieves new milestone in unsupervised operation, performing 1,240 unique tasks across three assembly lines at the BMW South Carolina plant.",
+      "source": "Figure AI",
+      "url": "https://figure.ai/news/03-milestone",
+      "publishedAt": "2026-12-31T21:09:51.386Z",
+      "impact": 89
+    },
+    {
+      "id": "marktechpost-1798739894000-0",
+      "type": "live",
+      "category": "llm",
+      "title": "CMU’s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ",
+      "excerpt": "Carnegie Mellon researchers introduce Latent Space Programming, a training-free method where an LLM edits a frozen generative model's latents.  The authors report MiniMax-H3 rising from 39",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/",
+      "publishedAt": "2026-12-31T17:58:14.000Z",
+      "impact": 65
+    },
+    {
+      "id": "aether-interp",
+      "type": "premium",
+      "category": "safety",
+      "title": "Anthropic publishes unprecedented mechanistic interpretability map of Claude 4",
+      "excerpt": "Researchers reverse-engineered 312 million features inside the model, including the first clear \"deception circuit\" discovered in a frontier model.",
+      "source": "Anthropic",
+      "url": "https://anthropic.com/research/claude-4-interp",
+      "publishedAt": "2026-12-31T16:09:51.386Z",
+      "impact": 91
+    },
+    {
+      "id": "marktechpost-1798713197000-1",
       "type": "live",
       "category": "llm",
       "title": "AI in 2027: What to Expect, and How We Got Here From 2020",
@@ -15,18 +125,7 @@
       "impact": 65
     },
     {
-      "id": "aether-grok43",
-      "type": "premium",
-      "category": "llm",
-      "title": "xAI releases Grok-4.3 with native long-horizon agent scaffolding",
-      "excerpt": "New model demonstrates 4.2× improvement on multi-step software engineering benchmarks and sustains coherent agent trajectories beyond 110k tokens.",
-      "source": "xAI",
-      "url": "https://x.ai/blog/grok-4.3",
-      "publishedAt": "2026-12-31T09:10:33.721Z",
-      "impact": 96
-    },
-    {
-      "id": "marktechpost-1798705963000-1",
+      "id": "marktechpost-1798705963000-2",
       "type": "live",
       "category": "multimodal",
       "title": "Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models",
@@ -37,95 +136,7 @@
       "impact": 65
     },
     {
-      "id": "aether-figure03",
-      "type": "premium",
-      "category": "robotics",
-      "title": "Figure 03 completes 43-hour autonomous factory shift with zero interventions",
-      "excerpt": "Humanoid achieves new milestone in unsupervised operation, performing 1,240 unique tasks across three assembly lines at the BMW South Carolina plant.",
-      "source": "Figure AI",
-      "url": "https://figure.ai/news/03-milestone",
-      "publishedAt": "2026-12-31T05:10:33.721Z",
-      "impact": 89
-    },
-    {
-      "id": "arxiv-cs.ai-1798693200000-0",
-      "type": "live",
-      "category": "research",
-      "title": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
-      "excerpt": "47202v1 Announce Type: new Abstract: Artificial intelligence (AI) agents can now autonomously perform tasks of varying complexity, from advanced software engineering tasks to frontier mathematical problems.  We assess...",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.47202",
-      "publishedAt": "2026-12-31T05:00:00.000Z",
-      "impact": 69
-    },
-    {
-      "id": "arxiv-cs.ai-1798693200000-1",
-      "type": "live",
-      "category": "llm",
-      "title": "Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making",
-      "excerpt": "47203v1 Announce Type: new Abstract: How does the requirement of semantic minimality constrain the probabilistic representation of decision systems.  We investigate this question using a shared-resource decision model...",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.47203",
-      "publishedAt": "2026-12-31T05:00:00.000Z",
-      "impact": 58
-    },
-    {
-      "id": "arxiv-cs.ai-1798693200000-2",
-      "type": "live",
-      "category": "safety",
-      "title": "Executable guideline graphs improve large language model decision making in acute myeloid leukaemia",
-      "excerpt": "47207v1 Announce Type: new Abstract: Objective: To evaluate how large language models translate clinical knowledge into case-specific assessments and management recommendations, and whether executable guideline suppor...",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.47207",
-      "publishedAt": "2026-12-31T05:00:00.000Z",
-      "impact": 58
-    },
-    {
-      "id": "arxiv-cs.ai-1798693200000-3",
-      "type": "live",
-      "category": "research",
-      "title": "Machine Studying",
-      "excerpt": "47254v1 Announce Type: new Abstract: We introduce Machine Studying, a problem in which an AI agent prepares to work in a novel domain using nothing but a raw corpus, and is then tested open-book.  Agents can always us...",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.47254",
-      "publishedAt": "2026-12-31T05:00:00.000Z",
-      "impact": 58
-    },
-    {
-      "id": "arxiv-cs.ai-1798693200000-4",
-      "type": "live",
-      "category": "llm",
-      "title": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts",
-      "excerpt": "47265v1 Announce Type: new Abstract: Recursive self-improvement (RSI) increasingly relies on branching search over populations of self-modified agents.  We identify two structural limitations of this paradigm",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.47265",
-      "publishedAt": "2026-12-31T05:00:00.000Z",
-      "impact": 58
-    },
-    {
-      "id": "arxiv-cs.ai-1798693200000-5",
-      "type": "live",
-      "category": "safety",
-      "title": "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents",
-      "excerpt": "47277v1 Announce Type: new Abstract: Language Models have demonstrated capabilities in ontology engineering and related tasks, including ontology exploration, editing, and alignment.  In this work, we present Semantic...",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.47277",
-      "publishedAt": "2026-12-31T05:00:00.000Z",
-      "impact": 69
-    },
-    {
-      "id": "aether-interp",
-      "type": "premium",
-      "category": "safety",
-      "title": "Anthropic publishes unprecedented mechanistic interpretability map of Claude 4",
-      "excerpt": "Researchers reverse-engineered 312 million features inside the model, including the first clear \"deception circuit\" discovered in a frontier model.",
-      "source": "Anthropic",
-      "url": "https://anthropic.com/research/claude-4-interp",
-      "publishedAt": "2026-12-31T00:10:33.721Z",
-      "impact": 91
-    },
-    {
-      "id": "marktechpost-1798670423000-2",
+      "id": "marktechpost-1798670423000-3",
       "type": "live",
       "category": "llm",
       "title": "15 Best Agent Harnesses Compared: Same Model, Different Bill",
@@ -136,18 +147,18 @@
       "impact": 77
     },
     {
-      "id": "marktechpost-1798654529000-3",
+      "id": "hugging-face-1798588800000-0",
       "type": "live",
       "category": "research",
-      "title": "Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents",
-      "excerpt": "SpannerCG is an open-source code graph from Google Cloud that AI coding agents query over MCP instead of searching files.  Google claims up to 50% fewer tokens, but outside tests are mixed",
-      "source": "MarkTechPost",
-      "url": "https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/",
-      "publishedAt": "2026-12-30T18:15:29.000Z",
-      "impact": 77
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "excerpt": "New development from the frontier.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "impact": 87
     },
     {
-      "id": "hugging-face-1797876759000-0",
+      "id": "hugging-face-1797876759000-1",
       "type": "live",
       "category": "research",
       "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
@@ -158,7 +169,7 @@
       "impact": 75
     },
     {
-      "id": "hugging-face-1797872929000-1",
+      "id": "hugging-face-1797872929000-2",
       "type": "live",
       "category": "research",
       "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
@@ -166,17 +177,6 @@
       "source": "Hugging Face",
       "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
       "publishedAt": "2026-12-21T17:08:49.000Z",
-      "impact": 87
-    },
-    {
-      "id": "hugging-face-1797552000000-2",
-      "type": "live",
-      "category": "research",
-      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "excerpt": "New development from the frontier.",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
       "impact": 87
     }
   ]
